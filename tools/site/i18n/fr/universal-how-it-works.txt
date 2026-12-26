@@ -1,0 +1,21 @@
+Comment marche le téléchargeur universel, pas à pas
+Suivez un lien du collage au fichier : détection de la plateforme, contrôle des redirections, choix du format, transfert et conversion MP3.
+Comment marche le Téléchargeur Universel
+Voici le trajet d'un lien entre le moment où vous le collez et celui où le fichier arrive sur votre appareil.
+1. Vous collez un lien
+Votre navigateur envoie le lien au serveur de téléchargement. Il le garde aussi localement pour que vous puissiez le reprendre plus tard.
+2. Le serveur identifie la plateforme
+Les liens courts sont d'abord dépliés. Si l'adresse finale n'appartient pas à l'une des six plateformes acceptées, le processus s'arrête avec une erreur.
+3. La publication publique est lue
+Le serveur voit la publication comme un visiteur sans compte. S'il faut se connecter, il n'a rien à lire.
+4. Les versions sont triées
+Les versions avec image et son sont classées par hauteur. La plus haute devient HD et la plus petite Normale. Les versions muettes ne servent que s'il n'existe rien d'autre.
+5. Vous choisissez un bouton
+Le fichier passe par le serveur jusqu'à votre navigateur, par morceaux. Il n'est pas enregistré sur le serveur.
+6. Le MP3 est converti en route
+Si vous choisissez l'audio, le son est converti en MP3 pendant l'envoi. C'est pourquoi un MP3 peut démarrer un peu plus lentement qu'une vidéo.
+Pourquoi une étape peut échouer
+*Étape 2 :* le lien ne vient pas d'une plateforme acceptée.
+*Étape 3 :* la publication est privée, supprimée, expirée ou limitée par région ou par âge.
+*Étape 5 :* l'adresse du fichier a expiré. Collez le lien à nouveau pour en obtenir une nouvelle.
+*Étape 6 :* la vidéo n'a pas de piste audio.

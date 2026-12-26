@@ -1,0 +1,25 @@
+Funciones: descargar Reels de Instagram y MP3 | downsocial
+Lo que el descargador de Instagram hace bien (Reels y vídeos públicos con sonido, MP3) y lo que no (cuentas privadas, la mayoría de las historias).
+Funciones del Descargador de Instagram
+La herramienta se centra en lo que Instagram muestra a visitantes sin cuenta: Reels y vídeos públicos.
+Reels y publicaciones de vídeo
+Admite vídeos verticales, cuadrados y horizontales, que conservan su forma original. Un Reel de prueba de 39 segundos salió a 720 por 1280 píxeles y unos 7 MB, con sonido.
+Audio
+MP3 HQ a 192 kbps
+MP3 Normal a 128 kbps
+Un mensaje claro cuando un Reel no tiene sonido
+Funciona sin tu cuenta
+Si una forma de leer la publicación falla, el servidor prueba otra. Ninguna usa tu sesión de Instagram.
+Compatibilidad por tipo de contenido
+Contenido
+Compatibilidad
+Reels públicos
+Vídeos públicos
+Carruseles
+Parcial
+Fotos
+Historias y destacadas
+Vídeos en directo
+Una vista previa que no falla
+Instagram a menudo impide que sus vídeos se reproduzcan en otras webs. En ese caso la vista previa pasa automáticamente por nuestro servidor.
+Abrir el Descargador de Instagram

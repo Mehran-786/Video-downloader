@@ -1,0 +1,23 @@
+Threads Downloader Features: Video, Photo, MP3 | downsocial
+How the Threads downloader finds the right post in a conversation, saves video or photo, handles threads.net and threads.com links, and where it stops.
+Threads Downloader Features
+Threads mixes text, photos, video and replies on one page. These features exist to pull out the one thing you asked for.
+Post matching
+The short code in the link is compared with the posts on the page, and only media from the matching post is used. Without that step a downloader can easily return a video from a reply or a suggestion.
+Three ways to read a post
+The tool first tries the normal page and then the public embed that websites use. If neither works, it checks whether the same post exists on Instagram.
+File types
+Media
+Buttons
+MP4
+Sound of a video
+192 and 128 kbps
+One image button
+Preview
+Meta does not always allow its files to play on other sites. When that happens the preview is loaded through our server, so it can take a moment longer.
+Limits
+One media item per link
+No profile downloads
+No polls, text or comments
+No posts from private profiles
+Open the Threads Downloader

@@ -1,0 +1,22 @@
+Facebook Downloader Privacy Policy | downsocial
+How the Facebook downloader treats your data: no Facebook login, no saved videos, short-lived link processing and settings kept on your device.
+Privacy Policy: downsocial Facebook Video Downloader
+This policy explains what the Facebook Video Downloader at downsocial.net does and does not do with your information. In short: no account, no Facebook login, and no saved videos.
+downsocial is an independent third-party tool. It is not affiliated with, sponsored by or endorsed by Meta Platforms, Inc. Facebook is a trademark of its respective owner.
+We do not require registration, and we never ask for your Facebook email, password, cookies or any other login detail. We do not build user profiles.
+The Facebook link you paste is sent to our server to read the public video and prepare the download. The result is held in memory for about two minutes, and the link can appear in short operational logs that we use to fix errors. We do not build a download history from it.
+4. IP Addresses and Technical Logs
+To prevent abuse we apply rate limits per IP address, which requires handling your IP address temporarily. Our hosting providers may also keep standard technical server logs (for example IP address, time and error codes) for security and reliability.
+5. No File Storage
+Downloaded videos and MP3 files are streamed through our server in real time and are not saved or archived on our servers.
+Your browser may store your selected theme and a short list of recently pasted links in local storage so the page can remember them. This data stays on your device and can be cleared in your browser settings.
+7. Third-Party Resources
+Pages load fonts and icons from third-party content delivery networks (for example Google Fonts and Cloudflare cdnjs). Those providers may receive your IP address when delivering the files, under their own privacy policies.
+8. Security
+Traffic between your browser and downsocial.net is encrypted with HTTPS.
+9. Children
+The service is not directed to children under 13 and we do not knowingly collect their personal information.
+10. Your Rights and Contact
+Depending on where you live you may have rights to access or delete personal data. Because we keep no user accounts, there is usually nothing to retrieve, but you can ask us at [1]downsocial.net@gmail.com[/].
+11. Changes to This Policy
+We may update this policy and will change the date above when we do.

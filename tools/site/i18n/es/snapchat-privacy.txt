@@ -1,0 +1,17 @@
+Privacidad del descargador de Snapchat | downsocial
+Sin login de Snapchat y sin acceso a amigos ni chats. Lee qué procesa nuestro servidor cuando pegas un enlace público de Spotlight y qué no ve nunca.
+Política de privacidad del Descargador de Snapchat
+Esta herramienta no tiene conexión con tu cuenta de Snapchat, así que no puede ver tus amigos, chats, snaps, ubicación ni Recuerdos.
+Qué ve el creador
+Nada por nuestra parte. Nuestro servidor abre la página pública como cualquier visitante, y esa visita no lleva ningún nombre.
+Qué puede ver Snap
+Si la vista previa se reproduce en tu navegador, puede cargarse desde los servidores de Snapchat, que reciben entonces tu dirección IP. El archivo guardado llega a través de nuestro servidor.
+Cuidado con las imitaciones
+Nunca pediremos la contraseña de Snapchat, un código de verificación ni una "comprobación de Snap score". Una página que lo haga con nuestro nombre no es nuestra. Avísanos, por favor.
+Datos que procesamos
+El enlace público, que se conserva con su resultado unos dos minutos
+Tu dirección IP, para los límites de solicitudes
+Registros de funcionamiento que pueden contener el enlace y un mensaje de error
+Datos en tu móvil u ordenador
+El tema y los tres enlaces recientes se guardan en el navegador. En un dispositivo compartido, borra los datos del sitio al terminar.
+downsocial.net@gmail.com

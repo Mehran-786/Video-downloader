@@ -1,0 +1,82 @@
+Threads Video Downloader: Save Video &amp; Photo | downsocial
+Threads has no download button, so here is yours. Paste a post link and save its video, photo or sound. Free, with no Threads or Instagram login.
+Threads videos and photos
+Paste the link of a public Threads post to save its video or photo.
+Threads Video Downloader
+Threads forgot the download button. We did not. Save videos and photos from public posts, free.
+The Post You Meant
+Replies everywhere? We grab the right video, not a random one.
+Straight to the Point
+Your link leads to one post, and that is the one you get.
+Want a video from a reply? Copy the link of that reply.
+Videos and Photos
+Paste one link and get the right button for the post.
+No Settings to Touch
+Video posts give you MP4 and MP3. Photo posts give you the picture.
+You paste, we sort it out.
+Lurkers Welcome
+No Threads account? No Instagram? You are still in.
+Just Looking? Just Save
+Public posts can be saved without signing in anywhere.
+Your accounts stay out of it completely.
+How to Download Videos &amp; Audio from Meta Threads Online
+Step 1: Copy the Threads post URL
+Open the Threads app or threads.net, find the post containing video or audio, tap the share icon, and select 'Copy Link'.
+Step 2: Paste the link into our downloader
+Step 3: Click the 'Download Video' button
+Our engine queries the direct Meta CDN stream to fetch full quality media.
+Step 4: Choose your format (HD MP4 or HQ MP3)
+Click 'Video (HD)' for HD MP4 MP4 or 'Audio (HQ MP3)' to extract only the audio track.
+The video downloads straight to your phone's Gallery / Downloads folder or your PC's browser download directory.
+Pro Tip: Only want the sound? Choose 'Audio (HQ MP3)'.
+Threads Downloader: Questions and Answers
+Tap the share icon under the post and choose Copy link. Paste it into the box on this page, tap Download Video and choose Video (HD).
+Yes, for posts with a photo. The page shows one Download Image button and saves a JPG.
+Yes. Threads has used both addresses and the tool accepts either one.
+Not in one step. The tool gives you a single item from the post.
+No. You do not need an Instagram or Threads account to save media from a public post.
+No. If a post is visible only to approved followers, the tool cannot read it.
+Tap the reply so that it opens as its own page, then copy that link.
+Yes, if the video has sound. HQ is 192 kbps and Normal is 128 kbps. A silent clip gives a "no audio track" message.
+No. It saves the media only. Copy the text separately if you need it.
+Threads links and what you get
+Post type
+Text only
+Nothing to download
+One video
+MP4 and MP3 buttons
+One photo
+JPG image button
+Several photos or videos
+One item from the post
+GIF from a library
+Usually not available
+Reply with a video
+Works with the reply's own link
+Copying the right link
+Threads is built around conversations, so it is easy to copy the wrong address. Tap the post first so that it opens on its own. Then use the share icon and choose Copy link. The address should contain `/post/` followed by a short code.
+Threads and Instagram are separate here
+A video that was shared to both apps exists twice. If the Threads version fails, find the Instagram version and use the [1]Instagram Downloader[/] tool.
+If a post does not load
+Open the link in a private window. A login screen means that it is not public.
+Check that the link goes to a post and not to a profile such as `threads.net/@name`.
+Try again after a few minutes. Meta limits how often servers may open pages.
+Paste your Meta Threads post link here (threads.net/@user/post/...)...
+Threads Video URL input
+Download Threads Video
+Threads Preview
+Works with threads.net/@user/post URLs and app share links.
+Automatically parses post IDs and media streams instantly.
+No watermarks, no re-encoding quality loss.
+Android: Saved directly to Gallery or Files app.
+iPhone/iPad: Saved to Safari Downloads / Files, tap Share -> Save Video.
+How do I download a video from Threads?
+Can I save photos from Threads?
+Do threads.com and threads.net links both work?
+Can I download every photo in a carousel?
+Do I need an Instagram account?
+Can I download from a private Threads profile?
+How do I save a video that is in a reply?
+Can I turn a Threads video into MP3?
+Does it save the text of the post?
+&copy; 2026 downsocial.net. All rights reserved. Threads is a trademark of Meta Platforms, Inc. downsocial is not affiliated with Meta.

@@ -1,0 +1,18 @@
+Confidentialité du téléchargeur Threads | downsocial
+Vos comptes Threads et Instagram restent en dehors de cet outil. Comment les liens publics sont lus, ce qui est journalisé et quand l'aperçu passe par nous.
+Politique de confidentialité du Téléchargeur Threads
+Les profils Threads sont liés à Instagram, il est donc normal de s'inquiéter des connexions. Cet outil n'utilise ni l'un ni l'autre.
+Vos comptes Meta
+Nous ne les demandons pas, ne les détectons pas et ne nous y connectons pas. Ne nous envoyez pas non plus d'identifiants par e-mail.
+Lecture d'une publication
+Notre serveur demande la page publique de la publication. Il peut utiliser pour cela sa propre session. Meta voit alors notre serveur et non vous.
+Aperçus
+Votre navigateur essaie d'abord d'afficher l'aperçu depuis les serveurs de Meta, ce qui révèle votre adresse IP à Meta. Si Meta refuse, l'aperçu passe par notre serveur.
+Noms d'utilisateur dans les liens
+Un lien Threads contient le nom d'utilisateur de l'auteur. Le lien peut donc figurer dans nos journaux avec ce nom. Nous ne dressons pas de listes d'auteurs ni de lecteurs.
+Conservation
+Les résultats restent en mémoire environ deux minutes. Les fichiers médias ne sont pas du tout stockés.
+Dans votre navigateur
+Vous pouvez supprimer les liens et préférences enregistrés à tout moment en effaçant les données de ce site.
+Demandes
+Envoyez vos demandes de confidentialité à [1]downsocial.net@gmail.com[/].

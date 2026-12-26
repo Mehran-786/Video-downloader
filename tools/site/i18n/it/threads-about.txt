@@ -1,0 +1,14 @@
+Informazioni sul downloader Threads | downsocial
+La storia dello strumento Threads di downsocial: una piattaforma giovane senza pulsante per salvare i file e un downloader che legge il post giusto.
+Informazioni sul Downloader Threads
+Threads permette di salvare facilmente un post nell'app, ma quello è un segnalibro e non un file.
+Il vuoto che volevamo colmare
+Ogni giorno su Threads escono clip utili: demo di prodotti, momenti sportivi, consigli di design. I segnalibri spariscono quando un post viene eliminato. Un file no.
+Cosa è stato difficile
+Una pagina di Threads contiene molti post insieme e perfino effetti sonori del sito. Una vecchia versione dello strumento una volta ha restituito uno di quei suoni al posto del video. La versione attuale identifica il post prima di cercare il file.
+Per chi è
+Chi raccoglie riferimenti per lavoro o studio
+Creatori che vogliono una copia di ciò che hanno pubblicato
+Chiunque legga Threads senza avere un account
+La nostra posizione
+Non facciamo parte di Meta, Threads o Instagram. Lo strumento legge solo post pubblici e non avrà un accesso.

@@ -1,0 +1,25 @@
+Funciones: TikTok sin marca de agua y MP3 | downsocial
+Lo que admite el descargador de TikTok: vídeo sin logotipo, enlaces cortos vm y vt, sonido MP3 a 192 kbps, resoluciones reales y límites conocidos.
+Funciones del Descargador de TikTok
+Todo lo de aquí es propio de TikTok: sus enlaces cortos, su marca de agua, sus sonidos y sus rarezas.
+Archivos de vídeo limpios
+La herramienta elige entre las versiones que TikTok usa para la reproducción web. En nuestra prueba con un clip público había diez versiones entre 540p y 720p, y ninguna era la que lleva marca de agua.
+Dos tamaños
+*HD* es la versión más alta, la mejor para editar o ver en pantalla grande.
+*Normal* es la versión más pequeña, práctica para enviar por chat.
+Algunos archivos HD usan el códec H.265. Si un reproductor antiguo muestra la imagen en negro, elige Normal o abre el archivo en VLC.
+Sonidos
+Elige HQ para 192 kbps o Normal para 128 kbps. TikTok comprime el audio al subirlo, así que un número mayor solo haría el archivo más grande.
+No incluido
+Solicitud
+Estado
+Presentaciones de fotos
+Cuentas privadas
+No es posible
+Todos los vídeos de un perfil
+No se ofrece
+Directos (LIVE)
+Quitar subtítulos o stickers
+Sin vista previa en la página
+TikTok no permite que otras webs reproduzcan sus archivos, así que verás un aviso de que tu TikTok está listo en lugar de un reproductor.
+Abrir el Descargador de TikTok

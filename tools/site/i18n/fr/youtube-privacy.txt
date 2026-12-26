@@ -1,0 +1,18 @@
+Confidentialité du téléchargeur YouTube | downsocial
+Comment les liens YouTube sont traités ici, ce que Google peut voir quand un aperçu est lu et quelles données techniques notre serveur conserve.
+Politique de confidentialité du Téléchargeur YouTube
+Cette page fonctionne sans compte Google. Votre historique et vos recommandations ne sont pas concernés.
+Le lecteur d'aperçu
+Quand un résultat s'affiche, votre navigateur peut charger l'aperçu directement depuis les serveurs vidéo de Google. Google peut alors voir votre adresse IP, comme lorsque vous regardez YouTube. Le téléchargement lui-même passe par notre serveur.
+Le serveur peut utiliser sa propre session ou un proxy
+Pour passer les contrôles de YouTube, notre serveur peut utiliser sa propre session ou un fournisseur de proxy. Votre identité ne fait jamais partie de cette demande.
+Ce que nous journalisons
+Les échecs avec YouTube sont fréquents, nos journaux notent donc le lien, la méthode essayée et le message d'erreur. C'est ainsi que nous trouvons ce qui ne marche plus.
+Données temporaires
+Le résultat d'un lien reste en mémoire environ deux minutes. Les adresses IP sont comptées pour les limites de requêtes.
+Données locales
+Vos trois derniers liens et vos réglages d'affichage sont gardés dans votre propre navigateur.
+Fichiers multimédias
+Ni les vidéos ni les MP3 ne sont conservés après le transfert.
+Nous écrire
+Écrivez à [1]downsocial.net@gmail.com[/].

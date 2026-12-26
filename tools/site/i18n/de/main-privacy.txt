@@ -1,0 +1,19 @@
+Datenschutzerklärung | downsocial
+Was downsocial verarbeitet, wenn du einen Link einfügst: temporäre Ergebnisse, technische Protokolle und Einstellungen in deinem Browser. Ohne Konto.
+Diese Erklärung gilt für die Hauptseite von downsocial und ihren All-in-one-Downloader. Jedes einzelne Tool hat eine eigene Erklärung mit Details zur jeweiligen Plattform.
+Kurz gesagt
+Es gibt keine Konten, keine Logins bei sozialen Netzwerken und keine gespeicherten Videos. Ein eingefügter Link dient dazu, deinen Download vorzubereiten.
+Was bei unserem Server ankommt
+*Der eingefügte Link.* Das Ergebnis bleibt etwa zwei Minuten im Arbeitsspeicher, damit wiederholte Anfragen schneller sind.
+*Deine IP-Adresse.* Sie dient dazu, Limits pro Minute gegen Missbrauch durchzusetzen.
+*Technische Protokolle.* Unser Server und der Hosting-Anbieter führen Betriebsprotokolle, die den angefragten Link, Uhrzeit und Fehler enthalten können. Wir nutzen sie zur Fehlerbehebung.
+Was in deinem Browser bleibt
+Dein Design und deine letzten drei eingefügten Links liegen im lokalen Speicher. Wenn du die Websitedaten im Browser löschst, sind sie weg.
+Weitere beteiligte Unternehmen
+Google Fonts und Cloudflare liefern Schriften und Symbole und können deine IP-Adresse sehen.
+Videovorschauen können direkt von der Plattform geladen werden, von der der Beitrag stammt.
+Vercel hostet die Seiten und Render den Download-Server.
+Kinder
+Die Website richtet sich nicht an Kinder unter 13 Jahren.
+Deine Möglichkeiten
+Unter [1]downsocial.net@gmail.com[/] kannst du fragen, was wir über dich gespeichert haben, oder die Löschung verlangen.

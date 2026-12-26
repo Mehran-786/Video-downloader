@@ -1,0 +1,16 @@
+Sobre o downsocial: para quem é e como funciona
+O downsocial é uma ferramenta web independente e gratuita para salvar vídeos públicos das redes sociais. Saiba como funciona, o que guarda e o que não faz.
+Sobre o downsocial
+O downsocial é um site independente com uma só tarefa: transformar um link público de rede social em um arquivo que você pode guardar.
+Por que ele existe
+As pessoas salvam vídeos por motivos comuns: uma receita para seguir offline, uma aula para o voo, uma cópia do próprio post antes de encerrar a conta. Fazer isso em seis redes costuma exigir seis sites. O downsocial reúne tudo em uma caixa.
+Como funciona
+Você cola um link. O servidor confere se ele é de uma plataforma compatível, lê o post público e devolve as versões disponíveis. Ao tocar em um botão, o arquivo passa pelo servidor até o seu navegador. Os MP3 são convertidos durante essa transmissão.
+A família de ferramentas
+Há um site principal e uma ferramenta dedicada para cada rede: [1]Baixador do YouTube[/], [2]Baixador do TikTok[/], [3]Baixador do Instagram[/], [4]Baixador do Facebook[/], [5]Baixador do Snapchat[/] e [6]Baixador do Threads[/]. Todas usam o mesmo motor e o mesmo suporte.
+O que prometemos
+Publicamos limites reais, como MP3 a 192 kbps e nenhum aumento artificial de resolução.
+Nunca pedimos a senha de uma rede social.
+Não acrescentamos nada ao seu arquivo.
+Independência
+O downsocial não é afiliado ao Google, à ByteDance, à Meta ou à Snap. Os nomes das plataformas só indicam quais links são aceitos.

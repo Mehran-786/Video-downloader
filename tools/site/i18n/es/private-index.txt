@@ -1,0 +1,124 @@
+Descargar vídeos privados de Facebook e Instagram | downsocial
+¿Puedes verlo? Entonces puedes guardarlo. Guarda vídeos de Facebook e Instagram que tu cuenta puede abrir, en tu navegador. Nunca se pide la contraseña.
+Método del código fuente
+Para vídeos que tu propia cuenta ya puede ver. No se pide ninguna contraseña.
+Descargador de Vídeos Privados
+Si tu cuenta puede verlo, puedes guardarlo. Guarda vídeos de Facebook e Instagram sin compartir tu contraseña.
+Abre la publicación en el navegador y mira su código
+Pega abajo la URL del vídeo privado para abrirla en otra pestaña o generar el enlace `view-source:` para navegadores móviles.
+*Web móvil (Chrome / Samsung Internet / Firefox en Android):* escribe `view-source:` justo antes de la URL en la barra de direcciones (p. ej. `view-source:https://www.facebook.com/...`)
+Pega el código HTML de la página
+¡Vídeo privado extraído!
+Elige abajo la calidad de descarga.
+Guía completa: cómo descargar vídeos privados desde el navegador
+Muchas personas quieren guardar vídeos privados que sí pueden ver. Cuando alguien publica un vídeo en Facebook [1]solo para amigos[/], cuando un seminario se emite en un [2]grupo privado de Facebook[/] o cuando un creador comparte un Reel en una [3]cuenta privada[/], los descargadores normales dan error o muestran una pantalla de inicio de sesión.
+En *downsocial* lo resolvemos con un método que usa *el código fuente de la página en tu navegador*. No tienes que compartir tus datos de acceso ni instalar programas o extensiones. Aquí tienes todo lo que necesitas saber.
+¿Por qué los descargadores normales no pueden obtener vídeos privados?
+Facebook e Instagram usan sesiones autenticadas. Cuando alguien pide una publicación privada, los servidores de Meta revisan las cookies del navegador para saber si esa cuenta tiene permiso para verla:
+*Vídeos públicos:* el archivo es accesible para cualquiera, sin cookies.
+*Vídeos privados:* si un servidor automático pide la URL, Meta detecta que no hay una sesión autorizada y corta la conexión con un *403 Forbidden* o redirige al inicio de sesión.
+*La ventaja del navegador:* al abrir la publicación privada con tu cuenta, tu navegador se identifica ante Meta. A cambio, Meta le envía el código HTML de la página con las direcciones temporales del vídeo.
+Instrucciones paso a paso por navegador
+Inicia sesión en Facebook o Instagram en Chrome/Brave.
+Abre la publicación del vídeo privado en una pestaña.
+Pégalo en downsocial y haz clic en *Extraer vídeo privado*.
+Abre el vídeo privado en Edge con tu cuenta autorizada.
+Pega el código en el cuadro de arriba para extraer el vídeo.
+Ve a la publicación privada en Firefox.
+Pégalo en el Descargador Privado de downsocial y descarga el MP4.
+En Safari, ve a *Ajustes / Preferencias &gt; Avanzado*.
+Marca la casilla [1]«Mostrar el menú Desarrollo en la barra de menús»[/].
+Ve a tu vídeo privado de Facebook o Instagram.
+Copia todo el HTML y pégalo en downsocial.
+Abre Chrome o Samsung Internet en Android e inicia sesión en Facebook/Instagram.
+Abre la URL de la publicación privada.
+Toca la barra de direcciones, ve al principio de la URL y escribe `view-source:` (p. ej. `view-source:https://www.facebook.com/...`).
+Toca Intro. Aparece el código. Selecciónalo todo, cópialo y pégalo en downsocial.
+Así se protege tu privacidad:
+No pedimos contraseñas ni datos de acceso.
+El HTML se analiza en tu propio navegador.
+El vídeo pasa por nuestro servidor hasta tu dispositivo sin guardarse.
+Preguntas frecuentes
+Los vídeos privados de Facebook e Instagram solo cargan para usuarios autorizados. Si has iniciado sesión como amigo o seguidor aprobado, tu navegador recibe el vídeo. Al copiar el código HTML y pegarlo en downsocial, nuestro analizador encuentra el enlace MP4 sin necesitar tus datos de acceso.
+No. downsocial NUNCA pide la contraseña, el correo ni los datos de acceso de tus redes. La extracción usa solo el código HTML que tu navegador ya cargó.
+No. Los servidores de Meta controlan los permisos. Si tu cuenta no está aceptada como amigo o seguidor, no enviarán el vídeo a tu navegador. Debes tener permiso para verlo.
+En navegadores móviles como Chrome o Samsung Internet en Android, abre la página del vídeo, toca la barra de direcciones y escribe view-source: al principio (por ejemplo: view-source:https://www.facebook.com/...). Pulsa Intro, copia el texto y pégalo en downsocial.
+Sí, si eres miembro del grupo de Facebook y puedes ver el vídeo en tu navegador. Copiar el código fuente permite extraerlo. Guarda solo contenido que tengas permiso para conservar.
+No. El HTML se analiza en tu navegador y el vídeo pasa por nuestro servidor sin guardarse. No se almacenan contraseñas ni vídeos.
+La mejor versión que aparece en el código de la página, en HD cuando está disponible, además de la opción de extraer el audio en MP3.
+Sí, el descargador de vídeos privados es gratis, sin suscripción y sin ventanas emergentes.
+Cómo descargar vídeos privados en el navegador: resumen rápido
+Como los vídeos privados de Facebook e Instagram requieren identificación, los servidores automáticos no pueden leerlos. Para descargar un vídeo privado que tienes permiso para ver, ábrelo en el navegador, pulsa
+Ctrl + U
+(o escribe
+view-source:
+en el móvil) para ver el código HTML, cópialo y pégalo en el cuadro de abajo. downsocial extraerá el vídeo MP4 para que lo guardes en tu ordenador o móvil sin compartir tu contraseña.
+Pega el enlace del vídeo privado de Facebook o Instagram (p. ej. https://www.facebook.com/...)
+Campo para la URL del vídeo privado
+Abrir en otra pestaña
+Copiar enlace view-source:
+Atajos de teclado para ver el código fuente:
+Google Chrome, Microsoft Edge, Brave (Windows/Linux):
+Pulsa
+Ctrl
+Mozilla Firefox (Windows/Linux):
+Apple Mac (Chrome, Edge, Firefox, Brave):
+Cmd ⌘
+Opción ⌥
+Apple Safari en Mac:
+Activa el menú Desarrollo en Ajustes de Safari &gt; Avanzado y pulsa
+Cuando se abra la pestaña del código, selecciona todo el texto (
+Ctrl + A
+), cópialo (
+Ctrl + C
+) y pégalo en el cuadro de abajo.
+Pega aquí todo el código HTML de la página (empieza por <!DOCTYPE html> o <html>)...
+Campo para el código HTML de la página
+0 caracteres (0 KB)
+Pegar del portapapeles
+Borrar
+Tu navegador no admite la etiqueta de vídeo.
+Descargar MP4 HD
+Alta definición (mejor calidad)
+Descargar MP4 SD
+Definición estándar
+Extraer audio MP3
+Solo audio HQ
+Copiar enlace del archivo
+Consejo:
+Si el vídeo se abre en otra pestaña en vez de descargarse, haz clic derecho en él (o mantén pulsado en el móvil) y elige
+«Guardar vídeo como...»
+o
+«Descargar vídeo»
+Google Chrome y Brave
+(o
+Cmd + Opción + U
+en Mac).
+Se abre una pestaña con el código HTML. Pulsa
+y luego
+para copiarlo todo.
+Microsoft Edge
+Haz clic derecho en una zona vacía de la página y elige
+«Ver código fuente de la página»
+(o pulsa
+para seleccionar todo el código y luego
+Mozilla Firefox
+(Mac:
+Cmd + U
+) o haz clic derecho &gt;
+«Ver código fuente de la página»
+Selecciona todo el código HTML con
+y cópialo con
+Apple Safari (Mac)
+Haz clic en
+Desarrollo &gt; Mostrar código fuente de la página
+Web móvil (Android)
+Tu privacidad
+¿Cómo funciona el Descargador de Vídeos Privados?
+¿Tengo que introducir mi contraseña de Facebook o Instagram?
+¿Puedo descargar un vídeo privado si no soy seguidor o amigo?
+¿Cómo veo el código fuente en el navegador del móvil?
+¿Puedo descargar vídeos de grupos cerrados o secretos de Facebook?
+¿Guarda downsocial el HTML copiado o los vídeos privados en sus servidores?
+¿Qué calidad de vídeo hay para las descargas privadas?
+¿Es gratis el Descargador Privado de downsocial?

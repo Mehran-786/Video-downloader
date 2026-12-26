@@ -1,0 +1,15 @@
+Über den YouTube-Video-Downloader | downsocial
+Wofür dieses YouTube-Tool gedacht ist, warum es kein 4K verspricht und welche offiziellen Offline-Möglichkeiten YouTube selbst bietet.
+Über den YouTube-Downloader
+Ein kleines Tool für einfache Zwecke: ein Video oder ein Short als Datei, die auf jedem Gerät läuft.
+Wofür es gut ist
+Am meisten hilft es bei Vorlesungen, Anleitungen, Interviews und deinen eigenen älteren Uploads. Eine 360p-Datei ist klein, startet sofort und ist auf dem Handy gut lesbar. Zum Hören reicht meist die MP3-Schaltfläche.
+Was wir bewusst nicht versprechen
+Viele Seiten werben bei jedem Video mit 4K. Wir haben getestet, was unser Server wirklich bekommt, und genau das aufgeschrieben. Wird das Ergebnis besser, ändern sich auch die Zahlen hier.
+Offizielle Alternativen
+*YouTube Premium* bietet Offline-Wiedergabe in der App.
+In *YouTube Studio* kannst du deine eigenen Uploads herunterladen.
+*Der Ersteller* gibt dir auf Nachfrage vielleicht die Originaldatei.
+Wenn eine davon passt, nutze sie zuerst.
+Kein Teil von Google
+downsocial ist unabhängig. Google und YouTube betreiben, sponsern oder genehmigen dieses Tool nicht.

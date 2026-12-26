@@ -1,0 +1,22 @@
+Funciones del descargador universal | downsocial
+Cómo el descargador universal detecta plataformas, sigue enlaces cortos, bloquea webs no compatibles y ofrece los mismos cuatro botones en cada red.
+Funciones del Descargador Universal
+Esta herramienta trata del propio enlace: reconocerlo, expandirlo con seguridad y encontrar el archivo que hay detrás.
+Detección de enlaces
+La dirección decide el camino. Las publicaciones de Threads y Snapchat se leen directamente de sus páginas públicas. Las demás plataformas pasan por un extractor general. Si el primer intento falla, se prueba automáticamente un segundo método.
+Redirecciones seguras
+Los enlaces cortos se expanden en el servidor. Cada salto se compara con una lista de plataformas compatibles, así que un enlace que lleva a otro sitio se detiene.
+Resultados
+Botón
+Archivo
+Cuándo aparece
+MP4 más alto con sonido
+MP4 más pequeño
+192 kbps
+128 kbps
+JPG
+Publicaciones con foto de Threads
+Velocidad
+Una solicitud normal tarda unos segundos. YouTube puede tardar mucho más, porque a veces hay que probar varios métodos hasta que uno funciona.
+Abrir el Descargador Universal
+Descargador Universal

@@ -1,55 +1,52 @@
-# downsocial YouTube Video Downloader
-Source: https://downsocial.net/youtube-downloader/
-Last Updated: October 3, 2026
+# downsocial YouTube Downloader
 
-## Quick Answer
-To download a YouTube video or Short, copy the video link from the browser address bar or YouTube app (Share > Copy Link), paste it into downsocial.net/youtube-downloader/, click "Download Video", and select HD MP4 (1080p/4K) or 320kbps MP3 audio. The service is 100% free, requires no login or app installation, contains zero ads, and works across iPhone, Android, Windows, Mac, and Linux.
+> Take YouTube offline. Paste a video or Shorts link and save it as MP4, or turn it into an MP3 for the road. Free, no login and nothing to install.
 
-## Product Overview
-downsocial YouTube Video Downloader is a high-speed web utility dedicated to converting public YouTube video and Shorts links into permanent offline files. It acts as an ad-free, high-speed alternative to Y2Mate, SaveFrom, and SSYouTube without pop-ups, malware, watermarks, or account credential requirements.
+Last updated: 2026-12-27
 
-## At a Glance Specifications
-- Supported content: Public YouTube videos, YouTube Shorts, music videos, educational lectures, and podcasts.
-- Accepted URL formats: youtube.com/watch?v=..., youtu.be/..., and youtube.com/shorts/...
-- Output formats: MP4 video (720p, 1080p Full HD, 1440p 2K, 2160p 4K UHD), MP3 audio (192 kbps and 320 kbps).
-- Audio conversion: Dedicated real-time FFmpeg audio transcoding engine.
-- Pricing: 100% Free with unlimited downloads.
-- Authentication: No Google login, username, password, or cookies required.
-- Watermark: Zero watermarks added.
-- Compatibility: Safari (iOS/macOS), Chrome (Android/Windows/macOS), Firefox, Edge, Brave.
-- File storage: Zero permanent server storage. Transient, direct stream pipeline only.
-- Limitations: Only public videos are supported. Private videos or paid channel memberships cannot be downloaded.
+## Pages
+- [YouTube Video Downloader: Shorts, MP4 & MP3 | downsocial](https://downsocial.net/youtube-downloader/): Take YouTube offline. Paste a video or Shorts link and save it as MP4, or turn it into an MP3 for the road. Free, no login and nothing to install.
+- [Features](https://downsocial.net/youtube-downloader/features.html): What the YouTube downloader can and cannot do: watch links, Shorts, 192 kbps MP3, why many files are 360p and why some videos trigger a bot check.
+- [About](https://downsocial.net/youtube-downloader/about.html): What this YouTube tool is meant for, why it does not promise 4K and which official options YouTube offers for offline viewing.
+- [Contact](https://downsocial.net/youtube-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/youtube-downloader/privacy.html): How YouTube links are processed here, what Google can see when a preview plays, and which technical data our server keeps for troubleshooting.
+- [Terms of Service](https://downsocial.net/youtube-downloader/terms.html): When you may use the YouTube downloader: your own uploads, Creative Commons videos and content you have permission to save. Read the full terms.
 
-## Supported YouTube Link Types
-| Link Type | Format Pattern | Status |
-| --- | --- | --- |
-| Standard Video | `youtube.com/watch?v=...` | Supported (Up to 4K UHD MP4) |
-| YouTube Short | `youtube.com/shorts/...` | Supported (1080p Full HD MP4) |
-| Short Share Link | `youtu.be/...` | Supported (Public) |
-| Music / Audio | `youtube.com/watch?v=...` | Supported (320kbps MP3) |
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)
 
-## How to Copy a YouTube Link
-- YouTube Mobile App (iOS & Android): Tap the "Share" icon below any video or Short, then tap "Copy Link".
-- YouTube on Web (Desktop): Right-click the video and click "Copy video URL", or copy the URL directly from the address bar.
+## Questions and answers
 
-## How to Download YouTube Videos by Device
-- iPhone & iPad: Open downsocial.net/youtube-downloader/ in Safari. Paste the link and tap "Download Video". Select "Video (HD)" and tap Download. Safari saves the file into Downloads. Open the file in Files, tap the Share icon, and select "Save Video" to export directly to the iOS Photos Camera Roll.
-- Android: Open Chrome, paste the YouTube link into downsocial, click "Download Video", and select "Video (HD)". The MP4 file downloads straight into the Downloads folder and displays immediately in your Gallery app.
-- Windows & Mac: Paste the link into downsocial in any browser, click "Download Video", and select your quality. The file downloads directly to your PC's browser download folder.
+### How do I download a YouTube video?
+Copy the link from YouTube with Share, then Copy link. Paste it into the box on this page, tap Download Video and choose a video or MP3 button.
 
-## Frequently Asked Questions (FAQ)
+### What quality are the YouTube downloads?
+Often 360p. YouTube stores 1080p and 4K as separate silent video and audio streams, and this tool delivers the version that already has both.
 
-### Q1. How do I download YouTube videos and Shorts for free?
-Copy the link from YouTube, paste it into downsocial.net/youtube-downloader/, click "Download Video", and select Video (HD) or Audio (HQ MP3). The file downloads directly to your device.
+### Can I download YouTube videos in 1080p or 4K here?
+Usually not. For your own uploads, YouTube Studio lets you download your videos, and YouTube Premium offers official offline viewing.
 
-### Q2. Can I download YouTube Shorts with sound?
-Yes! All YouTube Shorts downloaded through downsocial include full original synchronized stereo audio in crisp 1080p MP4 format.
+### Can I download YouTube Shorts?
+Yes. Paste a youtube.com/shorts link or the share link from the app.
 
-### Q3. How do I convert YouTube videos to MP3 audio?
-Paste any YouTube link and click "Audio (HQ MP3)". Our backend FFmpeg engine extracts the soundtrack into a genuine 192kbps/320kbps MP3 audio file in seconds.
+### What does "Sign in to confirm you are not a bot" mean?
+YouTube sometimes blocks requests from servers and asks for a sign-in. The video itself is fine. Wait a while and try again, or try another video.
 
-### Q4. Why is downsocial better than Y2Mate and SaveFrom?
-Unlike Y2Mate or SaveFrom, which bombard users with pop-under ads, notification malware prompts, and slow download caps, downsocial is 100% ad-free, runs on high-speed servers, and never redirects you to malicious sites.
+### Can I download a whole playlist?
+No. Only the single video in the link is prepared.
 
-### Q5. What resolutions are supported for YouTube downloads?
-We support 720p HD, 1080p Full HD, 1440p (2K), and 2160p (4K UHD) depending on the maximum resolution uploaded by the creator.
+### What is the MP3 quality?
+HQ is 192 kbps and Normal is 128 kbps.
+
+### Why does YouTube take longer than other sites?
+YouTube checks servers more strictly, so the tool may try several methods. It can take up to a minute before you see a result.
+
+### Is it allowed to download YouTube videos?
+YouTube's terms generally do not allow downloading unless YouTube shows a download button or you have permission. Copyright law applies too. Use the tool for your own videos, or for content whose licence or owner allows it.

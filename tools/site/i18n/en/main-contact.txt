@@ -1,0 +1,16 @@
+Contact downsocial Support
+Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+One support desk handles every downsocial tool: YouTube, TikTok, Instagram, Facebook, Snapchat and Threads.
+Email us
+Write to [1]downsocial.net@gmail.com[/]. We usually reply within one to two business days.
+Reporting a link that will not download
+Please include these three things so we can reproduce the problem:
+The full public link you pasted
+Your device and browser, for example iPhone with Safari or Windows with Chrome
+The message you saw on screen
+Check this first
+Open the link in a private browser window. If you cannot watch the video there without logging in, it is not public and the downloader cannot fetch it.
+Copyright and removal requests
+We do not host videos. If you own content and want a specific link blocked in our tools, email us with the subject "Copyright request", the exact link and proof that you are the rights holder.
+Privacy questions
+Read the [1]Privacy Policy[/] first. If something is unclear, email us with the subject "Privacy".

@@ -1,0 +1,23 @@
+Descargador de Threads: vídeo, foto y MP3 | downsocial
+Cómo el descargador de Threads encuentra la publicación correcta en una conversación, guarda vídeo o foto, acepta threads.net y threads.com, y dónde se detiene.
+Funciones del Descargador de Threads
+Threads mezcla texto, fotos, vídeo y respuestas en una página. Estas funciones sirven para sacar justo lo que has pedido.
+Encontrar la publicación exacta
+El código corto del enlace se compara con las publicaciones de la página y solo se usa el archivo de la que coincide. Sin ese paso, un descargador puede devolver fácilmente el vídeo de una respuesta o una sugerencia.
+Tres formas de leer una publicación
+La herramienta prueba primero la página normal y luego la inserción pública que usan las webs. Si ninguna funciona, comprueba si la misma publicación existe en Instagram.
+Tipos de archivo
+Contenido
+Botones
+MP4
+Sonido de un vídeo
+192 y 128 kbps
+Un botón de imagen
+Vista previa
+Meta no siempre permite reproducir sus archivos en otras webs. Cuando pasa eso, la vista previa se carga a través de nuestro servidor y puede tardar un poco más.
+Límites
+Un archivo por enlace
+Sin descarga de perfiles
+Sin encuestas, texto ni comentarios
+Sin publicaciones de perfiles privados
+Abrir el Descargador de Threads

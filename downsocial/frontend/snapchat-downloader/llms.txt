@@ -1,19 +1,23 @@
-# downsocial Snapchat Video Downloader
-> Free online tool to download Snapchat Spotlight Videos, Public Stories, and MP3 audio clips without watermarks, logins, or creator notifications.
+# downsocial Snapchat Downloader
 
-## Canonical URL
-- https://downsocial.net/snapchat-downloader/
+> Catch Snapchat Spotlight videos before they disappear. Paste the link and save the full vertical video or its sound as MP3. Free, no Snapchat login.
 
-## Documentation & Full Information
-- Full specification: https://downsocial.net/snapchat-downloader/llms-full.txt
-- Terms of Service: https://downsocial.net/snapchat-downloader/terms.html
-- Privacy Policy: https://downsocial.net/snapchat-downloader/privacy.html
-- About Service: https://downsocial.net/snapchat-downloader/about.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- Snapchat Spotlight Video Downloader in original 1080p Full HD (60fps)
-- Public Snapchat Story Saver (within active 24h window)
-- Spotlight to MP3 audio converter (192kbps - 320kbps)
-- 100% Anonymous: Zero notifications or screenshot alerts to creators
-- Zero watermarks added, zero ads, zero accounts required
-- Fast, secure cloud-powered extraction across iOS, Android, and PC
+## Pages
+- [Snapchat Spotlight Downloader: Save Free | downsocial](https://downsocial.net/snapchat-downloader/): Catch Snapchat Spotlight videos before they disappear. Paste the link and save the full vertical video or its sound as MP3. Free, no Snapchat login.
+- [Features](https://downsocial.net/snapchat-downloader/features.html): Features of the Snapchat downloader: public Spotlight videos in vertical MP4, sound as MP3, no login, and a clear list of Snaps that cannot be saved.
+- [About](https://downsocial.net/snapchat-downloader/about.html): Why this Snapchat tool is limited to public Spotlight videos and how it respects the private nature of Snaps, chats and friends-only Stories.
+- [Contact](https://downsocial.net/snapchat-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/snapchat-downloader/privacy.html): No Snapchat login, no access to friends or chats. Read what our server handles when you paste a public Spotlight link and what it never sees.
+- [Terms of Service](https://downsocial.net/snapchat-downloader/terms.html): Use the Snapchat downloader for public Spotlight videos only. Never use a saved clip to embarrass, harass or impersonate the person in it.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

@@ -1,0 +1,17 @@
+Privacidade do baixador do Snapchat | downsocial
+Sem login no Snapchat, sem acesso a amigos ou conversas. Veja o que nosso servidor processa quando você cola um link público do Spotlight e o que ele nunca vê.
+Política de Privacidade do Baixador do Snapchat
+Esta ferramenta não tem ligação com sua conta do Snapchat, então não vê seus amigos, conversas, snaps, localização ou Memórias.
+O que o criador vê
+Nada da nossa parte. Nosso servidor abre a página pública como qualquer visitante, e nenhum nome acompanha essa visita.
+O que a Snap pode ver
+Se a prévia tocar no seu navegador, ela pode ser carregada dos servidores do Snapchat, que então recebem seu endereço IP. O arquivo salvo chega pelo nosso servidor.
+Cuidado com imitações
+Nunca pediremos a senha do Snapchat, um código de verificação ou uma "verificação de Snap score". Uma página que faça isso com nosso nome não é nossa. Avise a gente.
+Dados que processamos
+O link público, guardado com o resultado por cerca de dois minutos
+Seu endereço IP, para os limites de pedidos
+Registros de operação que podem conter o link e uma mensagem de erro
+Dados no seu celular ou computador
+O tema e três links recentes ficam no navegador. Em um aparelho compartilhado, limpe os dados do site ao terminar.
+downsocial.net@gmail.com

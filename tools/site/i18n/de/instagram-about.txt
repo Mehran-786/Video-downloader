@@ -1,0 +1,26 @@
+Über den Instagram-Video-Downloader | downsocial
+Der Instagram-Downloader von downsocial: was er aus öffentlichen Reels und Beiträgen speichert, wie er im Hintergrund arbeitet und wo seine Grenzen sind.
+Über den Instagram-Video-Downloader von downsocial
+Zuletzt aktualisiert: 27. Dezember 2026
+Der Instagram-Video-Downloader von downsocial ist ein kostenloses Web-Tool, das öffentliche Instagram-Reels und Videobeiträge als MP4 oder ihren Ton als MP3 speichert. Er läuft im Browser und braucht keine Software, keine Erweiterung und keine Zugangsdaten.
+Warum wir einen eigenen Instagram-Downloader gebaut haben
+Instagram verhält sich bei Besuchern anders als bei angemeldeten Nutzern. Reels und Videos öffentlicher Konten sind für alle offen, die meisten Storys und alle privaten Profile dagegen nicht. Ein Tool nur für Instagram kann klar sagen, was was ist.
+Was das Tool macht
+Nimmt Links zu öffentlichen Reels und Videobeiträgen an, auch Teilen-Links.
+Bietet die beste Version, die Instagram liefert, eine kleinere, falls vorhanden, und MP3 mit 192 oder 128 kbps.
+Zeigt eine Vorschau, damit du das Video vor dem Speichern prüfen kannst.
+Überträgt Dateien direkt auf dein Gerät, ohne sie dauerhaft auf unseren Servern zu speichern.
+Was es nicht macht
+Es kann keine Inhalte privater Instagram-Konten laden. Ist ein Profil privat, sehen nur bestätigte Follower die Medien.
+Es fragt nie nach deinem Instagram-Nutzernamen, Passwort, Zwei-Faktor-Code oder deinen Sitzungs-Cookies.
+Es verändert Videos nicht und skaliert sie nicht künstlich hoch; die Qualität hängt vom Upload des Erstellers ab.
+So funktioniert die Technik
+Gibst du eine Instagram-URL ein, folgt unser Server den Weiterleitungen und prüft, ob der Beitrag öffentlich ist. Dann fragt er die CDN-Links ab und liest die verfügbaren Video- und Tonspuren. Beim Klick auf Herunterladen leitet der Server die Datei direkt an deinen Browser weiter. Für MP3 holt FFmpeg den Ton heraus und wandelt ihn in Echtzeit um.
+Unsere Grundsätze zum Datenschutz
+*Keine Profile:* Wir speichern keine heruntergeladenen Videos und legen kein Profil darüber an, was du sicherst. Die Datenschutzerklärung beschreibt die kurzen technischen Protokolle.
+*Klare Erwartungen:* Wir sagen offen, was bei öffentlichen und privaten Konten geht und welche Videoqualität realistisch ist.
+*Respekt vor Erstellern:* downsocial ist für die private Offline-Nutzung gedacht. Hinweise zum Urheberrecht stehen in unseren [1]Nutzungsbedingungen[/].
+Unabhängigkeit und Markenhinweis
+downsocial ist ein unabhängiges Tool und nicht mit Instagram, Meta Platforms, Inc. oder deren Tochterfirmen verbunden, von ihnen empfohlen oder gesponsert. Instagram ist eine eingetragene Marke von Meta Platforms, Inc.
+Kontakt und Feedback
+Ein Problem gefunden oder eine Idee? Besuche unsere [1]Kontaktseite[/] oder schreib direkt an [2]downsocial.net@gmail.com[/].

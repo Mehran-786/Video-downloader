@@ -1,0 +1,17 @@
+Snapchat Downloader Privacy Policy | downsocial
+No Snapchat login, no access to friends or chats. Read what our server handles when you paste a public Spotlight link and what it never sees.
+Snapchat Downloader Privacy Policy
+This tool has no connection to your Snapchat account, so it cannot see your friends, chats, Snaps, location or Memories.
+What the creator sees
+Nothing from us. Our server opens the public page like any other visitor, and no name is attached to that visit.
+What Snap can see
+If the preview plays in your browser, it may load from Snapchat's media servers, which then receive your IP address. The saved file comes through our server.
+Beware of look-alikes
+We will never ask for a Snapchat password, a verification code or a "Snap score check". A page that does so under our name is not ours. Please report it to us.
+Data we process
+The public link, held with its result for about two minutes
+Your IP address, for request limits
+Operational logs that can contain the link and an error message
+Data on your phone or computer
+The theme and three recent links live in browser storage. On a shared device, clear the site data when you are done.
+downsocial.net@gmail.com

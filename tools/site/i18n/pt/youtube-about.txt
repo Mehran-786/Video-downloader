@@ -1,0 +1,15 @@
+Sobre o baixador de vídeos do YouTube | downsocial
+Para que serve esta ferramenta do YouTube, por que ela não promete 4K e quais opções oficiais o YouTube oferece para assistir offline.
+Sobre o Baixador do YouTube
+Uma ferramenta pequena para necessidades simples: um vídeo ou um Short, salvo em um arquivo que abre em qualquer aparelho.
+Onde ele ajuda mais
+Aulas, tutoriais, entrevistas e seus próprios vídeos antigos são os melhores casos. Um arquivo de 360p é pequeno, começa na hora e fica bem legível no celular. Para ouvir, o botão MP3 costuma bastar.
+O que decidimos não prometer
+Muitas páginas anunciam 4K para todo vídeo. Nós testamos o que o nosso servidor recebe de verdade e escrevemos isso. Se o resultado melhorar, os números deste site mudam junto.
+Alternativas oficiais
+O *YouTube Premium* permite assistir offline dentro do app.
+O *YouTube Studio* deixa você baixar seus próprios vídeos.
+*O criador* pode oferecer o arquivo original se você pedir.
+Se uma delas servir, use-a primeiro.
+Não faz parte do Google
+O downsocial é independente. Google e YouTube não administram, patrocinam nem aprovam esta ferramenta.

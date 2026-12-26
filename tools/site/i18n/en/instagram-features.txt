@@ -1,0 +1,25 @@
+Instagram Downloader Features: Reels &amp; MP3 | downsocial
+What the Instagram downloader handles well (public Reels and video posts with sound, MP3) and what it does not (private accounts, most Stories).
+Instagram Downloader Features
+The tool concentrates on what Instagram shows to visitors without an account: public Reels and video posts.
+Reels and video posts
+Portrait, square and landscape videos are all supported and keep their original shape. A test Reel of 39 seconds came out at 720 by 1280 pixels and about 7 MB, with sound.
+Audio
+HQ MP3 at 192 kbps
+Normal MP3 at 128 kbps
+A clear message when a Reel has no sound
+Works without your account
+If one way of reading a post fails, the server tries another. None of them involves your Instagram login.
+Support by content type
+Content
+Support
+Public Reels
+Public video posts
+Carousels
+Partial
+Photos
+Stories and Highlights
+Live videos
+Preview that keeps working
+Instagram often stops its videos from playing on other websites. The preview then switches to our server automatically.
+Open the Instagram Downloader

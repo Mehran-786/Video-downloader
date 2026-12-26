@@ -1,0 +1,22 @@
+Downloader universale: tutte le funzioni | downsocial
+Come il downloader universale rileva le piattaforme, segue i link brevi, blocca i siti non supportati e offre gli stessi quattro pulsanti per ogni rete.
+Funzioni del Downloader Universale
+Questo strumento si occupa del link: riconoscerlo, espanderlo in sicurezza e trovare il file che c'è dietro.
+Rilevamento del link
+L'indirizzo decide il percorso. I post di Threads e Snapchat vengono letti direttamente dalle loro pagine pubbliche. Le altre piattaforme passano da un estrattore generale. Se il primo tentativo fallisce, viene provato in automatico un secondo metodo.
+Reindirizzamenti sicuri
+I link abbreviati vengono espansi sul server. Ogni salto è confrontato con un elenco di piattaforme supportate, quindi un link che porta altrove viene fermato.
+Risultati
+Pulsante
+File
+Quando compare
+MP4 più alto con audio
+MP4 più piccolo
+192 kbps
+128 kbps
+JPG
+Post con foto di Threads
+Velocità
+Una richiesta normale richiede pochi secondi. YouTube può impiegare molto di più, perché a volte si provano diversi metodi prima di trovarne uno che funziona.
+Apri il Downloader Universale
+Downloader Universale

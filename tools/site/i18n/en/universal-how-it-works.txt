@@ -1,0 +1,21 @@
+How the Universal Downloader Works, Step by Step
+Follow one link from paste to saved file: platform detection, redirect checks, format selection, streaming and MP3 conversion explained in plain language.
+How the Universal Downloader Works
+This is the path a link takes between the moment you paste it and the moment a file lands on your device.
+1. You paste a link
+Your browser sends the link to the download server. It also remembers the link locally, so you can pick it again later.
+2. The server identifies the platform
+Short links are expanded first. If the final address is not one of the six supported platforms, the process ends with an error.
+3. The public post is read
+The server looks at the post the way a visitor without an account would. If a login is required, there is nothing for it to read.
+4. Versions are sorted
+Versions that contain both picture and sound are ranked by height. The tallest becomes HD and the smallest becomes Normal. Silent versions are used only when nothing else exists.
+5. You choose a button
+The file is streamed through the server to your browser in pieces. It is not saved on the server.
+6. MP3 is converted on the way
+If you pick audio, the soundtrack is converted to MP3 while it is being sent. That is why an MP3 can start a little slower than a video.
+Why a step can fail
+*Step 2:* the link is not from a supported platform.
+*Step 3:* the post is private, deleted, expired or limited by region or age.
+*Step 5:* the media address expired. Paste the link again to get a fresh one.
+*Step 6:* the video has no audio track.

@@ -1,0 +1,21 @@
+Come funziona il downloader universale, passo per passo
+Segui un link da quando lo incolli al file salvato: rilevamento, controllo dei reindirizzamenti, scelta del formato, trasferimento e conversione in MP3.
+Come funziona il Downloader Universale
+Ecco il percorso di un link dal momento in cui lo incolli a quando il file arriva sul tuo dispositivo.
+1. Incolli un link
+Il browser invia il link al server di download. Lo ricorda anche in locale, così puoi sceglierlo di nuovo più tardi.
+2. Il server identifica la piattaforma
+Prima vengono espansi i link brevi. Se l'indirizzo finale non è di una delle sei piattaforme supportate, il processo termina con un errore.
+3. Il post pubblico viene letto
+Il server vede il post come un visitatore senza account. Se serve l'accesso, non c'è nulla che possa leggere.
+4. Le versioni vengono ordinate
+Le versioni con immagine e audio sono ordinate per altezza. La più alta diventa HD e la più piccola Normale. Quelle mute si usano solo se non esiste altro.
+5. Scegli un pulsante
+Il file passa dal server al tuo browser a pezzi. Non viene salvato sul server.
+6. L'MP3 viene convertito lungo la strada
+Se scegli l'audio, il suono viene convertito in MP3 durante l'invio. Per questo un MP3 può partire un po' più lentamente di un video.
+Perché un passo può fallire
+*Passo 2:* il link non è di una piattaforma supportata.
+*Passo 3:* il post è privato, eliminato, scaduto o limitato per regione o età.
+*Passo 5:* l'indirizzo del file è scaduto. Incolla di nuovo il link per averne uno nuovo.
+*Passo 6:* il video non ha una traccia audio.

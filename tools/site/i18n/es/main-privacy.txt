@@ -1,0 +1,19 @@
+Política de privacidad | downsocial
+Qué procesa downsocial cuando pegas un enlace: resultados temporales, registros técnicos y ajustes guardados en tu navegador. Sin cuentas y sin vídeos guardados.
+Esta política cubre la web principal de downsocial y su descargador todo en uno. Cada herramienta dedicada tiene su propia política con detalles de esa plataforma.
+En resumen
+No hay cuentas, ni inicios de sesión en redes sociales, ni vídeos guardados. El enlace que pegas se usa para preparar tu descarga.
+Qué llega a nuestro servidor
+*El enlace que pegas.* El resultado se mantiene en memoria unos dos minutos para que las solicitudes repetidas sean más rápidas.
+*Tu dirección IP.* Se usa para aplicar límites por minuto que frenan los abusos.
+*Registros técnicos.* Nuestro servidor y el proveedor de alojamiento guardan registros de funcionamiento, que pueden incluir el enlace solicitado, la hora y los errores. Los usamos para resolver problemas.
+Qué se queda en tu navegador
+Tu tema y tus tres últimos enlaces pegados se guardan en el almacenamiento local. Se eliminan al borrar los datos del sitio en tu navegador.
+Otras empresas implicadas
+Google Fonts y Cloudflare entregan fuentes e iconos y pueden ver tu dirección IP.
+Las vistas previas pueden cargarse directamente desde la plataforma de origen.
+Vercel aloja las páginas y Render aloja el servidor de descargas.
+Menores
+El sitio no está dirigido a menores de 13 años.
+Tus opciones
+Puedes preguntar qué datos tenemos sobre ti, o pedir que se eliminen, en [1]downsocial.net@gmail.com[/].

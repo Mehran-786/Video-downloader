@@ -1,0 +1,17 @@
+Confidentialité du téléchargeur TikTok | downsocial
+Ce que devient un lien TikTok collé ici, si TikTok peut vous voir, ce que notre serveur journalise et ce qui reste dans votre navigateur.
+Politique de confidentialité du Téléchargeur TikTok
+Vous ne vous connectez jamais à TikTok sur cette page, et nous ne demandons jamais votre nom d'utilisateur.
+TikTok peut-il voir que vous avez téléchargé une vidéo ?
+La demande de la vidéo vient de notre serveur. Votre navigateur charge toutefois une petite icône depuis tiktok.com quand un résultat s'affiche. TikTok peut donc voir votre adresse IP pour cette icône, mais pas quelle vidéo vous avez enregistrée chez nous.
+Liens vm.tiktok.com
+Un lien court peut être rattaché au compte qui l'a créé. Nous le suivons pour trouver la vidéo et n'en faisons rien d'autre.
+Cookies de TikTok
+TikTok donne à notre serveur des cookies de session temporaires, nécessaires pour récupérer le fichier. Ils appartiennent au serveur, pas à vous.
+Nos enregistrements
+Le lien TikTok et les erreurs éventuelles peuvent figurer dans les journaux de fonctionnement. Le résultat reste en mémoire environ deux minutes. Votre adresse IP sert aux limites de requêtes.
+Ce que garde votre navigateur
+Les liens récents et votre thème sont stockés localement sur votre appareil jusqu'à ce que vous les effaciez.
+Aucune vidéothèque
+Nous ne gardons aucune copie de vidéos ou de sons TikTok.
+Les demandes de confidentialité vont à [1]downsocial.net@gmail.com[/].

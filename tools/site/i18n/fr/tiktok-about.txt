@@ -1,0 +1,12 @@
+À propos du téléchargeur TikTok | downsocial
+Pourquoi ce téléchargeur TikTok existe, comment il enregistre les clips sans le logo mobile et ce que signifie respecter les créateurs quand on réutilise.
+À propos du Téléchargeur TikTok
+Cet outil enregistre un TikTok public à la fois, sans le logo qui saute d'un coin à l'autre.
+Pour ceux qui montent et archivent
+Un filigrane qui rebondit cache les visages et les sous-titres et gâche un clip que vous voulez garder dans vos archives. Les créateurs qui publient la même vidéo sur plusieurs réseaux ont besoin d'une copie propre de leur travail. C'est l'usage que nous avions en tête.
+Aucune astuce derrière le fichier propre
+Certains outils floutent ou rognent le logo. Celui-ci ne touche pas à l'image. Il télécharge une version qui n'a jamais reçu le tampon.
+Une copie propre a toujours un propriétaire
+Sans nom d'utilisateur à l'écran, on oublie vite qui a fait la vidéo. Si vous partagez quelque chose avec autorisation, citez le créateur par son nom.
+Qui le gère
+downsocial est un projet indépendant, sans lien avec TikTok ni ByteDance. Il existe des outils frères pour [1]d'autres réseaux[/].

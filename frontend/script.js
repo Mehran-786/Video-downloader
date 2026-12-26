@@ -1,384 +1,7 @@
 // ---------------------------------------------------------
-// 1. Translation Manager (Handles JSON fetching & DOM updates)
+// 1. Texts shown by scripts. Translated pages carry their own list in window.I18N
 // ---------------------------------------------------------
-class TranslationManager {
-    constructor() {
-        this.currentLang = localStorage.getItem('selectedLang') || 'en';
-        this.cache = {};
-        this.flatTranslations = {};
-    }
-
-    getPageKey() {
-        const p = window.location.pathname.toLowerCase();
-        if (p.includes('about')) return 'about';
-        if (p.includes('features')) return 'features';
-        if (p.includes('contact')) return 'contact';
-        if (p.includes('privacy')) return 'privacy';
-        if (p.includes('terms')) return 'terms';
-        if (p.includes('facebook')) return 'facebook';
-        if (p.includes('instagram')) return 'instagram';
-        if (p.includes('tiktok')) return 'tiktok';
-        if (p.includes('youtube')) return 'youtube';
-        if (p.includes('snapchat')) return 'snapchat';
-        if (p.includes('threads')) return 'threads';
-        if (p.includes('private')) return 'private';
-        return 'index';
-    }
-
-    // Flattens nested JSON for easy key mapping
-    flattenObject(ob) {
-        let toReturn = {};
-        for (let i in ob) {
-            if (!ob.hasOwnProperty(i)) continue;
-            if (typeof ob[i] === 'object' && ob[i] !== null && !Array.isArray(ob[i])) {
-                let flatObject = this.flattenObject(ob[i]);
-                for (let x in flatObject) {
-                    if (!flatObject.hasOwnProperty(x)) continue;
-                    toReturn[x] = flatObject[x];
-                }
-            } else {
-                toReturn[i] = ob[i];
-            }
-        }
-        return toReturn;
-    }
-
-    async changeLanguage(lang) {
-        this.currentLang = lang;
-        localStorage.setItem('selectedLang', lang);
-
-        if (!this.cache[lang]) {
-            try {
-                let response = await fetch(`locales/${lang}.json`);
-                if (!response.ok) response = await fetch(`../shared/locales/${lang}.json`);
-                if (!response.ok) response = await fetch(`../locales/${lang}.json`);
-                if (!response.ok) response = await fetch(`../../locales/${lang}.json`);
-                if (!response.ok) throw new Error('Translation file not found');
-                this.cache[lang] = await response.json();
-            } catch (error) {
-                console.error('Error loading language:', error);
-                if (lang !== 'en') this.changeLanguage('en'); // Fallback
-                return;
-            }
-        }
-
-        this.flatTranslations = this.flattenObject(this.cache[lang]);
-        this.applyTranslations(this.cache[lang]);
-
-        // RTL Support (Arabic and Urdu)
-        const isRtl = (lang === 'ar' || lang === 'ur');
-        document.documentElement.lang = lang;
-        document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
-        document.body.setAttribute('dir', isRtl ? 'rtl' : 'ltr');
-
-        // Dynamic Active Flag Icon Update
-        const flagMap = {'en': 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+DQogIDxwYXRoIGZpbGw9IiNiZDNkNDQiIGQ9Ik0wIDBoNjQwdjQ4MEgweiIvPg0KICA8cGF0aCBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMzciIGQ9Ik0wIDU1LjVoNjQwTTAgMTI5LjVoNjQwTTAgMjAzLjVoNjQwTTAgMjc3LjVoNjQwTTAgMzUxLjVoNjQwTTAgNDI1LjVoNjQwIi8+DQogIDxwYXRoIGZpbGw9IiMxOTJmNWQiIGQ9Ik0wIDBoMjYwdjI1OUgweiIvPg0KICA8IS0tIFN0YXJzIHBhdHRlcm4gLS0+DQogIDxnIGZpbGw9IiNmZmYiPg0KICAgIDxnIGlkPSJzMSI+DQogICAgICA8ZyBpZD0iczIiPg0KICAgICAgICA8cG9seWdvbiBpZD0ic3RhciIgcG9pbnRzPSIwLC0xMCAyLjksLTIuMiA5LjUsLTIuMiA0LjEsMS44IDYuMiw4LjEgMCw0IC02LjIsOC4xIC00LjEsMS44IC05LjUsLTIuMiAtMi45LC0yLjIiLz4NCiAgICAgICAgPHVzZSBocmVmPSIjc3RhciIgeD0iNDMuMyIvPg0KICAgICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSI4Ni42Ii8+DQogICAgICAgIDx1c2UgaHJlZj0iI3N0YXIiIHg9IjEzMCIvPg0KICAgICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSIxNzMuMyIvPg0KICAgICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSIyMTYuNiIvPg0KICAgICAgPC9nPg0KICAgICAgPHVzZSBocmVmPSIjczIiIHk9IjU2Ii8+DQogICAgICA8dXNlIGhyZWY9IiNzMiIgeT0iMTEyIi8+DQogICAgICA8dXNlIGhyZWY9IiNzMiIgeT0iMTY4Ii8+DQogICAgICA8dXNlIGhyZWY9IiNzMiIgeT0iMjI0Ii8+DQogICAgPC9nPg0KICAgIDxnIGlkPSJzMyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjEuNiwgMjgpIj4NCiAgICAgIDxwb2x5Z29uIHBvaW50cz0iMCwtMTAgMi45LC0yLjIgOS41LC0yLjIgNC4xLDEuOCA2LjIsOC4xIDAsNCAtNi4yLDguMSAtNC4xLDEuOCAtOS41LC0yLjIgLTIuOSwtMi4yIi8+DQogICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSI0My4zIi8+DQogICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSI4Ni42Ii8+DQogICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSIxMzAiLz4NCiAgICAgIDx1c2UgaHJlZj0iI3N0YXIiIHg9IjE3My4zIi8+DQogICAgICA8dXNlIGhyZWY9IiNzdGFyIiB4PSIyMTYuNiIgeT0iMCIvPg0KICAgIDwvZz4NCiAgICA8dXNlIGhyZWY9IiNzMyIgeT0iNTYiLz4NCiAgICA8dXNlIGhyZWY9IiNzMyIgeT0iMTEyIi8+DQogICAgPHVzZSBocmVmPSIjczMiIHk9IjE2OCIvPg0KICA8L2c+DQo8L3N2Zz4=', 'es': 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+DQogIDxwYXRoIGZpbGw9IiNhYTE1MWIiIGQ9Ik0wIDBoNjQwdjQ4MEgweiIvPg0KICA8cGF0aCBmaWxsPSIjZjFiZjAwIiBkPSJNMCAxMjBoNjQwdjI0MEgweiIvPg0KICA8IS0tIFNwYW5pc2ggQ29hdCBvZiBhcm1zIHNpbXBsaWZpZWQgcmVwcmVzZW50YXRpb24gZm9yIGZsYWcgaWNvbiAtLT4NCiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTgwLCAyNDApIHNjYWxlKDAuNjUpIj4NCiAgICA8IS0tIENyb3duIC0tPg0KICAgIDxwYXRoIGZpbGw9IiNkNDliMDAiIGQ9Ik0tMzAsLTc1IEwtNDAsLTUwIEwtMTAsLTU1IEwwLC03OCBMMTAsLTU1IEw0MCwtNTAgTDMwLC03NSBaIi8+DQogICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii04MiIgcj0iNiIgZmlsbD0iI2ZmMDAwMCIvPg0KICAgIDwhLS0gUGlsbGFycyBvZiBIZXJjdWxlcyAtLT4NCiAgICA8cmVjdCB4PSItNjUiIHk9Ii0zMCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjcwIiBmaWxsPSIjYzBjMGMwIiByeD0iMyIvPg0KICAgIDxyZWN0IHg9IjUzIiB5PSItMzAiIHdpZHRoPSIxMiIgaGVpZ2h0PSI3MCIgZmlsbD0iI2MwYzBjMCIgcng9IjMiLz4NCiAgICA8cGF0aCBmaWxsPSIjYWExNTFiIiBkPSJNLTcyLCAtNSBoMjYgdjggaC0yNiB6IE00NiwgLTUgaDI2IHY4IGgtMjYgeiIvPg0KICAgIDwhLS0gU2hpZWxkIC0tPg0KICAgIDxwYXRoIGQ9Ik0tNDAsLTMwIGg4MCB2NTAgYzAsMzAgLTQwLDUwIC00MCw1MCBjMCwwIC00MCwtMjAgLTQwLC01MCB6IiBmaWxsPSIjYWExNTFiIiBzdHJva2U9IiNmMWJmMDAiIHN0cm9rZS13aWR0aD0iNCIvPg0KICAgIDwhLS0gU2hpZWxkIHF1YXJ0ZXJzIC0tPg0KICAgIDxwYXRoIGQ9Ik0tMzYsLTI2IGgzNiB2MzYgaC0zNiB6IiBmaWxsPSIjYWExNTFiIi8+DQogICAgPHBhdGggZD0iTTAsLTI2IGgzNiB2MzYgaC0zNiB6IiBmaWxsPSIjZmZmZmZmIi8+DQogICAgPHBhdGggZD0iTS0zNiwxMCBoMzYgdjMwIGMwLDEwIDEwLDIwIDIwLDI1IGgtMjAgdi0yNSB6IiBmaWxsPSIjZjFiZjAwIi8+DQogICAgPHBhdGggZD0iTTAsMTAgaDM2IHYyNSBjLTEwLDUgLTIwLDEwIC0yMCwyMCB2LTIwIGgtMTYgeiIgZmlsbD0iI2FhMTUxYiIvPg0KICAgIDwhLS0gQ2VudGVyIGluZXNjdXRjaGVvbiAtLT4NCiAgICA8ZWxsaXBzZSBjeD0iMCIgY3k9IjEwIiByeD0iMTAiIHJ5PSIxNCIgZmlsbD0iIzAwMzU4MCIgc3Ryb2tlPSIjYWExNTFiIiBzdHJva2Utd2lkdGg9IjIiLz4NCiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iMTAiIHI9IjQiIGZpbGw9IiNmMWJmMDAiLz4NCiAgPC9nPg0KPC9zdmc+', 'pt': 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+DQogIDxwYXRoIGZpbGw9IiNkYTI5MWMiIGQ9Ik0wIDBoNjQwdjQ4MEgweiIvPg0KICA8cGF0aCBmaWxsPSIjMDQ2YTM4IiBkPSJNMCAwaDI0MHY0ODBIMHoiLz4NCiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQwLCAyNDApIHNjYWxlKDAuOSkiPg0KICAgIDwhLS0gQXJtaWxsYXJ5IHNwaGVyZSAoeWVsbG93KSAtLT4NCiAgICA8Y2lyY2xlIHI9IjY1IiBmaWxsPSIjZjFiZjAwIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPg0KICAgIDxjaXJjbGUgcj0iNDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY4NTQwMCIgc3Ryb2tlLXdpZHRoPSI1Ii8+DQogICAgPGxpbmUgeDE9Ii02NSIgeTE9IjAiIHgyPSI2NSIgeTI9IjAiIHN0cm9rZT0iIzY4NTQwMCIgc3Ryb2tlLXdpZHRoPSI1Ii8+DQogICAgPGxpbmUgeDE9IjAiIHkxPSItNjUiIHgyPSIwIiB5Mj0iNjUiIHN0cm9rZT0iIzY4NTQwMCIgc3Ryb2tlLXdpZHRoPSI1Ii8+DQogICAgPGVsbGlwc2Ugcng9IjM1IiByeT0iNjAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzY4NTQwMCIgc3Ryb2tlLXdpZHRoPSI1IiB0cmFuc2Zvcm09InJvdGF0ZSgzNSkiLz4NCiAgICA8IS0tIFBvcnR1Z3Vlc2UgU2hpZWxkIC0tPg0KICAgIDxwYXRoIGQ9Ik0tMjgsLTM2IGg1NiB2NDAgYzAsMjggLTI4LDQyIC0yOCw0MiBjMCwwIC0yOCwtMTQgLTI4LC00MiB6IiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiNkYTI5MWMiIHN0cm9rZS13aWR0aD0iOSIvPg0KICAgIDwhLS0gNyBDYXN0bGVzIG9uIHJlZCBib3JkZXIgLS0+DQogICAgPGNpcmNsZSBjeD0iLTIwIiBjeT0iLTI4IiByPSIzIiBmaWxsPSIjZjFiZjAwIi8+DQogICAgPGNpcmNsZSBjeD0iMCIgY3k9Ii0zMiIgcj0iMyIgZmlsbD0iI2YxYmYwMCIvPg0KICAgIDxjaXJjbGUgY3g9IjIwIiBjeT0iLTI4IiByPSIzIiBmaWxsPSIjZjFiZjAwIi8+DQogICAgPGNpcmNsZSBjeD0iLTIzIiBjeT0iMiIgcj0iMyIgZmlsbD0iI2YxYmYwMCIvPg0KICAgIDxjaXJjbGUgY3g9IjIzIiBjeT0iMiIgcj0iMyIgZmlsbD0iI2YxYmYwMCIvPg0KICAgIDxjaXJjbGUgY3g9Ii0xNCIgY3k9IjI0IiByPSIzIiBmaWxsPSIjZjFiZjAwIi8+DQogICAgPGNpcmNsZSBjeD0iMTQiIGN5PSIyNCIgcj0iMyIgZmlsbD0iI2YxYmYwMCIvPg0KICAgIDwhLS0gSW5uZXIgYmx1ZSBxdWluYXMgLS0+DQogICAgPHBhdGggZD0iTS01LC0xMCBoMTAgdjE0IGMwLDUgLTUsOCAtNSw4IGMwLDAgLTUsLTMgLTUsLTggeiIgZmlsbD0iIzAwMzU4MCIvPg0KICAgIDxwYXRoIGQ9Ik0tNSwtMjIgaDEwIHYxMCBjMCw0IC01LDYgLTUsNiBjMCwwIC01LC0yIC01LC02IHoiIGZpbGw9IiMwMDM1ODAiLz4NCiAgICA8cGF0aCBkPSJNLTUsNCBoMTAgdjEwIGMwLDQgLTUsNiAtNSw2IGMwLDAgLTUsLTIgLTUsLTYgeiIgZmlsbD0iIzAwMzU4MCIvPg0KICAgIDxwYXRoIGQ9Ik0tMTUsLTEwIGg4IHYxMCBjMCw0IC00LDYgLTQsNiBjMCwwIC00LC0yIC00LC02IHoiIGZpbGw9IiMwMDM1ODAiLz4NCiAgICA8cGF0aCBkPSJNNywtMTAgaDggdjEwIGMwLDQgLTQsNiAtNCw2IGMwLDAgLTQsLTIgLTQsLTYgeiIgZmlsbD0iIzAwMzU4MCIvPg0KICA8L2c+DQo8L3N2Zz4=', 'de': 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+DQogIDxwYXRoIGZpbGw9IiMwMDAwMDAiIGQ9Ik0wIDBoNjQwdjE2MEgweiIvPg0KICA8cGF0aCBmaWxsPSIjZGQwMDAwIiBkPSJNMCAxNjBoNjQwdjE2MEgweiIvPg0KICA8cGF0aCBmaWxsPSIjZmZjZTAwIiBkPSJNMCAzMjBoNjQwdjE2MEgweiIvPg0KPC9zdmc+', 'fr': 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+DQogIDxwYXRoIGZpbGw9IiMwMDIzOTUiIGQ9Ik0wIDBoMjEzLjN2NDgwSDB6Ii8+DQogIDxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yMTMuMyAwaDIxMy40djQ4MEgyMTMuM3oiLz4NCiAgPHBhdGggZmlsbD0iI2VkMjkzOSIgZD0iTTQyNi43IDBoMjEzLjN2NDgwSDQyNi43eiIvPg0KPC9zdmc+', 'it': 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDgwIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjQ4MCI+DQogIDxwYXRoIGZpbGw9IiMwMDkyNDYiIGQ9Ik0wIDBoMjEzLjN2NDgwSDB6Ii8+DQogIDxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0yMTMuMyAwaDIxMy40djQ4MEgyMTMuM3oiLz4NCiAgPHBhdGggZmlsbD0iI2NlMmIzNyIgZD0iTTQyNi43IDBoMjEzLjN2NDgwSDQyNi43eiIvPg0KPC9zdmc+'};
-        if (flagMap[lang]) {
-            document.querySelectorAll('.active-lang-flag').forEach(img => {
-                img.src = flagMap[lang];
-                img.alt = lang;
-            });
-        }
-
-
-        // Close menus after selection
-        if (window.uiManager) window.uiManager.closeAllMenus();
-    }
-
-    applyTranslations(data) {
-        const lang = this.currentLang;
-        const pageKey = this.getPageKey();
-        const pageData = data[pageKey] || data.index;
-
-        // A. Standard data-key text replacement
-        document.querySelectorAll("[data-key]").forEach(el => {
-            const key = el.getAttribute("data-key");
-            if (this.flatTranslations[key]) {
-                if (el.tagName === "INPUT") el.placeholder = this.flatTranslations[key];
-                else if (el.tagName === "SPAN") el.textContent = this.flatTranslations[key];
-                else el.innerHTML = this.flatTranslations[key];
-            }
-        });
-
-        // B. Navigation & Header
-        document.querySelectorAll('.nav-brand-home span, a[data-key="homeBtn"]').forEach(el => {
-            el.textContent = data.common?.homeBtn || 'Home';
-        });
-        document.querySelectorAll('a[href*="private-downloader"] span').forEach(el => {
-            el.textContent = data.common?.privateBtn || 'Private Downloader';
-        });
-        document.querySelectorAll('#desktopLangToggle span, #mobileLangToggle span, [data-key="langBtn"]').forEach(el => {
-            el.textContent = data.common?.langBtn || 'Language';
-        });
-        document.querySelectorAll('[data-key="extBtn"]').forEach(el => {
-            el.textContent = data.common?.extBtn || 'Extension';
-        });
-        document.querySelectorAll('.soon-badge, [data-key="soonBadge"]').forEach(el => {
-            el.textContent = data.common?.soonBadge || 'Soon';
-        });
-        document.querySelectorAll('.sidebar .menu-links a[href*="features.html"] span').forEach(el => {
-            el.textContent = data.common?.featuresBtn || 'Features';
-        });
-        document.querySelectorAll('.sidebar .menu-links a[href*="about.html"] span').forEach(el => {
-            el.textContent = data.common?.aboutBtn || 'About Us';
-        });
-        document.querySelectorAll('.sidebar .menu-links a[href*="contact.html"] span').forEach(el => {
-            el.textContent = data.common?.contactBtn || 'Contact';
-        });
-
-        // C. Hero Section (H1, Tagline, Placeholder, Download Btn, Orbit)
-        if (pageData) {
-            const h1 = document.querySelector('.main-wrapper h1, h1');
-            if (h1 && pageData.title) h1.textContent = pageData.title;
-
-            const tagline = document.querySelector('.tagline');
-            if (tagline && pageData.tagline) tagline.textContent = pageData.tagline;
-
-            const input = document.getElementById('videoUrl') || document.querySelector('.url-input');
-            if (input && pageData.placeholder) input.placeholder = pageData.placeholder;
-
-            const dlBtn = document.getElementById('downloadBtn') || document.querySelector('.download-btn');
-            if (dlBtn && pageData.downloadBtn) dlBtn.textContent = pageData.downloadBtn;
-
-            const orbitBadge = document.querySelector('.orbit-more-badge');
-            if (orbitBadge && data.common?.moreTools) {
-                orbitBadge.innerHTML = `<i class="fas fa-th-large"></i> ${data.common.moreTools}`;
-            }
-
-            // Result Card UI elements
-            const mediaTitle = document.getElementById('mediaTitle');
-            if (mediaTitle && data.common?.readyTitle) mediaTitle.textContent = data.common.readyTitle;
-
-            const infoP = document.querySelector('.details-container p');
-            if (infoP && data.common?.infoText) infoP.innerHTML = `<i class="fas fa-info-circle"></i> ${data.common.infoText}`;
-
-            const btnVidHigh = document.querySelector('#btnVidHigh span');
-            if (btnVidHigh && data.common?.dlVidHigh) btnVidHigh.textContent = data.common.dlVidHigh;
-
-            const btnVidNorm = document.querySelector('#btnVidNorm span');
-            if (btnVidNorm && data.common?.dlVidNorm) btnVidNorm.textContent = data.common.dlVidNorm;
-
-            const btnAudHigh = document.querySelector('#btnAudHigh span');
-            if (btnAudHigh && data.common?.dlAudHigh) btnAudHigh.textContent = data.common.dlAudHigh;
-
-            const btnAudNorm = document.querySelector('#btnAudNorm span');
-            if (btnAudNorm && data.common?.dlAudNorm) btnAudNorm.textContent = data.common.dlAudNorm;
-        }
-
-        // D. Feature Cards (H3, P, and Blog Content)
-        const featureBoxes = document.querySelectorAll('.features-container .feature-box');
-        if (featureBoxes.length && pageData?.features) {
-            featureBoxes.forEach((box, i) => {
-                const f = pageData.features[i];
-                if (f) {
-                    const h3 = box.querySelector('h3');
-                    if (h3) h3.textContent = f.title;
-                    const p = box.querySelector(':scope > p');
-                    if (p) p.textContent = f.desc;
-                    const blog = box.querySelector('.blog-content');
-                    if (blog) {
-                        const iconHtml = f.blogIcon ? `<i class="${f.blogIcon}" style="font-size: 18px; margin-right: 5px;"></i> ` : '';
-                        blog.innerHTML = `<h4>${iconHtml}${f.blogTitle}</h4><p>${f.blogP1}</p>${f.blogP2 ? `<p>${f.blogP2}</p>` : ''}`;
-                    }
-                }
-            });
-        }
-
-        document.querySelectorAll('.expandable-box').forEach(box => {
-            const btnText = box.querySelector('.more-details-text');
-            if (btnText) {
-                btnText.innerText = box.classList.contains('active')
-                    ? (data.common?.showLess || "Show Less")
-                    : (data.common?.moreDetails || "More Details");
-            }
-        });
-
-        // E. How-To Guide Section
-        const howToContainer = document.querySelector('.how-to-section');
-        if (howToContainer && pageData?.howToTitle) {
-            const isExpanded = document.getElementById('howToHiddenContent')?.classList.contains('expanded');
-            let howToHTML = `<h2 class="section-title">${pageData.howToTitle}</h2><div class="how-to-content">`;
-            if (pageData.howToSteps) {
-                pageData.howToSteps.forEach(st => {
-                    howToHTML += `<h3>${st.title}</h3><p>${st.desc}</p>`;
-                    if (st.bullet) howToHTML += `<ul class="how-to-list"><li><i class="fas fa-check"></i> ${st.bullet}</li></ul>`;
-                });
-            }
-            if (pageData.howToHidden) {
-                howToHTML += `<div class="how-to-hidden-content ${isExpanded ? 'expanded' : ''}" id="howToHiddenContent">`;
-                pageData.howToHidden.forEach(st => {
-                    howToHTML += `<h3>${st.title}</h3><p>${st.desc}</p>`;
-                    if (st.bullets) {
-                        howToHTML += `<ul class="how-to-list">`;
-                        st.bullets.forEach(b => howToHTML += `<li><i class="fas fa-check"></i> ${b}</li>`);
-                        howToHTML += `</ul>`;
-                    }
-                    if (st.tip) howToHTML += `<p class="pro-tip">${st.tip}</p>`;
-                });
-                howToHTML += `</div>`;
-            }
-            const readMoreText = data.common?.readMore || 'Read More';
-            const readLessText = data.common?.readLess || 'Read Less';
-            howToHTML += `<button class="read-more-btn ${isExpanded ? 'expanded' : ''}" id="readMoreHowTo">${isExpanded ? readLessText + ' <i class="fas fa-chevron-up"></i>' : readMoreText + ' <i class="fas fa-chevron-down"></i>'}</button></div>`;
-            howToContainer.innerHTML = howToHTML;
-            if (window.uiManager) window.uiManager.bindHowToBtn(pageData);
-        }
-
-        // F. Quick Answer (AEO / GEO direct snippet)
-        const qaBox = document.querySelector('.quick-answer');
-        if (qaBox && pageData?.quickAnswerText) {
-            const qaTitle = qaBox.querySelector('.quick-answer-title, strong, h3');
-            if (qaTitle && pageData.quickAnswerTitle) qaTitle.innerHTML = pageData.quickAnswerTitle;
-            const qaText = qaBox.querySelector('.quick-answer-text, p');
-            if (qaText) qaText.innerHTML = pageData.quickAnswerText;
-        }
-
-        // G. FAQs Accordions
-        const faqContainer = document.querySelector('.faq-section');
-        if (faqContainer && pageData?.faqs) {
-            let faqHTML = `<h2 class="section-title">${pageData.faqsTitle || data.common?.faqTitle || 'Frequently Asked Questions'}</h2><div class="accordion">`;
-            pageData.faqs.forEach(faq => {
-                faqHTML += `
-                    <div class="accordion-item">
-                        <div class="accordion-header">
-                            <span>${faq.q}</span><i class="fas fa-plus"></i>
-                        </div>
-                        <div class="accordion-body"><p>${faq.a}</p></div>
-                    </div>`;
-            });
-            faqContainer.innerHTML = faqHTML + `</div>`;
-            if (window.uiManager) window.uiManager.bindAccordions();
-        }
-
-        // H. SEO Article
-        const seoWrapper = document.querySelector('.seo-article-wrapper, article.seo-article');
-        if (seoWrapper && pageData?.seoArticle) {
-            if (seoWrapper.tagName === 'ARTICLE' && !seoWrapper.classList.contains('seo-article-wrapper')) {
-                seoWrapper.outerHTML = pageData.seoArticle;
-            } else {
-                seoWrapper.innerHTML = pageData.seoArticle;
-            }
-        }
-
-        // I. Standalone Pages (About, Features, Contact, Privacy, Terms)
-        const staticWrapper = document.querySelector('.page-content-wrapper, main.page-container');
-        if (staticWrapper && data[pageKey]?.pageHtml) {
-            staticWrapper.outerHTML = data[pageKey].pageHtml;
-            if (window.uiManager) window.uiManager.bindAccordions();
-        } else {
-            const articleContainer = document.querySelector('.article-container');
-            if (articleContainer && data[pageKey]?.content) {
-                articleContainer.innerHTML = data[pageKey].content;
-            }
-        }
-
-        // J. Footer Elements
-        const footerToolsTitle = document.querySelector('.footer-tools-title');
-        if (footerToolsTitle && data.common?.footerToolsTitle) {
-            footerToolsTitle.innerHTML = `<i class="fas fa-th"></i> ${data.common.footerToolsTitle}`;
-        }
-
-        const footerBrandP = document.querySelector('.footer-brand p, .footer-col-brand p');
-        if (footerBrandP && data.common?.footerAboutDesc) {
-            footerBrandP.textContent = data.common.footerAboutDesc;
-        }
-
-        document.querySelectorAll('.footer-col h4, .footer-column h4').forEach(h4 => {
-            const text = h4.textContent.toLowerCase();
-            if (text.includes('downloader') || text.includes('herramienta') || text.includes('outil') || text.includes('tool')) {
-                h4.textContent = data.common?.footerToolsTitle || h4.textContent;
-            } else if (text.includes('company') || text.includes('compañía') || text.includes('entreprise') || text.includes('legal')) {
-                h4.textContent = data.common?.footerLegalTitle || h4.textContent;
-            } else if (text.includes('support') || text.includes('soporte') || text.includes('hilfe') || text.includes('सहायता')) {
-                h4.textContent = data.common?.footerSupportTitle || h4.textContent;
-            }
-        });
-
-        document.querySelectorAll('.footer-links a, .footer-col a').forEach(a => {
-            const href = (a.getAttribute('href') || '').toLowerCase();
-            if (href.endsWith('index.html') || href === '/' || href === '../index.html') a.textContent = data.common?.homeBtn || 'Home';
-            else if (href.includes('features')) a.textContent = data.common?.featuresBtn || 'Features';
-            else if (href.includes('about')) a.textContent = data.common?.aboutBtn || 'About';
-            else if (href.includes('contact')) a.textContent = data.common?.contactBtn || 'Contact';
-            else if (href.includes('privacy')) a.textContent = data.common?.privacyBtn || 'Privacy';
-            else if (href.includes('terms')) a.textContent = data.common?.termsBtn || 'Terms';
-            else if (href.includes('private-downloader')) a.textContent = data.common?.privateBtn || 'Private Downloader';
-        });
-
-        const footerCopy = document.querySelector('.footer-bottom p, .footer-copyright, .footer-bottom-copy');
-        if (footerCopy && data.common?.footerCopyright) {
-            footerCopy.innerHTML = data.common.footerCopyright;
-        }
-
-        const footerDisc = document.querySelector('.footer-disclaimer p, .footer-disclaimer');
-        if (footerDisc && data.common?.footerDisclaimer) {
-            footerDisc.innerHTML = data.common.footerDisclaimer;
-        }
-
-        // K. Notifications
-        if (data.notifications) {
-            document.querySelectorAll('.notif-header h4').forEach(el => el.innerHTML = data.notifications.header);
-            document.querySelectorAll('.notif-header .badge').forEach(el => el.innerHTML = data.notifications.newBadge);
-            document.querySelectorAll('.notif-info').forEach(info => {
-                const h5 = info.querySelector('h5'), p = info.querySelector('.notif-time');
-                if (h5) h5.innerHTML = data.notifications.extTitle;
-                if (p) p.innerHTML = data.notifications.time;
-            });
-            document.querySelectorAll('.notif-content').forEach(content => {
-                content.innerHTML = `<p>${data.notifications.content1}</p><p>${data.notifications.content2}</p><p>${data.notifications.content3}</p>`;
-            });
-        }
-
-        // L. SEO Meta Tags & 20-Point Technical Optimization
-        if (data.seo) {
-            const seo = data.seo;
-            const pageTitle = seo[pageKey + 'Title'] || (pageData?.title ? `${pageData.title} — downsocial` : document.title);
-            const pageDesc = seo[pageKey + 'Desc'] || pageData?.tagline || '';
-            const pageKw = seo[pageKey + 'Keywords'] || '';
-            const pageOgTitle = seo[pageKey + 'OgTitle'] || pageTitle;
-            const pageOgDesc = seo[pageKey + 'OgDesc'] || pageDesc;
-
-            document.title = pageTitle;
-            document.querySelector('meta[name="description"]')?.setAttribute("content", pageDesc);
-            document.querySelector('meta[name="keywords"]')?.setAttribute("content", pageKw);
-            document.querySelector('meta[property="og:title"]')?.setAttribute("content", pageOgTitle);
-            document.querySelector('meta[property="og:description"]')?.setAttribute("content", pageOgDesc);
-            document.querySelector('meta[name="twitter:title"]')?.setAttribute("content", pageOgTitle);
-            document.querySelector('meta[name="twitter:description"]')?.setAttribute("content", pageOgDesc);
-
-            const jsonLdScript = document.querySelector('script[type="application/ld+json"]');
-            if (jsonLdScript && pageData) {
-                try {
-                    let schema = JSON.parse(jsonLdScript.textContent);
-                    if (schema['@graph']) {
-                        schema['@graph'].forEach(node => {
-                            if (node['@type'] === 'WebApplication' || node['@type'] === 'WebPage') {
-                                node.name = pageTitle;
-                                node.description = pageDesc;
-                                node.inLanguage = lang;
-                            }
-                            if (node['@type'] === 'FAQPage' && pageData.faqs) {
-                                node.mainEntity = pageData.faqs.map(f => ({
-                                    '@type': 'Question',
-                                    'name': f.q,
-                                    'acceptedAnswer': {
-                                        '@type': 'Answer',
-                                        'text': f.a.replace(/<[^>]*>?/gm, '')
-                                    }
-                                }));
-                            }
-                        });
-                        jsonLdScript.textContent = JSON.stringify(schema, null, 2);
-                    }
-                } catch (err) {}
-            }
-        }
-    }
-
-    getFlatTrans(key, fallback) {
-        return this.flatTranslations[key] || fallback;
-    }
-}
+const t = (english) => (window.I18N && window.I18N[english]) || english;
 
 // ---------------------------------------------------------
 // 2. UI Manager (Handles interactions, menus, accordions)
@@ -390,10 +13,10 @@ class UIManager {
         this.bindExpandableBoxes();
         this.enforceNewTabLinks();
         this.bindAccordions();
+        this.bindHowToBtn();
         this.bindBrandOrbit();
         this.bindSmartToolLinks();
         this.bindHomeNavigation();
-        this.bindContactForm();
     }
 
     bindBrandOrbit() {
@@ -479,80 +102,17 @@ class UIManager {
     }
 
     bindHomeNavigation() {
-        const cleanPath = window.location.pathname.toLowerCase().replace(/\/index\.html$/, '').replace(/^\//, '').replace(/\/$/, '');
-        const isSubPage = cleanPath !== '';
-
-        // On sub-pages (Facebook, Instagram, Snapchat, About, Privacy, Terms, Universal),
-        // clicking Home/Logo returns to the already open main page tab and closes the current tab
-        if (isSubPage) {
-            document.querySelectorAll('.nav-brand-home, .nav-brand, .sidebar a[href*="index.html"]').forEach(link => {
-                link.addEventListener('click', (e) => {
-                    const href = link.getAttribute('href');
-                    if (href && (href === 'index.html' || href.endsWith('/index.html') || href === '../index.html' || href.includes('downsocial.net'))) {
-                        e.preventDefault();
-
-                        // 1. If opened from parent main page tab, focus parent tab & close this tab
-                        if (window.opener && !window.opener.closed) {
-                            try {
-                                window.opener.focus();
-                                window.close();
-                                return;
-                            } catch (err) {
-                                console.warn('Could not focus opener tab:', err);
-                            }
-                        }
-
-                        // 2. Try closing window directly
-                        try {
-                            window.close();
-                        } catch (err) {}
-
-                        // 3. Fallback if browser blocked close (e.g. direct URL entry): navigate back or go to link.href / main index.html
-                        setTimeout(() => {
-                            if (!window.closed) {
-                                if (window.history.length > 1) {
-                                    window.history.back();
-                                } else {
-                                    window.location.href = link.href || (window.location.pathname.split('/').filter(Boolean).length > 1 ? '../index.html' : 'index.html');
-                                }
-                            }
-                        }, 100);
-                    }
-                });
-            });
-        }
-    }
-
-
-    bindContactForm() {
-        const form = document.getElementById('contactForm');
-        if (form) {
-            form.addEventListener('submit', (e) => {
+        // A tool opened from the main site's tab: Home goes back to that tab.
+        // In every other case the link simply works as a normal link.
+        if (document.body.dataset.page !== 'index' || document.body.dataset.tool === 'main') return;
+        document.querySelectorAll('.nav-brand-home').forEach(link => {
+            link.addEventListener('click', (e) => {
+                if (!window.opener || window.opener.closed) return;
                 e.preventDefault();
-                const alertBox = document.getElementById('contactAlert') || document.querySelector('.form-alert');
-                const btn = form.querySelector('.submit-btn');
-                const origText = btn ? btn.innerHTML : 'Send Message';
-                
-                if (btn) {
-                    btn.disabled = true;
-                    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-                }
-                
-                setTimeout(() => {
-                    if (alertBox) {
-                        alertBox.style.display = 'block';
-                        alertBox.className = 'form-alert success';
-                        alertBox.innerHTML = '<i class="fas fa-check-circle"></i> Thank you! Your message has been received. Our dedicated platform team will respond within 24 hours.';
-                    }
-                    if (btn) {
-                        btn.disabled = false;
-                        btn.innerHTML = origText;
-                    }
-                    form.reset();
-                    alertBox?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-                }, 700);
+                window.opener.focus();
+                window.close();
             });
-        }
+        });
     }
 
     closeAllMenus() {
@@ -622,13 +182,12 @@ class UIManager {
         document.querySelectorAll('.expandable-box').forEach(box => {
             box.addEventListener('click', function () {
                 const isActive = this.classList.contains('active');
-                const transMgr = window.translationManager;
 
                 document.querySelectorAll('.expandable-box').forEach(b => {
                     b.classList.remove('active');
                     const btnText = b.querySelector('.more-details-text');
                     const icon = b.querySelector('.more-details-btn i');
-                    if (btnText) btnText.innerText = transMgr.getFlatTrans('moreDetails', "More Details");
+                    if (btnText) btnText.innerText = t("More Details");
                     if (icon) { icon.classList.remove('fa-chevron-up'); icon.classList.add('fa-chevron-down'); }
                 });
 
@@ -639,7 +198,7 @@ class UIManager {
 
                     const btnText = this.querySelector('.more-details-text');
                     const icon = this.querySelector('.more-details-btn i');
-                    if (btnText) btnText.innerText = transMgr.getFlatTrans('showLess', "Show Less");
+                    if (btnText) btnText.innerText = t("Show Less");
                     if (icon) { icon.classList.remove('fa-chevron-down'); icon.classList.add('fa-chevron-up'); }
                 } else {
                     if (container) container.classList.remove('has-active-box');
@@ -664,7 +223,7 @@ class UIManager {
         });
     }
 
-    bindHowToBtn(indexData) {
+    bindHowToBtn() {
         const btn = document.getElementById('readMoreHowTo');
         const content = document.getElementById('howToHiddenContent');
         if (btn && content) {
@@ -672,8 +231,8 @@ class UIManager {
                 content.classList.toggle('expanded');
                 btn.classList.toggle('expanded');
                 btn.innerHTML = content.classList.contains('expanded')
-                    ? `${indexData.readLessBtn} <i class="fas fa-chevron-up"></i>`
-                    : `${indexData.readMoreBtn} <i class="fas fa-chevron-down"></i>`;
+                    ? `${t('Read Less')} <i class="fas fa-chevron-up"></i>`
+                    : `${t('Read More')} <i class="fas fa-chevron-down"></i>`;
             });
         }
     }
@@ -797,10 +356,9 @@ class DownloadManager {
 
     async processDownload() {
         const url = this.input.value.trim();
-        const transMgr = window.translationManager;
 
         if (!url) {
-            alert(transMgr.getFlatTrans('emptyLinkAlert', "Please paste a link first!"));
+            alert(t("Please paste a link first!"));
             return;
         }
 
@@ -810,7 +368,7 @@ class DownloadManager {
         this.input.blur();
 
         const origText = this.btn.innerHTML;
-        this.btn.innerHTML = `${transMgr.getFlatTrans('processing', "Processing...")} <i class='fas fa-spinner fa-spin'></i>`;
+        this.btn.innerHTML = `${t("Processing...")} <i class='fas fa-spinner fa-spin'></i>`;
         this.btn.disabled = true;
         this.resetUI();
 
@@ -821,22 +379,22 @@ class DownloadManager {
             const contentType = res.headers.get("content-type");
             if (!contentType || !contentType.includes("application/json")) {
                 console.error("Backend crashed and returned HTML instead of JSON.");
-                this.onError("Backend server crashed. Please check Render logs.");
+                this.onError(t("The server had a problem. Please try again in a minute."));
                 return;
             }
 
             const data = await res.json();
 
             if (res.ok && data.success) {
-                this.onSuccess(data, transMgr);
+                this.onSuccess(data);
             } else {
-                this.onError(data.error || "Extraction failed.");
+                this.onError(t(data.error || "Extraction failed."));
             }
 
         } catch (err) {
             console.error("Network/Fetch Error:", err);
             // This happens if CORS fails or server is completely down
-            this.onError("Connection blocked or Server is down. Check CORS policy.");
+            this.onError(t("Could not reach the server. Check your connection and try again."));
         } finally {
             this.btn.innerHTML = origText;
             this.btn.disabled = false;
@@ -853,7 +411,7 @@ class DownloadManager {
         }
     }
 
-    onSuccess(data, transMgr) {
+    onSuccess(data) {
         if (this.card) this.card.style.display = "block";
 
         const isImg = data.type === "image";
@@ -889,11 +447,10 @@ class DownloadManager {
                 <img src="https://www.tiktok.com/favicon.ico" width="32" height="32"
                      style="border-radius:8px;" onerror="this.style.display='none'">
                 <div style="font-size:1rem;font-weight:600;color:#fff;">
-                    📲 TikTok Video Ready!
+                    📲 ${t('Your TikTok is ready!')}
                 </div>
                 <div style="font-size:0.82rem;color:rgba(255,255,255,0.55);max-width:240px;line-height:1.5;">
-                    Preview is not available for TikTok.<br>
-                    Click <strong style="color:#fe2c55;">Video (HD)</strong> or <strong style="color:#fe2c55;">Video (Normal)</strong> below to download and watch.
+                    ${t('TikTok does not allow a preview here. Use the buttons below to download it.')}
                 </div>
             `;
             // Insert before the download buttons row
@@ -919,11 +476,11 @@ class DownloadManager {
             }
         }
 
-        this.configureDownloadLinks(data, isImg, transMgr);
-        this.showStatus(transMgr.getFlatTrans('successMsg', "✅ Ready!"), "#4ade80");
+        this.configureDownloadLinks(data, isImg);
+        this.showStatus(t("✅ Ready!"), "#4ade80");
     }
 
-    configureDownloadLinks(data, isImg, transMgr) {
+    configureDownloadLinks(data, isImg) {
         const setLink = (id, url, type, quality = '', label = 'Media') => {
             const el = document.getElementById(id);
             if (el && url) {
@@ -947,19 +504,19 @@ class DownloadManager {
         if (isImg) {
             [btnAudHigh, btnAudNorm, btnVidNorm].forEach(b => { if (b) b.style.display = "none"; });
             if (btnVidHigh) {
-                btnVidHigh.innerHTML = '<i class="fas fa-image"></i> Download Image';
-                setLink('btnVidHigh', data.video_high, 'jpg', '', 'Image (Full HD)');
+                btnVidHigh.innerHTML = '<i class="fas fa-image"></i> ' + t('Download Image');
+                setLink('btnVidHigh', data.video_high, 'jpg', '', t('Photo'));
             }
         } else {
             [btnAudHigh, btnAudNorm, btnVidNorm].forEach(b => { if (b) b.style.display = "flex"; });
             if (btnVidHigh) {
-                btnVidHigh.innerHTML = `<i class="fas fa-video"></i> <span data-key="dlVidHigh">${transMgr.getFlatTrans('dlVidHigh', 'Video (HD)')}</span>`;
+                btnVidHigh.innerHTML = `<i class="fas fa-video"></i> <span data-key="dlVidHigh">${t('Video (HD)')}</span>`;
             }
 
-            setLink('btnVidHigh', data.video_high, 'mp4', 'hd', 'Video (HD 1080p)');
-            setLink('btnVidNorm', data.video_normal, 'mp4', 'sd', 'Video (Normal 720p)');
-            setLink('btnAudHigh', data.audio_high, 'mp3', 'hq', 'Audio (HQ 320kbps)');
-            setLink('btnAudNorm', data.audio_normal, 'mp3', 'normal', 'Audio (Normal MP3)');
+            setLink('btnVidHigh', data.video_high, 'mp4', 'hd', t('Video (HD)'));
+            setLink('btnVidNorm', data.video_normal, 'mp4', 'sd', t('Video (Normal)'));
+            setLink('btnAudHigh', data.audio_high, 'mp3', 'hq', t('Audio (HQ MP3)'));
+            setLink('btnAudNorm', data.audio_normal, 'mp3', 'normal', t('Audio (Normal MP3)'));
         }
     }
 
@@ -1003,7 +560,7 @@ class DownloadManager {
 
                 btn.classList.remove('is-downloading');
                 btn.classList.add('is-downloaded');
-                btn.innerHTML = `<i class="fas fa-check-circle" style="color:#ffffff;"></i> <span>Downloaded! ✓</span>`;
+                btn.innerHTML = `<i class="fas fa-check-circle" style="color:#ffffff;"></i> <span>${t('Downloaded!')} ✓</span>`;
 
                 // 5. Restore original button after 3.5 seconds
                 setTimeout(() => {
@@ -1032,7 +589,7 @@ class DownloadManager {
             <div class="pip-header">
                 <div class="pip-badge">
                     <span class="pip-spinner"></span>
-                    <span id="pipStatusTitle">Downloading ${typeBadge}</span>
+                    <span id="pipStatusTitle">${t('Downloading')} ${typeBadge}</span>
                 </div>
                 <button class="pip-close-btn" id="pipCloseBtn" aria-label="Close">&times;</button>
             </div>
@@ -1074,8 +631,8 @@ class DownloadManager {
 
         if (isComplete) {
             toast.classList.add('is-success');
-            if (title) title.innerHTML = `<i class="fas fa-check-circle" style="color:#ffffff;"></i> Download Started!`;
-            if (hint) hint.innerHTML = `<i class="fas fa-folder-open" style="color:#ffffff;"></i> File saved to your Downloads folder!`;
+            if (title) title.innerHTML = `<i class="fas fa-check-circle" style="color:#ffffff;"></i> ${t('Download started!')}`;
+            if (hint) hint.innerHTML = `<i class="fas fa-folder-open" style="color:#ffffff;"></i> ${t('Look in your Downloads folder.')}`;
 
             this._pipDismissTimer = setTimeout(() => {
                 toast.classList.remove('show');
@@ -1084,7 +641,7 @@ class DownloadManager {
                 }, 400);
             }, 4000);
         } else if (percent > 65) {
-            if (hint) hint.innerHTML = `<i class="fas fa-cloud-arrow-down" style="color:#ffffff;"></i> Finalizing media download...`;
+            if (hint) hint.innerHTML = `<i class="fas fa-cloud-arrow-down" style="color:#ffffff;"></i> ${t('Almost done...')}`;
         }
     }
 
@@ -1180,19 +737,12 @@ class ThemeManager {
 // ---------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
     window.themeManager = new ThemeManager();
-    window.translationManager = new TranslationManager();
     window.uiManager = new UIManager();
     window.downloadManager = new DownloadManager();
 
     window.themeManager.init();
     window.uiManager.init();
     window.downloadManager.init();
-
-    window.translationManager.changeLanguage(window.translationManager.currentLang);
-
-    window.changeLanguage = (lang) => {
-        window.translationManager.changeLanguage(lang);
-    };
 
     window.changeTheme = (theme) => {
         window.themeManager.applyTheme(theme, true);

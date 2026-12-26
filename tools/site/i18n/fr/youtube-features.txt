@@ -1,0 +1,27 @@
+Téléchargeur YouTube : fonctions et qualité | downsocial
+Ce que le téléchargeur YouTube fait ou non : liens watch, Shorts, MP3 à 192 kbps, pourquoi beaucoup de fichiers sont en 360p et d'où vient le contrôle anti-robot.
+Fonctionnalités du Téléchargeur YouTube
+YouTube est la plateforme la plus difficile à prendre en charge, cette page dit donc précisément à quoi vous attendre.
+Pris en charge
+Vidéos et Shorts publics
+Fichiers MP4 avec le son inclus
+MP3 à 192 ou 128 kbps
+Liens copiés depuis une playlist, pour la vidéo en cours seulement
+La qualité expliquée
+Ce que vous voyez sur YouTube
+Comment YouTube le stocke
+Ce que vous obtenez ici
+Image et son dans un fichier
+720p et 1080p
+Image et son séparés
+En général non
+1440p et 4K
+Audio seul
+Fichier son séparé
+En MP3
+Fichiers complets
+YouTube donne parfois des liens qui s'arrêtent après le premier mégaoctet. L'outil teste un lien avant de le proposer, pour que vous ne finissiez pas avec une moitié de vidéo.
+Contrôles anti-robot
+Certaines vidéos échouent avec un message de connexion alors que vous pouvez les voir. YouTube en décide selon l'origine de la demande. Réessayer plus tard aide souvent.
+Sous-titres, miniatures, téléchargement de chaînes, commentaires, directs en cours et vidéos réservées aux membres.
+Ouvrir le Téléchargeur YouTube

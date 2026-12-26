@@ -1,0 +1,124 @@
+Private Videos von Facebook und Instagram laden | downsocial
+Du kannst es ansehen? Dann kannst du es behalten. Speichere Facebook- und Instagram-Videos, die dein Konto öffnen darf, direkt im Browser. Ohne Passwort.
+Methode über den Seitenquelltext
+Für Videos, die dein eigenes Konto schon ansehen darf. Es wird kein Passwort verlangt.
+Downloader für private Videos
+Was dein Konto ansehen darf, kannst du behalten. Speichere Facebook- und Instagram-Videos, ohne dein Passwort zu teilen.
+Beitrag im Browser öffnen und Quelltext anzeigen
+Füge unten die URL des privaten Videos ein, um sie in einem neuen Tab zu öffnen oder den `view-source:`-Link für mobile Browser zu erzeugen.
+*Mobil (Chrome / Samsung Internet / Firefox auf Android):* Tippe `view-source:` direkt vor die URL in der Adresszeile (z. B. `view-source:https://www.facebook.com/...`)
+HTML-Quelltext der Seite einfügen
+Privates Video gefunden!
+Wähle unten die gewünschte Qualität.
+Komplette Anleitung: private Videos im Browser herunterladen
+Viele möchten private Videos sichern, die sie ansehen dürfen. Postet jemand ein Video auf Facebook [1]nur für Freunde[/], läuft ein Webinar in einer [2]privaten Facebook-Gruppe[/] oder teilt ein Ersteller ein Reel in einem [3]privaten Konto[/], zeigen normale Downloader einen Fehler oder eine Anmeldeseite.
+Bei *downsocial* lösen wir das über *den Seitenquelltext in deinem Browser*. Du musst weder Zugangsdaten teilen noch Software oder Erweiterungen installieren. Hier steht alles, was du dazu wissen musst.
+Warum kommen normale Downloader nicht an private Videos?
+Facebook und Instagram arbeiten mit angemeldeten Sitzungen. Ruft jemand einen privaten Beitrag auf, prüfen die Server von Meta anhand der Browser-Cookies, ob dieses Konto ihn sehen darf:
+*Öffentliche Videos:* Die Datei ist ohne Cookies für jeden erreichbar.
+*Private Videos:* Fragt ein automatischer Server die URL ab, erkennt Meta die fehlende Sitzung und bricht mit *403 Forbidden* ab oder leitet zur Anmeldung weiter.
+*Der Vorteil des Browsers:* Öffnest du den privaten Beitrag mit deinem Konto, weist sich dein Browser bei Meta aus. Meta schickt ihm dann den HTML-Quelltext mit den temporären Videoadressen.
+Schritt für Schritt je nach Browser
+Melde dich in Chrome/Brave bei Facebook oder Instagram an.
+Öffne den Beitrag mit dem privaten Video in einem Tab.
+Füge alles bei downsocial ein und klicke auf *Privates Video auslesen*.
+Öffne das private Video in Edge mit deinem berechtigten Konto.
+Füge den Code oben in das Feld ein, um das Video auszulesen.
+Öffne den privaten Beitrag in Firefox.
+Füge ihn in den Private Downloader von downsocial ein und lade das MP4.
+Öffne in Safari *Einstellungen &gt; Erweitert*.
+Aktiviere [1]„Menü Entwickler in der Menüleiste anzeigen“[/].
+Öffne dein privates Facebook- oder Instagram-Video.
+Kopiere das gesamte HTML und füge es bei downsocial ein.
+Öffne Chrome oder Samsung Internet auf Android und melde dich bei Facebook/Instagram an.
+Öffne die URL des privaten Beitrags.
+Tippe auf die Adresszeile, geh an den Anfang der URL und tippe `view-source:` (z. B. `view-source:https://www.facebook.com/...`).
+Tippe auf Enter. Der Quelltext erscheint. Alles auswählen, kopieren und bei downsocial einfügen.
+So bleibt deine Privatsphäre geschützt:
+Wir fragen nicht nach Passwörtern oder Zugangsdaten.
+Das HTML wird in deinem eigenen Browser ausgewertet.
+Das Video läuft über unseren Server auf dein Gerät, ohne gespeichert zu werden.
+Häufige Fragen
+Private Videos auf Facebook und Instagram laden nur für berechtigte Nutzer. Bist du als bestätigter Freund oder Follower angemeldet, bekommt dein Browser das Video. Kopierst du den HTML-Quelltext und fügst ihn bei downsocial ein, findet unser Parser den MP4-Link, ohne deine Zugangsdaten zu brauchen.
+Nein. downsocial fragt NIE nach Passwort, E-Mail oder Zugangsdaten deiner sozialen Netzwerke. Verwendet wird nur der HTML-Quelltext, den dein Browser schon geladen hat.
+Nein. Die Server von Meta prüfen die Berechtigung. Ist dein Konto nicht als Freund oder Follower bestätigt, schicken sie das Video nicht an deinen Browser. Du musst es ansehen dürfen.
+Öffne in mobilen Browsern wie Chrome oder Samsung Internet auf Android die Videoseite, tippe auf die Adresszeile und gib ganz am Anfang view-source: ein (zum Beispiel: view-source:https://www.facebook.com/...). Drücke Enter, kopiere den Text und füge ihn bei downsocial ein.
+Ja, wenn du Mitglied der Facebook-Gruppe bist und das Video im Browser ansehen kannst. Über den Quelltext lässt es sich auslesen. Speichere nur Inhalte, die du behalten darfst.
+Nein. Das HTML wird in deinem Browser ausgewertet, und das Video läuft über unseren Server, ohne gespeichert zu werden. Passwörter und Videos werden nicht abgelegt.
+Die beste Version, die im Seitenquelltext steht, in HD, wenn verfügbar. Dazu kannst du den Ton als MP3 herausholen.
+Ja, der Downloader für private Videos ist kostenlos, ohne Abo und ohne Pop-ups.
+Private Videos im Browser herunterladen: kurz erklärt
+Private Videos auf Facebook und Instagram verlangen eine Anmeldung, automatische Server können sie deshalb nicht lesen. Um ein privates Video zu laden, das du ansehen darfst, öffne es im Browser, drücke
+Strg + U
+(oder tippe
+view-source:
+auf dem Handy), um den HTML-Quelltext zu sehen, kopiere ihn und füge ihn unten in das Feld ein. downsocial liest das MP4 aus, und du speicherst es auf Computer oder Handy, ohne dein Passwort zu teilen.
+Link zum privaten Facebook- oder Instagram-Video einfügen (z. B. https://www.facebook.com/...)
+Eingabefeld für die URL des privaten Videos
+In neuem Tab öffnen
+view-source:-Link kopieren
+Tastenkürzel zum Anzeigen des Seitenquelltexts:
+Google Chrome, Microsoft Edge, Brave (Windows/Linux):
+Drücke
+Strg
+Mozilla Firefox (Windows/Linux):
+Apple Mac (Chrome, Edge, Firefox, Brave):
+Cmd ⌘
+Option ⌥
+Apple Safari auf dem Mac:
+Aktiviere das Entwickler-Menü in Safari unter Einstellungen &gt; Erweitert und drücke
+Sobald der Tab mit dem Quelltext offen ist, markiere den ganzen Text (
+Strg + A
+), kopiere ihn (
+Strg + C
+) und füge ihn unten in das Feld ein.
+Füge hier den gesamten HTML-Quelltext der Seite ein (beginnt mit <!DOCTYPE html> oder <html>)...
+Eingabefeld für den HTML-Quelltext
+0 Zeichen (0 KB)
+Aus der Zwischenablage einfügen
+Leeren
+Dein Browser unterstützt das Video-Element nicht.
+MP4 in HD herunterladen
+Hohe Auflösung (beste Qualität)
+MP4 in SD herunterladen
+Standardauflösung
+MP3-Audio extrahieren
+Nur Ton in HQ
+Medienlink kopieren
+Tipp:
+Öffnet sich das Video in einem neuen Tab statt zu laden, klicke mit rechts darauf (oder halte es am Handy gedrückt) und wähle
+„Video speichern unter...“
+oder
+„Video herunterladen“
+Google Chrome und Brave
+(oder
+Cmd + Option + U
+auf dem Mac).
+Ein neuer Tab zeigt den HTML-Quelltext. Drücke
+und dann
+um alles zu kopieren.
+Microsoft Edge
+Klicke mit rechts auf eine leere Stelle der Seite und wähle
+„Seitenquelltext anzeigen“
+(oder drücke
+um den ganzen Quelltext zu markieren, dann
+Mozilla Firefox
+(Mac:
+Cmd + U
+) oder Rechtsklick &gt;
+„Seitenquelltext anzeigen“
+Markiere den ganzen HTML-Code mit
+und kopiere ihn mit
+Apple Safari (Mac)
+Klicke auf
+Entwickler &gt; Seitenquelltext anzeigen
+Mobiler Browser (Android)
+Deine Privatsphäre
+Wie funktioniert der Downloader für private Videos?
+Muss ich mein Facebook- oder Instagram-Passwort eingeben?
+Kann ich ein privates Video laden, wenn ich kein Follower oder Freund bin?
+Wie sehe ich den Quelltext im Browser auf dem Handy?
+Kann ich Videos aus geschlossenen oder geheimen Facebook-Gruppen laden?
+Speichert downsocial das kopierte HTML oder private Videos auf seinen Servern?
+Welche Videoqualität gibt es bei privaten Downloads?
+Ist der Private Downloader von downsocial kostenlos?

@@ -1,0 +1,18 @@
+Privacy del downloader YouTube | downsocial
+Come vengono trattati qui i link di YouTube, cosa può vedere Google quando parte un'anteprima e quali dati tecnici conserva il nostro server.
+Informativa sulla privacy del Downloader YouTube
+Questa pagina funziona senza account Google. La cronologia e i consigli non sono coinvolti.
+Il lettore di anteprima
+Quando compare un risultato, il browser può caricare l'anteprima direttamente dai server video di Google. Google può quindi vedere il tuo indirizzo IP, come quando guardi YouTube. Il download vero e proprio passa dal nostro server.
+Il server può usare un proprio accesso o un proxy
+Per superare i controlli di YouTube, il nostro server può usare una propria sessione o un fornitore di proxy. La tua identità non fa mai parte di quella richiesta.
+Cosa registriamo
+Le richieste a YouTube falliscono spesso, quindi i nostri log annotano il link, il metodo provato e il messaggio di errore. Così scopriamo cosa si è rotto.
+Dati temporanei
+Il risultato di un link resta in memoria per circa due minuti. Gli indirizzi IP vengono contati per i limiti di richieste.
+Dati locali
+I tuoi ultimi tre link e le impostazioni di visualizzazione sono salvati nel tuo browser.
+File multimediali
+Né i video né gli MP3 vengono conservati al termine del trasferimento.
+Chiedi a noi
+Scrivi a [1]downsocial.net@gmail.com[/].

@@ -1,0 +1,22 @@
+Facebook Downloader Features: Reels, Watch, MP3 | downsocial
+Facebook downloader features in detail: fb.watch and share links, HD and Normal MP4, 192 kbps MP3, group and Page videos, and what cannot be saved.
+Facebook Downloader Features
+Facebook has more link formats than any other network. Handling all of them is what this tool does best.
+Every public Facebook video link
+Where you found it
+Watch
+Reels
+Share button
+`facebook.com/share/v/...` or `/share/r/...`
+A Page
+A public group
+HD and Normal
+Facebook usually keeps two versions of a video. HD is the larger one, often 720p or 1080p. Normal is smaller and suits WhatsApp or a slow connection.
+Audio from long videos
+Sermons, council meetings, interviews and concerts are often posted on Facebook as long videos. The MP3 buttons give you the sound at 192 or 128 kbps, which is far smaller than the video.
+A broadcast can be saved after it has ended and Facebook has published the recording.
+What it cannot save
+Friends-only posts and private groups. If your own account can watch the video, see the [1]Private Downloader[/] tool.
+Stories that have expired
+Videos removed for copyright reasons
+Open the Facebook Downloader

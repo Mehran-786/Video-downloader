@@ -1,20 +1,23 @@
-# downsocial Facebook Video Downloader
-> Free online tool to download Facebook Videos, Reels, Watch clips, and Stories in HD MP4 and MP3 without watermarks or login.
+# downsocial Facebook Downloader
 
-## Canonical URL
-- https://downsocial.net/facebook-downloader/
+> Keep the Facebook videos that matter. Paste a video, Reel, Watch or fb.watch link and save it in HD or as MP3. Free, no login, no app and no watermark.
 
-## Documentation & Full Information
-- Full specification: https://downsocial.net/facebook-downloader/llms-full.txt
-- Terms of Service: https://downsocial.net/facebook-downloader/terms.html
-- Privacy Policy: https://downsocial.net/facebook-downloader/privacy.html
-- About Service: https://downsocial.net/facebook-downloader/about.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- Facebook Video Downloader (HD 1080p, 720p, SD MP4)
-- Facebook Reels Downloader with original audio
-- Facebook Watch & Live Broadcast (finished) Downloader
-- Facebook to MP3 Audio extraction (192kbps - 320kbps)
-- No account login, zero cookies, zero permanent server storage
-- No watermarks added to downloaded files
-- Fully responsive across iOS, Android, macOS, and Windows
+## Pages
+- [Facebook Video Downloader: Reels, HD & MP3 | downsocial](https://downsocial.net/facebook-downloader/): Keep the Facebook videos that matter. Paste a video, Reel, Watch or fb.watch link and save it in HD or as MP3. Free, no login, no app and no watermark.
+- [Features](https://downsocial.net/facebook-downloader/features.html): Facebook downloader features in detail: fb.watch and share links, HD and Normal MP4, 192 kbps MP3, group and Page videos, and what cannot be saved.
+- [About](https://downsocial.net/facebook-downloader/about.html): Learn why downsocial built a downloader only for Facebook, how it turns public links into MP4 or MP3 files, and what it will never ask you for.
+- [Contact](https://downsocial.net/facebook-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/facebook-downloader/privacy.html): How the Facebook downloader treats your data: no Facebook login, no saved videos, short-lived link processing and settings kept on your device.
+- [Terms of Service](https://downsocial.net/facebook-downloader/terms.html): Terms for the Facebook downloader: personal use of public videos, respect for creators and copyright, and no scraping or bulk downloading.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

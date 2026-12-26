@@ -2303,3 +2303,12 @@ body[dir="rtl"] .seo-table {
         width: auto;
     }
 }
+
+/* Tool sub-pages: breadcrumb, call to action, crawlable update date */
+.page-crumbs { font-size: 13px; margin-bottom: 14px; color: var(--text-secondary); }
+.page-crumbs a { color: inherit; text-decoration: underline; }
+.article-container code, .seo-article code { word-break: break-word; font-size: 0.92em; }
+.article-container li a, .article-container p a, .article-container td a, .seo-article a { color: var(--accent-blue); text-decoration: underline; }
+.article-container .seo-table-container, .seo-article .seo-table-container { overflow-x: auto; }
+.article-container .page-cta a { display: inline-block; padding: 12px 22px; border-radius: 10px; background: var(--accent-blue); color: #fff; font-weight: 700; text-decoration: none; }
+.article-container p.seo-updated, .seo-article p.seo-updated { font-size: 13px; opacity: 0.75; margin-top: 24px; }

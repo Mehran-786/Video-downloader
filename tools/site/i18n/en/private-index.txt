@@ -1,0 +1,124 @@
+Private Video Downloader for FB &amp; Instagram | downsocial
+Can you watch it? Then you can keep it. Save Facebook and Instagram videos your account can open, right in your browser. No password is ever requested.
+Page source method
+For videos your own account can already watch. No password is requested.
+Private Video Downloader
+If your account can watch it, you can keep it. Save Facebook and Instagram videos without sharing your password.
+Open Post in Web Browser &amp; View Source
+Paste the private video URL below to quickly open it in a new browser tab or generate the `view-source:` link for mobile browsers.
+*Mobile Web (Android Chrome / Samsung Internet / Firefox):* Type `view-source:` directly before the URL in your address bar (e.g. `view-source:https://www.facebook.com/...`)
+Paste Page Source HTML Code
+Private Video Successfully Extracted!
+Choose your preferred download quality below.
+Complete Guide: How to Download Private Videos on Web Browsers
+Private video downloading is one of the most sought-after features on the modern web. When a friend posts a video on Facebook restricted to [1]Friends Only[/], when an educational webinar is streamed inside a [2]Closed or Secret Facebook Group[/], or when a creator shares an Instagram Reel on a [3]Private Account[/], standard online video downloaders fail with an error or prompt a login screen.
+At *downsocial*, we solved this challenge using a completely secure, *web browser-based page source extraction architecture*. You never have to share your account credentials, install risky software, or install intrusive browser extensions. Below is everything you need to know about how this works on web browsers.
+Why Can't Normal Downloaders Fetch Private Videos Directly?
+Social media platforms like Facebook and Instagram utilize strict token-based session authentication. When a user requests a private post, Meta's edge servers inspect the browser's HTTP cookies to verify whether that specific account has permission to view the content:
+*Public Videos:* The CDN stream is openly accessible to any web scraper or downloader without cookies.
+*Private Videos:* If an automated server requests the video URL, Meta detects the absence of an authorized user session and immediately terminates the connection with a *403 Forbidden* or redirects to a login prompt.
+*The Web Browser Advantage:* When you open the private post on your web browser while logged into your own account, your browser successfully authenticates with Meta. In response, Meta sends your browser the HTML page source containing the encrypted, temporary high-definition media stream URLs.
+Step-by-Step Instructions by Web Browser
+Log into Facebook or Instagram in Chrome/Brave.
+Open the private video post in a tab.
+Paste into downsocial and click *Extract Private Video*.
+Open the private video in Edge while logged into your authorized account.
+Paste the code into downsocial's box above to extract your HD video.
+Navigate to the private post in Firefox.
+Paste into the downsocial Private Downloader and download your MP4 file.
+In Safari, go to *Settings / Preferences &gt; Advanced*.
+Check the box for [1]'Show Develop menu in menu bar'[/].
+Navigate to your private Facebook or Instagram video.
+Copy all HTML and paste into downsocial.
+Open Chrome or Samsung Internet on your Android device and log into Facebook/Instagram.
+Open the private post URL.
+Tap the browser address bar, go to the start of the URL, and type `view-source:` (e.g. `view-source:https://www.facebook.com/...`).
+Tap Enter. The raw code displays. Select all, copy, and paste into downsocial.
+Your privacy is 100% safeguarded:
+No account passwords, tokens, or personal identifiers are collected.
+HTML parsing executes client-side in your own browser sandbox.
+Origin video streams are sent directly to your device via transient secure proxies.
+Frequently Asked Questions
+Private videos on Facebook and Instagram require user authentication tokens to load. When you are logged into your browser as an approved friend or follower, your browser receives the authenticated media stream. By copying the page source HTML and pasting it into downsocial, our parser extracts the high-definition MP4 CDN link directly from your authorized session without needing your login credentials.
+No, absolutely not. downsocial NEVER asks for your social media password, email, or credentials. The extraction takes place purely on the client-side HTML source that your own browser already loaded.
+No. Meta's servers enforce strict end-to-end access permissions. If your account is not accepted as a friend or follower, Meta's servers will not transmit the video data to your browser. You must have authorized permission to view the video.
+On mobile browsers such as Chrome or Samsung Internet on Android, open the video page, tap your browser URL address bar, and type view-source: at the very beginning (for example: view-source:https://www.facebook.com/...). Press Enter, then copy the text and paste it into downsocial.
+Yes! As long as you are an active member of that Facebook group and can watch the video on your web browser, copying the page source will enable you to extract and download the video in HD.
+No. The HTML source code is parsed in real-time in your browser, and media is streamed directly from official origin CDNs. No user data, passwords, or videos are saved.
+We fetch the highest resolution uploaded by the creator, including 1080p Full HD and 720p HD MP4, as well as an option to convert and extract MP3 audio.
+Yes, our private video downloader is 100% free with unlimited extractions, zero subscriptions, and zero invasive pop-ups.
+How to Download Private Videos on Web Browsers: Quick Summary
+Because private videos on Facebook and Instagram require user authentication, automated servers cannot scrape them directly. To download a private video that you have permission to view, open the video in your web browser, press
+Ctrl + U
+(or type
+view-source:
+on mobile) to view the HTML page source, copy it, and paste it into the box below. downsocial will automatically extract the HD MP4 CDN stream and allow you to save the video directly to your computer or phone without ever sharing your password.
+Paste private Facebook or Instagram video link (e.g. https://www.facebook.com/...)
+Private Video URL Input
+Open in Browser Tab
+Copy view-source: Link
+Web Browser Keyboard Shortcuts to View Page Source:
+Google Chrome, Microsoft Edge, Brave (Windows/Linux):
+Press
+Ctrl
+Mozilla Firefox (Windows/Linux):
+Apple Mac (Chrome, Edge, Firefox, Brave):
+Cmd ⌘
+Option ⌥
+Apple Safari on Mac:
+Enable Developer menu in Safari Settings &gt; Advanced, then press
+Once the page source tab opens, select all text (
+Ctrl + A
+), copy it (
+Ctrl + C
+), and paste it into the box below.
+Paste the entire page source HTML code here (starting with <!DOCTYPE html> or <html>)...
+Page Source HTML Input
+0 characters (0 KB)
+Paste from Clipboard
+Clear
+Your browser does not support the video tag.
+Download HD MP4
+High Definition (Best Quality)
+Download SD MP4
+Standard Definition
+Extract MP3 Audio
+HQ Audio Only
+Copy Media Link
+Tip:
+If the video opens in a new tab instead of downloading, simply right-click the video (or tap and hold on mobile) and select
+'Save Video As...'
+or
+'Download Video'
+Google Chrome &amp; Brave
+(or
+Cmd + Option + U
+on Mac).
+A new tab opens showing the HTML source. Press
+then
+to copy all.
+Microsoft Edge
+Right-click anywhere on an empty part of the page and select
+'View page source'
+(or press
+to select all source code, then
+Mozilla Firefox
+(Mac:
+Cmd + U
+) or right-click &gt;
+'View Page Source'
+Select all HTML code with
+and copy with
+Apple Safari (Mac)
+Click
+Develop &gt; Show Page Source
+Mobile Web (Android)
+Your Privacy
+How does the Private Video Downloader work?
+Do I need to enter my Facebook or Instagram password?
+Can I download a private video if I am not a follower or friend?
+How do I view page source on a mobile phone web browser?
+Can I download videos from closed or secret Facebook groups?
+Does downsocial store my copied HTML or private videos on its servers?
+What video quality is available for private downloads?
+Is downsocial Private Downloader free to use?

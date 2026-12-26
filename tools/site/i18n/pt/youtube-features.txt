@@ -1,0 +1,27 @@
+Baixador do YouTube: recursos e qualidade | downsocial
+O que o baixador do YouTube faz e não faz: links watch, Shorts, MP3 a 192 kbps, por que muitos arquivos são 360p e por que há verificação de robôs.
+Recursos do Baixador do YouTube
+O YouTube é a plataforma mais difícil de atender, então esta página é precisa sobre o que esperar.
+Compatível
+Vídeos e Shorts públicos
+Arquivos MP4 com o som incluído
+MP3 a 192 ou 128 kbps
+Links copiados de uma playlist, só para o vídeo atual
+A qualidade explicada
+O que você vê no YouTube
+Como o YouTube guarda
+O que você recebe aqui
+Imagem e som em um arquivo
+720p e 1080p
+Imagem e som separados
+Normalmente não
+1440p e 4K
+Só áudio
+Arquivo de som separado
+Como MP3
+Arquivos completos
+Às vezes o YouTube entrega links que param depois do primeiro megabyte. A ferramenta testa o link antes de oferecê-lo, para você não ficar com meio vídeo.
+Verificação de robôs
+Alguns vídeos falham com uma mensagem de login mesmo que você consiga assistir. O YouTube decide isso pela origem do pedido. Tentar de novo mais tarde costuma ajudar.
+Legendas, miniaturas, download de canais, comentários, transmissões ao vivo em andamento e vídeos só para membros.
+Abrir o Baixador do YouTube

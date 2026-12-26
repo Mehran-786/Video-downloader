@@ -1,0 +1,27 @@
+YouTube Downloader Features and Real Quality | downsocial
+What the YouTube downloader can and cannot do: watch links, Shorts, 192 kbps MP3, why many files are 360p and why some videos trigger a bot check.
+YouTube Downloader Features
+YouTube is the hardest platform to support, so this page is precise about what you can expect.
+Supported
+Public videos and Shorts
+MP4 files with the sound included
+MP3 at 192 or 128 kbps
+Links copied from a playlist, for the current video only
+Quality explained
+What you see on YouTube
+How YouTube stores it
+What you get here
+Picture and sound in one file
+720p and 1080p
+Separate picture and sound
+Usually not
+1440p and 4K
+Audio only
+Separate sound file
+As MP3
+Complete files
+YouTube sometimes hands out links that stop after the first megabyte. The tool tests a link before offering it, so you do not end up with half a video.
+Bot checks
+Some videos fail with a sign-in message even though you can watch them. YouTube decides this based on where the request comes from. Trying again later often helps.
+Subtitles, thumbnails, channel downloads, comments, live streams in progress and members-only videos.
+Open the YouTube Downloader

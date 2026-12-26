@@ -1,20 +1,23 @@
-# downsocial Instagram Video Downloader
-> Free online tool to download Instagram Videos, Reels, Stories, IGTV, Carousels, and Audio clips in HD MP4, JPG, and MP3 without watermarks or login.
+# downsocial Instagram Downloader
 
-## Canonical URL
-- https://downsocial.net/instagram-downloader/
+> Save Instagram Reels before you lose them in the scroll. Paste the link and keep the video with sound, or just the audio as MP3. Free, no Instagram login.
 
-## Documentation & Full Information
-- Full specification: https://downsocial.net/instagram-downloader/llms-full.txt
-- Terms of Service: https://downsocial.net/instagram-downloader/terms.html
-- Privacy Policy: https://downsocial.net/instagram-downloader/privacy.html
-- About Service: https://downsocial.net/instagram-downloader/about.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- Instagram Reels Downloader with synchronized original audio
-- Instagram Story Saver for active public stories (24h)
-- Instagram Carousel Downloader for multi-slide photos & videos
-- Instagram to MP3 Audio extraction (up to 320kbps)
-- No login required, zero cookies, zero permanent server storage
-- No watermarks added to downloaded files
-- High speed, mobile and desktop responsive
+## Pages
+- [Instagram Reels Downloader: Save MP4 & MP3 | downsocial](https://downsocial.net/instagram-downloader/): Save Instagram Reels before you lose them in the scroll. Paste the link and keep the video with sound, or just the audio as MP3. Free, no Instagram login.
+- [Features](https://downsocial.net/instagram-downloader/features.html): What the Instagram downloader handles well (public Reels and video posts with sound, MP3) and what it does not (private accounts, most Stories).
+- [About](https://downsocial.net/instagram-downloader/about.html): Meet the downsocial Instagram downloader: what it saves from public Reels and posts, how it works behind the scenes and where its limits are.
+- [Contact](https://downsocial.net/instagram-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/instagram-downloader/privacy.html): The Instagram downloader never asks for your username or password. Read how pasted links, IP addresses, logs and browser storage are handled.
+- [Terms of Service](https://downsocial.net/instagram-downloader/terms.html): Terms for the Instagram downloader: public posts only, personal use, copyright of creators, acceptable use and limits of liability.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

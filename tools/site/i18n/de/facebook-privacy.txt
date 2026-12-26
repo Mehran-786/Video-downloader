@@ -1,0 +1,22 @@
+Facebook-Downloader: Datenschutz | downsocial
+So behandelt der Facebook-Downloader deine Daten: kein Facebook-Login, keine gespeicherten Videos, kurze Verarbeitung und Einstellungen auf deinem Gerät.
+Datenschutzerklärung: Facebook-Video-Downloader von downsocial
+Diese Erklärung beschreibt, was der Facebook-Video-Downloader auf downsocial.net mit deinen Daten macht und was nicht. Kurz gesagt: kein Konto, kein Facebook-Login und keine gespeicherten Videos.
+downsocial ist ein unabhängiges Tool eines Drittanbieters. Es ist nicht mit Meta Platforms, Inc. verbunden, von ihr gesponsert oder empfohlen. Facebook ist eine Marke des jeweiligen Inhabers.
+Wir verlangen keine Registrierung und fragen nie nach E-Mail, Passwort, Cookies oder anderen Zugangsdaten von Facebook. Nutzerprofile erstellen wir nicht.
+Der eingefügte Facebook-Link geht an unseren Server, um das öffentliche Video zu lesen und den Download vorzubereiten. Das Ergebnis bleibt etwa zwei Minuten im Arbeitsspeicher, und der Link kann in kurzen Betriebsprotokollen stehen, mit denen wir Fehler beheben. Einen Download-Verlauf erstellen wir daraus nicht.
+4. IP-Adressen und technische Protokolle
+Gegen Missbrauch gelten Limits pro IP-Adresse, dafür müssen wir sie vorübergehend verarbeiten. Unsere Hosting-Anbieter können aus Gründen der Sicherheit und Stabilität übliche Protokolle führen (etwa IP-Adresse, Uhrzeit und Fehlercodes).
+5. Keine Dateispeicherung
+Heruntergeladene Videos und MP3-Dateien laufen in Echtzeit über unseren Server und werden dort weder gespeichert noch archiviert.
+Dein Browser kann das gewählte Design und eine kurze Liste zuletzt eingefügter Links im lokalen Speicher ablegen. Diese Daten bleiben auf deinem Gerät und lassen sich in den Browsereinstellungen löschen.
+7. Ressourcen von Drittanbietern
+Die Seiten laden Schriften und Symbole aus Netzwerken Dritter (etwa Google Fonts und Cloudflare cdnjs). Diese Anbieter können dabei nach ihren eigenen Datenschutzregeln deine IP-Adresse erhalten.
+8. Sicherheit
+Der Datenverkehr zwischen deinem Browser und downsocial.net ist mit HTTPS verschlüsselt.
+9. Kinder
+Der Dienst richtet sich nicht an Kinder unter 13 Jahren, und wir erfassen wissentlich keine personenbezogenen Daten von ihnen.
+10. Deine Rechte und Kontakt
+Je nach Wohnort kannst du das Recht haben, personenbezogene Daten einzusehen oder löschen zu lassen. Da es keine Konten gibt, ist meist nichts vorhanden, du kannst uns aber unter [1]downsocial.net@gmail.com[/] fragen.
+11. Änderungen dieser Erklärung
+Wir können diese Erklärung aktualisieren und ändern dann das Datum oben.

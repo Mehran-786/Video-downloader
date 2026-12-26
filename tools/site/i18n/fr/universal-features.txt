@@ -1,0 +1,22 @@
+Téléchargeur universel : fonctionnalités | downsocial
+Comment le téléchargeur universel détecte la plateforme, suit les liens courts, bloque les sites non pris en charge et offre partout les quatre mêmes boutons.
+Fonctionnalités du Téléchargeur Universel
+Cet outil s'occupe du lien lui-même : le reconnaître, le déplier en sécurité et trouver le fichier derrière.
+Détection du lien
+L'adresse décide du chemin. Les publications Threads et Snapchat sont lues directement sur leurs pages publiques. Les autres plateformes passent par un extracteur général. Si le premier essai échoue, une deuxième méthode est tentée automatiquement.
+Redirections sûres
+Les liens courts sont dépliés sur le serveur. Chaque étape est comparée à une liste de plateformes acceptées, si bien qu'un lien qui mène ailleurs est arrêté.
+Résultats
+Bouton
+Fichier
+Quand il apparaît
+MP4 avec son le plus haut
+Plus petit MP4
+192 kbps
+128 kbps
+JPG
+Publications photo de Threads
+Vitesse
+Une demande normale prend quelques secondes. YouTube peut être bien plus long, car plusieurs méthodes sont parfois essayées avant qu'une fonctionne.
+Ouvrir le Téléchargeur Universel
+Téléchargeur Universel

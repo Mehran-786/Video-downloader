@@ -1,0 +1,22 @@
+Universal-Downloader: Funktionen im Überblick | downsocial
+Wie der universelle Downloader Plattformen erkennt, Kurzlinks folgt, nicht unterstützte Seiten blockiert und überall dieselben vier Schaltflächen bietet.
+Funktionen des Universal-Downloaders
+Bei diesem Tool geht es um den Link selbst: ihn erkennen, sicher auflösen und die Datei dahinter finden.
+Link-Erkennung
+Die Adresse bestimmt den Weg. Beiträge von Threads und Snapchat werden direkt von ihren öffentlichen Seiten gelesen. Die übrigen Plattformen laufen über einen allgemeinen Extraktor. Scheitert der erste Versuch, wird automatisch eine zweite Methode probiert.
+Sichere Weiterleitungen
+Kurzlinks werden auf dem Server aufgelöst. Jeder Sprung wird mit einer Liste unterstützter Plattformen abgeglichen, sodass ein Link mit anderem Ziel gestoppt wird.
+Ergebnisse
+Schaltfläche
+Datei
+Wann sie erscheint
+Höchstes MP4 mit Ton
+Kleinstes MP4
+192 kbps
+128 kbps
+JPG
+Threads-Beiträge mit Foto
+Geschwindigkeit
+Eine normale Anfrage dauert ein paar Sekunden. YouTube kann deutlich länger brauchen, weil manchmal mehrere Methoden probiert werden, bis eine klappt.
+Universal-Downloader öffnen
+Universal-Downloader

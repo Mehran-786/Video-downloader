@@ -1,0 +1,23 @@
+Téléchargeur Threads : vidéo, photo et MP3 | downsocial
+Comment le téléchargeur Threads trouve la bonne publication, enregistre vidéo ou photo, accepte threads.net et threads.com, et où il s'arrête.
+Fonctionnalités du Téléchargeur Threads
+Threads mêle texte, photos, vidéo et réponses sur une page. Ces fonctions servent à en extraire exactement ce que vous avez demandé.
+Trouver la publication exacte
+Le code court du lien est comparé aux publications de la page, et seul le média de la bonne publication est utilisé. Sans cette étape, un téléchargeur peut facilement renvoyer la vidéo d'une réponse ou d'une suggestion.
+Trois façons de lire une publication
+L'outil essaie d'abord la page normale, puis l'intégration publique utilisée par les sites. Si rien ne marche, il vérifie si la même publication existe sur Instagram.
+Types de fichiers
+Média
+Boutons
+MP4
+Son d'une vidéo
+192 et 128 kbps
+Un bouton image
+Aperçu
+Meta n'autorise pas toujours la lecture de ses fichiers sur d'autres sites. L'aperçu passe alors par notre serveur et peut prendre un peu plus de temps.
+Limites
+Un seul média par lien
+Pas de téléchargement de profils
+Pas de sondages, de texte ni de commentaires
+Pas de publications de profils privés
+Ouvrir le Téléchargeur Threads

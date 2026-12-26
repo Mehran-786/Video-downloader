@@ -1,0 +1,25 @@
+TikTok Downloader Features: No Watermark, MP3 | downsocial
+What the TikTok downloader supports: clean video without the TikTok logo, vm and vt short links, MP3 sound at 192 kbps, real resolutions and known limits.
+TikTok Downloader Features
+Everything here is specific to TikTok: its short links, its watermark, its sounds and its quirks.
+Clean video files
+The tool picks from the versions TikTok uses for web playback. In our test of a public clip there were ten versions between 540p and 720p, and none was the watermarked kind.
+Two sizes
+*HD* is the tallest version, best for editing or viewing on a large screen.
+*Normal* is the smallest version, handy for sending in a chat.
+Some HD files use the H.265 codec. If an old player shows a black picture, choose Normal or open the file in VLC.
+Sounds
+Choose HQ for 192 kbps or Normal for 128 kbps. TikTok compresses audio on upload, so a higher number would only make the file bigger.
+Not included
+Request
+Status
+Photo slideshows
+Private accounts
+Not possible
+All videos of a profile
+Not offered
+LIVE streams
+Removing captions or stickers
+No in-page preview
+TikTok does not let other sites play its files, so you will see a "TikTok Video Ready" note instead of a player.
+Open the TikTok Downloader

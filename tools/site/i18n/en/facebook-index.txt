@@ -1,0 +1,169 @@
+Facebook Video Downloader: Reels, HD &amp; MP3 | downsocial
+Keep the Facebook videos that matter. Paste a video, Reel, Watch or fb.watch link and save it in HD or as MP3. Free, no login, no app and no watermark.
+Facebook videos and Reels
+Paste a public Facebook or fb.watch link to save MP4 or MP3.
+Facebook Video Downloader
+Family clips, funny Reels, that one recipe: save any public Facebook video in HD, free.
+Works With Every Facebook Link
+Videos, Reels, Watch and fb.watch short links. Paste, tap, done.
+Paste a link from the Facebook app, facebook.com, m.facebook.com, a share link or an fb.watch short link. The downloader resolves it automatically and finds the video behind it.
+It works for public videos from profiles, Pages and public groups: Feed videos, Reels and Facebook Watch.
+HD MP4 or MP3 Audio
+Pick HD or Normal MP4, or pull the sound out as MP3.
+*Video (HD)* gives the best quality Facebook serves for that clip. *Video (Normal)* is a lighter file for slow connections or low storage.
+Audio is exported as MP3 at 192 kbps (HQ) or 128 kbps (Normal). Quality depends on the original upload; we never upscale.
+No Login. No App. No Watermark.
+Nothing to install and no Facebook password, ever.
+We never ask for your Facebook account, and we do not save the videos you download. Files are streamed through our server in real time and are not stored.
+Only public videos can be downloaded. Friends-only and private videos stay private.
+How to Download a Facebook Video in 4 Steps
+Step 1: Copy the Facebook video link
+In the Facebook app, tap *Share* on the video or Reel, then *Copy Link*. On a computer, click the three-dot menu on the post (or right-click the timestamp) and copy the link address.
+Step 2: Paste the link into the box above
+Paste the URL into the input field at the top of this page.
+Step 3: Tap Download Video
+Our server reads the public video and lists the available formats, usually within a few seconds.
+Step 4: Choose HD, Normal or MP3
+Tap *Video (HD)* for the best-quality MP4, *Video (Normal)* for a lighter file, or an *Audio* button for MP3.
+The download starts in your browser and is saved like any other download.
+Pro Tip: For a Reel with great music or a talk you only want to listen to, choose Audio (HQ MP3) instead of the video.
+Facebook Downloader FAQ (Frequently Asked Questions)
+Copy the video's link from Facebook, paste it into the box on this page, tap Download Video, then choose Video (HD), Video (Normal) or an MP3 option. The file saves to your device in seconds. No login or app is needed, and it works on phones and computers.
+Yes. It is free with no download limit, no subscription and no account. You only need a public Facebook video link.
+Yes. Copy the Reel's link (facebook.com/reel/... or a share link) and paste it in. Reels download as MP4 with their original sound, or you can save just the audio as MP3.
+No. Only videos that are publicly accessible can be downloaded. Friends-only, group-private or private videos cannot be fetched, and this tool never asks for your Facebook login. If you need a private video, ask the owner to share the file with you.
+Open this page in Safari, paste the link and tap Download Video. Safari saves the file to Files, then Downloads. Open it, tap Share and choose Save Video to add it to your Photos app.
+Open this page in Chrome or any browser, paste the link and tap Download Video. The MP4 saves to your Downloads folder and normally shows up in Gallery or the Files app.
+Paste the Facebook link into the box, click Download Video, then click Video (HD). The file goes to your browser's Downloads folder. No software or extension is required.
+You get the best quality Facebook makes available for that specific video, commonly 720p or 1080p. Video (HD) is the top version and Video (Normal) is a smaller one. We never upscale, so a low-resolution upload stays low-resolution.
+Yes. After the video loads, tap Audio (HQ MP3) for 192 kbps or Audio (Normal MP3) for 128 kbps. The sound is extracted and converted to MP3 on our server while you download.
+No. We do not add any watermark, logo or overlay. The file is the video Facebook serves, without our branding.
+The most common reasons are that the video is private or friends-only, it was deleted, it is a Live stream still in progress, or the link points to a profile or post instead of the video itself. Open the link in a private browser window: if you cannot watch it there, the downloader cannot fetch it either.
+Public Stories and finished Live videos can work when the link is publicly accessible and the content is still available. Stories expire after 24 hours, and a Live stream must have ended before it can be downloaded.
+No. We never ask for your Facebook email, password or cookies. Just paste a public link.
+Downloading a public video for personal, offline viewing is generally tolerated, but the video is still owned by its creator. Do not re-upload, sell or redistribute videos you do not have rights to. You are responsible for following copyright law and Facebook's terms where you live.
+Facebook Video Downloader: Save Any Public Facebook Video in HD
+*Quick answer:* to download a Facebook video, copy its link, paste it into the box at the top of this page, tap [1]Download Video[/] and pick HD, Normal or MP3. It is free, needs no login or app, and works on iPhone, Android, Windows and Mac. Only public videos can be downloaded.
+This *Facebook video downloader* is built for one job: turning a public Facebook video, Reel or Watch link into a file you can keep. It reads the public video, shows the formats that are available and streams your choice to your device as MP4 video or MP3 audio. Nothing is installed, nothing is stored on our side, and your Facebook account is never involved.
+Facebook Video Downloader at a Glance
+Feature
+Details
+Supported content
+Public Facebook videos, Reels, Watch videos, and public Stories or finished Live videos while still available
+Accepted links
+facebook.com, m.facebook.com, facebook.com/share, fb.watch
+MP4 video (HD and Normal), MP3 audio (192 kbps and 128 kbps)
+Video quality
+Best version Facebook serves for that video, commonly 720p to 1080p. No upscaling
+Price
+Account or login
+Watermark
+Works on
+iPhone, iPad, Android, Windows, macOS, Linux (any modern browser)
+Files stored by us
+None. Streams are not saved
+Limitations
+Public videos only. Cannot bypass private groups or friends-only posts. Quality capped by original uploader
+Which Facebook Links Work?
+Facebook uses several link formats. If the video behind the link is public, all of these are accepted:
+Link type
+What it looks like
+Works when
+Watch video
+facebook.com/watch/?v=...
+Video is public
+facebook.com/reel/...
+Reel is public
+facebook.com/share/v/... or /share/r/...
+Shared video is public
+Short link
+fb.watch/...
+Page or profile video
+facebook.com/PageName/videos/...
+Mobile link
+m.facebook.com/...
+Group video
+facebook.com/groups/.../posts/...
+Group is public
+How to Copy a Facebook Video Link
+*Facebook app (iPhone or Android):* tap [1]Share[/] under the video or Reel, then [2]Copy Link[/].
+*Facebook on a computer:* click the three-dot menu on the post and choose [1]Copy link[/], or right-click the post's timestamp and copy the link address.
+*Messenger or WhatsApp:* if someone sent you a Facebook video, copy the link from the message itself.
+How to Download Facebook Videos on iPhone, Android and Computer
+*On iPhone or iPad:* open this page in Safari, paste the link and tap Download Video. The file saves to Files, then Downloads. Open it, tap Share and choose Save Video to move it to Photos.
+*On Android:* open this page in Chrome, paste the link and tap Video (HD). The MP4 lands in your Downloads folder and usually appears in Gallery.
+*On Windows or Mac:* paste the link, click Download Video, then click the format you want. The file goes to your browser's Downloads folder.
+Can You Download Private Facebook Videos?
+No. This tool only downloads videos that anyone can open without logging in. Friends-only posts, private groups and videos with restricted audiences cannot be fetched, and we never ask for your Facebook password to try. Facebook's own [1]Save video[/] button only bookmarks a video inside Facebook; it does not give you a file. If you need a private video, ask the person who posted it to send you the original file. To back up your own videos, Facebook's [2]Download Your Information[/] tool exports them from your account.
+Facebook Video Quality: What You Actually Get
+Facebook stores each video in several versions. *Video (HD)* is the highest one available for that clip and *Video (Normal)* is a smaller version, useful on slow data or when storage is tight. The original upload sets the ceiling: a video uploaded at 480p cannot be turned into 1080p, so the downloader never claims to upscale.
+Convert Facebook Video to MP3
+Need only the sound from a song, interview, sermon, podcast clip or lecture? Choose *Audio (HQ MP3)* for 192 kbps or *Audio (Normal MP3)* for 128 kbps. The conversion happens on the server as you download, so there is no extra app to install.
+Why a Facebook Video Might Not Download
+Symptom
+Likely cause
+What to try
+"Could not extract video"
+Video is private, friends-only or deleted
+Open the link in a private window. If you cannot play it there, it cannot be downloaded
+Nothing happens after pasting
+Link points to a profile, Page or post, not the video
+Open the video itself and copy its link from Share
+Live video fails
+Stream is still in progress
+Wait until the broadcast ends and is saved as a video
+Story fails
+Story expired after 24 hours or is not public
+Stories disappear; try again while it is still available
+Link opens a login wall
+Content needs an account to view
+Only fully public videos are supported
+Very slow or stuck
+Large file or weak connection
+Try Video (Normal) or retry on a faster network
+Common Reasons People Save Facebook Videos
+Keeping a copy of *your own* family videos, events and memories before they get lost.
+Watching tutorials, recipes and lectures offline on a flight or with limited data.
+Saving a clip you were given permission to share with friends on WhatsApp.
+Extracting audio from a talk or a song you want to listen to later.
+Is Downloading Facebook Videos Safe and Legal?
+*Safe:* you do not enter a password, install software or grant any permission. *Legal:* saving a public video for personal, offline viewing is a common use, but the video still belongs to its creator. Do not re-upload, sell or redistribute content you do not have rights to, and respect the creator's copyright. downsocial is an independent tool and is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc.
+Tips for the Best Result
+Copy the link from the video's own [1]Share[/] menu, not from your browser address bar on a profile page.
+Use *Video (HD)* when you plan to watch on a TV or large screen.
+Use *Video (Normal)* or MP3 to save mobile data.
+If a link fails, test it in a private browser window first.
+Need Another Platform?
+We also offer dedicated tools for [1]Instagram[/], [2]TikTok[/], [3]YouTube[/], [4]Snapchat[/] and [5]Threads[/], plus the [6]all-in-one video downloader[/].
+Paste your Facebook video, Reel or Watch link here...
+Facebook Video URL input
+Facebook Video Preview
+Every Public Facebook Video Link, Handled
+Choose the Format You Actually Need
+Private by Design
+Works with facebook.com, m.facebook.com, fb.watch and facebook.com/share links.
+Shortened and mobile share links are resolved automatically.
+A preview and the download buttons appear under the input box.
+No watermark is added to your video.
+Files app, Downloads folder (Safari). Open the file, tap Share, then Save Video to add it to Photos.
+your browser's Downloads folder.
+Q1. How do I download a Facebook video?
+Q2. Is this Facebook video downloader free?
+Q3. Can I download Facebook Reels?
+Q4. Can I download private Facebook videos?
+Q5. How do I download Facebook videos on iPhone?
+Q6. How do I download Facebook videos on Android?
+Q7. How do I download Facebook videos on a PC or Mac?
+Q8. What quality can I download Facebook videos in?
+Q9. Can I convert a Facebook video to MP3?
+Q10. Does the downloaded video have a watermark?
+Q11. Why is my Facebook video link not working?
+Q12. Can I download Facebook Stories and Live videos?
+Q13. Do I need to log in or share my Facebook password?
+Q14. Is it legal to download Facebook videos?
+Free, no download limit
+None required
+None added
+Last updated: October 2, 2026. Questions or a link that fails?
+Contact support
+&copy; 2026 downsocial.net. All rights reserved. Facebook is a trademark of Meta Platforms, Inc. downsocial is not affiliated with Meta.

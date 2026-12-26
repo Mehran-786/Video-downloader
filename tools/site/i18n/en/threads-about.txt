@@ -1,0 +1,14 @@
+About the Threads Video Downloader | downsocial
+The story behind the downsocial Threads tool: a young platform with no save button for media, and a downloader that reads the right post.
+About the Threads Downloader
+Threads makes it easy to save a post inside the app, but that saves a bookmark and not a file.
+The gap we wanted to fill
+Useful clips are posted on Threads every day: product demos, sports moments, design tips. Bookmarks vanish when a post is deleted. A file does not.
+What was difficult
+A Threads page contains many posts at once, and even sound effects that belong to the site. An early version of our tool once returned one of those sounds in place of the video. The current version identifies the post before it looks for media.
+Who it is for
+People who collect references for work or study
+Creators who want a copy of what they posted
+Anyone who reads Threads without having an account
+Our position
+We are not part of Meta, Threads or Instagram. The tool reads public posts only and will not add a login.

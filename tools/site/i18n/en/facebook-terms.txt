@@ -1,0 +1,23 @@
+Facebook Downloader Terms &amp; Conditions | downsocial
+Terms for the Facebook downloader: personal use of public videos, respect for creators and copyright, and no scraping or bulk downloading.
+Terms &amp; Conditions: downsocial Facebook Video Downloader
+By using the Facebook Video Downloader at downsocial.net you agree to these terms. If you do not agree, please do not use the service.
+1. Permitted Personal Use
+The tool is for personal, non-commercial, offline viewing of publicly available videos. You are responsible for making sure you have the right to download and use any content.
+2. Copyright and Creators' Rights
+Videos on Facebook belong to their creators or rights holders. Do not use this tool to infringe copyright, re-upload content without permission, sell it or distribute it commercially.
+3. Public Content Only
+The service only works with videos that are publicly accessible. You must not try to use it to bypass privacy settings, logins or access controls.
+4. Facebook's Own Terms
+Facebook has its own terms and community standards. You are responsible for complying with them and with the laws of your country when you save or use content.
+5. Acceptable Use
+Do not abuse the service: no automated bulk downloading, scraping, attempts to overload or attack the servers, or reselling access to the tool. We may rate limit or block abusive traffic.
+6. Service Availability
+The service is provided "as is" and "as available". Facebook can change how its videos are delivered at any time, so downloads may occasionally fail or be unavailable without notice.
+7. No Storage
+We do not host or store the videos you download. We act as a technical stream proxy.
+To the extent permitted by law, downsocial is not liable for damages arising from your use of the service or from how you use downloaded content.
+9. Content Owner Requests
+Rights holders can contact us using the details on the [1]contact page[/].
+10. Changes
+We may update these terms and will change the date above when we do. Continued use means you accept the updated terms.

@@ -1,0 +1,25 @@
+Recursos: baixar Reels do Instagram e MP3 | downsocial
+O que o baixador do Instagram faz bem (Reels e vídeos públicos com som, MP3) e o que não faz (contas privadas, a maioria dos stories).
+Recursos do Baixador do Instagram
+A ferramenta se concentra no que o Instagram mostra a visitantes sem conta: Reels e vídeos públicos.
+Reels e posts de vídeo
+Vídeos verticais, quadrados e horizontais são aceitos e mantêm o formato original. Um Reel de teste de 39 segundos saiu com 720 por 1280 pixels e cerca de 7 MB, com som.
+Áudio
+MP3 HQ a 192 kbps
+MP3 Normal a 128 kbps
+Uma mensagem clara quando um Reel não tem som
+Funciona sem a sua conta
+Se um jeito de ler o post falhar, o servidor tenta outro. Nenhum usa o seu login do Instagram.
+Compatibilidade por tipo de conteúdo
+Conteúdo
+Compatibilidade
+Reels públicos
+Vídeos públicos
+Carrosséis
+Parcial
+Fotos
+Stories e Destaques
+Vídeos ao vivo
+Uma prévia que continua funcionando
+O Instagram muitas vezes impede que seus vídeos toquem em outros sites. Nesse caso, a prévia passa automaticamente pelo nosso servidor.
+Abrir o Baixador do Instagram

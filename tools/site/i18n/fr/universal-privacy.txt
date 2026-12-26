@@ -1,0 +1,18 @@
+Confidentialité du téléchargeur universel | downsocial
+Comment le téléchargeur universel traite les liens de toutes les plateformes, y compris les liens courts dépliés sur notre serveur, et les journaux.
+Politique de confidentialité du Téléchargeur Universel
+Des liens de nombreuses origines passent par cet outil, cette politique se concentre donc sur le lien lui-même.
+Dépliage des liens courts
+Quand vous collez un lien court, c'est notre serveur qui l'ouvre, pas votre appareil. La plateforme voit alors une demande de notre serveur.
+Codes de suivi dans les liens
+Les liens partagés peuvent contenir des codes qui identifient la personne qui les a partagés. Nous ne les lisons pas et ne les utilisons pas. Si vous préférez, effacez tout ce qui suit le point d'interrogation avant de coller. Les liens YouTube de la forme `watch?v=` font exception, car l'identifiant de la vidéo vient après.
+Combien de temps un lien est gardé
+Le résultat d'un lien reste en mémoire environ deux minutes. Les liens peuvent aussi figurer dans des journaux de fonctionnement avec l'heure et les erreurs, que nous utilisons pour le dépannage.
+Limites de requêtes
+Votre adresse IP est comptée pendant un court moment pour appliquer une limite par minute.
+Sur votre appareil
+Les trois derniers liens et votre thème sont gardés dans le stockage local de votre navigateur. Nous ne pouvons pas les lire depuis le serveur.
+Fichiers
+Les vidéos, photos et MP3 passent par le serveur et n'y sont pas enregistrés.
+Questions
+Écrivez à [1]downsocial.net@gmail.com[/].

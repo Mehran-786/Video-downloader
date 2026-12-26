@@ -1,0 +1,18 @@
+Privacidad del descargador de Threads | downsocial
+Tus cuentas de Threads e Instagram quedan fuera de esta herramienta. Mira cómo se leen los enlaces públicos, qué se registra y cuándo interviene el servidor.
+Política de privacidad del Descargador de Threads
+Los perfiles de Threads están vinculados a Instagram, así que es normal preocuparse por los inicios de sesión. Esta herramienta no usa ninguno de los dos.
+Tus cuentas de Meta
+No las pedimos, no las detectamos ni nos conectamos a ellas. Tampoco nos envíes datos de acceso por correo.
+Lectura de una publicación
+Nuestro servidor solicita la página pública de la publicación. Para ello puede usar una sesión propia. En ese momento Meta ve nuestro servidor, no a ti.
+Vistas previas
+Tu navegador intenta primero mostrar la vista previa desde los servidores de Meta, lo que revela tu dirección IP a Meta. Si Meta la rechaza, la vista previa llega a través de nuestro servidor.
+Nombres de usuario en los enlaces
+Un enlace de Threads contiene el nombre de usuario del autor. Por eso puede aparecer en nuestros registros con ese nombre. No creamos listas de autores ni de lectores.
+Conservación
+Los resultados se mantienen en memoria unos dos minutos. Los archivos no se guardan.
+En tu navegador
+Puedes borrar los enlaces y preferencias guardados cuando quieras eliminando los datos de este sitio.
+Solicitudes
+Envía las solicitudes de privacidad a [1]downsocial.net@gmail.com[/].

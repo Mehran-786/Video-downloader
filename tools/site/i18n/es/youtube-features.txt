@@ -1,0 +1,27 @@
+Descargador de YouTube: funciones y calidad | downsocial
+Lo que el descargador de YouTube puede y no puede hacer: enlaces watch, Shorts, MP3 a 192 kbps, por qué muchos archivos son 360p y por qué hay controles de bots.
+Funciones del Descargador de YouTube
+YouTube es la plataforma más difícil de soportar, así que esta página es precisa sobre lo que puedes esperar.
+Compatible
+Vídeos y Shorts públicos
+Archivos MP4 con el sonido incluido
+MP3 a 192 o 128 kbps
+Enlaces copiados de una lista, solo para el vídeo actual
+La calidad, explicada
+Lo que ves en YouTube
+Cómo lo guarda YouTube
+Lo que obtienes aquí
+Imagen y sonido en un archivo
+720p y 1080p
+Imagen y sonido separados
+Normalmente no
+1440p y 4K
+Solo audio
+Archivo de sonido aparte
+Como MP3
+Archivos completos
+A veces YouTube entrega enlaces que se cortan tras el primer megabyte. La herramienta prueba el enlace antes de ofrecerlo, para que no acabes con medio vídeo.
+Controles de bots
+Algunos vídeos fallan con un mensaje de inicio de sesión aunque tú puedas verlos. YouTube lo decide según de dónde viene la solicitud. Volver a probar más tarde suele ayudar.
+Subtítulos, miniaturas, descargas de canales, comentarios, directos en curso y vídeos solo para miembros.
+Abrir el Descargador de YouTube

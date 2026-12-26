@@ -1,0 +1,79 @@
+Universal Video Downloader: Paste Any Link | downsocial
+Got a mystery link in a chat? Paste it. The universal downloader finds the app behind it and hands you the video or MP3. Free, no login, nothing to install.
+Automatic link detection
+Short links and share links are followed to the real post before the download starts.
+Video Downloader
+Download Videos, Reels, Shorts & Stories from Facebook, Instagram, TikTok, YouTube & More in HD & MP3
+It Just Knows
+TikTok? Reel? Short? You do not have to know. The tool does.
+Zero Guesswork
+Drop in the link and the right downloader starts by itself.
+No menus, no platform picker and no wrong page.
+Short Links? No Problem
+vm.tiktok, fb.watch, youtu.be: paste them exactly as they arrive.
+Straight From Chat to Saved
+We follow the short link to the real video for you.
+See the title first, then decide whether to keep it.
+Same Buttons Every Time
+Learn it once and use it for every app.
+Video or Sound, Your Call
+HD video, a lighter video or MP3: the choice is always in the same place.
+Even your least techy friend will manage.
+How to Use the All-in-One Video Downloader
+Open Facebook, Instagram, TikTok, YouTube, Snapchat, or Threads, find your video, tap Share, and select “Copy Link.”
+Step 2: Paste the link into the downloader
+Paste the copied URL into the search box above.
+Step 3: Click the Download button
+Click 'Download Video' to extract the available formats and resolutions.
+Pick HD MP4 for full video quality, or MP3 if you only need the audio soundtrack.
+Step 5: Save the video to your device
+Click your chosen download button and the file will save directly to your device.
+Pro Tip: If you want background music or podcasts, choose the HQ MP3 option for crystal-clear sound.
+Safe & Secure Downloading
+No login is required for public videos. Links are processed transiently in memory and never archived.
+Fast & Reliable Across All Devices
+Why Choose downsocial?
+Universal Downloader: Questions and Answers
+It is a downloader with one box for several networks. This one accepts YouTube, TikTok, Instagram, Facebook, Snapchat and Threads links and detects the platform automatically.
+It uses the same engine. This page focuses on unknown, shortened and shared links. The main page explains all of the tools.
+Yes. Links such as vm.tiktok.com, vt.tiktok.com, fb.watch and youtu.be are followed to the real post automatically.
+The request is refused with an error. Only the six supported platforms are allowed, which also protects the server from misuse.
+No. Paste one link, wait for the buttons, then paste the next one.
+Some posts exist in only one version. In that case both buttons point to it.
+No. Extra parts such as ?igsh= or ?si= can stay. The tool reads the post address itself.
+Link types you can paste
+You received
+It belongs to
+What the tool does
+Follows the redirect to the video
+Reads the video ID
+Opens the public Watch video
+Reads the public Reel
+Reads the public Spotlight page
+Finds that exact post on the page
+When a dedicated tool is the better choice
+Use a dedicated page when a download fails and you want to know why. Each one explains the errors, limits and link types of a single network: [1]YouTube Downloader[/], [2]TikTok Downloader[/], [3]Instagram Downloader[/], [4]Facebook Downloader[/], [5]Snapchat Downloader[/] and [6]Threads Downloader[/].
+How to tell where a short link goes
+Paste it here and read the title in the result card. It is the title of the real post, so you can confirm the video before saving it.
+downsocial - All-in-One Video Downloader Logo
+Paste your video link here (Facebook, Instagram, TikTok, YouTube, Threads, Snapchat)...
+The URL is now copied to your clipboard.
+The tool automatically recognizes the platform (Facebook, Insta, TikTok, YT, etc.).
+Video preview and format buttons will appear instantly.
+Real-time audio transcoding ensures authentic MP3 audio files.
+On mobile, check your Gallery or Downloads folder.
+On desktop, find the file in your browser's default Downloads directory.
+Completely safe, SSL-encrypted, and private.
+Works on Chrome, Safari, Firefox, Edge, Android, iOS, Windows, and Mac.
+Supports reels, stories, shorts, spotlights, and standard video posts.
+Save the video in the best version available, or just the sound as MP3.
+Zero watermarks, zero pop-up ads, and zero registration.
+100% free and unlimited.
+What is a universal video downloader?
+How is this different from the main downsocial page?
+Does it accept shortened links?
+What happens with an unsupported website?
+Can I paste several links at once?
+Why do HD and Normal sometimes give the same file?
+Do I need to remove tracking text from the link?
+How It Works

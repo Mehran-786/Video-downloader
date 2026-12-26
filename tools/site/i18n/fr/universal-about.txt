@@ -1,0 +1,14 @@
+À propos du téléchargeur vidéo universel | downsocial
+Pourquoi downsocial a créé un téléchargeur universel pour les liens courts et partagés, à qui il sert et comment il complète les outils dédiés.
+À propos du Téléchargeur Universel
+Tout est parti d'un petit agacement : un lien arrive dans une discussion et personne ne sait de quelle app il vient.
+Le problème qu'il résout
+Les boutons de partage créent des adresses courtes qui cachent la destination. Un téléchargeur limité à une plateforme les refuse, et il faut ouvrir le lien juste pour savoir où il mène. L'outil universel s'en charge pour vous.
+Qui l'utilise
+Celles et ceux qui gardent des clips reçus dans des groupes
+Les enseignants et gestionnaires de réseaux qui réunissent des exemples de plusieurs plateformes
+Toute personne qui préfère un favori plutôt que six
+Sa place parmi les autres outils
+Le moteur est le même pour tous les outils downsocial. Les pages dédiées approfondissent une plateforme. Celle-ci reste neutre.
+Projet indépendant
+Aucune plateforme ne sponsorise, ne recommande ni ne gère cet outil.

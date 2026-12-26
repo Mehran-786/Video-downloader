@@ -1,0 +1,24 @@
+Instagram-Downloader: Nutzungsbedingungen | downsocial
+Bedingungen für den Instagram-Downloader: nur öffentliche Beiträge, private Nutzung, Urheberrecht der Ersteller, zulässige Nutzung und Haftungsgrenzen.
+Nutzungsbedingungen: Instagram-Video-Downloader von downsocial
+Wenn du den Instagram-Video-Downloader auf downsocial.net aufrufst oder nutzt, stimmst du diesen Bedingungen zu. Bist du nicht einverstanden, nutze den Dienst bitte nicht weiter.
+1. Erlaubte private Nutzung
+Der Dienst ist nur für das private, nicht kommerzielle Offline-Ansehen öffentlich zugänglicher Instagram-Inhalte gedacht. Du versicherst, dass du zum Herunterladen und Speichern der verarbeiteten Medien berechtigt bist.
+2. Geistiges Eigentum und Urheberrecht
+Alle Videos, Fotos, Reels und Tonspuren auf Instagram gehören ihren Erstellern und Rechteinhabern. Du darfst downsocial nicht nutzen, um Urheberrechte zu verletzen, Medien kommerziell zu verbreiten oder Inhalte ohne ausdrückliche Erlaubnis erneut hochzuladen.
+3. Nur öffentliche Medien
+downsocial verarbeitet nur öffentliche Instagram-URLs. Du darfst den Dienst nicht nutzen, um Privatsphäre-Einstellungen zu umgehen, unbefugt auf private Konten zuzugreifen oder geschützte Inhalte zu entschlüsseln.
+4. Bedingungen von Dritten
+Für Instagram gelten eigene Nutzungsbedingungen und Gemeinschaftsrichtlinien. Du allein bist dafür verantwortlich, dass deine Downloads das geltende Urheberrecht einhalten.
+5. Zulässige Nutzung
+Missbrauch ist verboten, darunter massenhaftes automatisiertes Auslesen, Bots, Denial-of-Service-Angriffe (DoS) und der Weiterverkauf des Zugangs zu downsocial. IP-Adressen, die dagegen verstoßen, können wir drosseln oder sperren.
+6. Verfügbarkeit
+downsocial wird "wie besehen" und "wie verfügbar" ohne jede Gewährleistung angeboten. Da Instagram seine Auslieferung oft ändert, kann die Verfügbarkeit ohne Ankündigung schwanken.
+7. Nur technischer Vermittler (kein Hosting)
+downsocial führt kein Archiv und keine Datenbank heruntergeladener Medien. Das Tool vermittelt in Echtzeit zwischen deinem Browser und dem öffentlichen CDN.
+8. Haftungsbeschränkung
+Soweit gesetzlich zulässig, haften downsocial und seine Betreiber nicht für direkte, indirekte, zufällige oder Folgeschäden aus der Nutzung des Dienstes oder heruntergeladener Medien.
+9. Hinweise von Rechteinhabern
+Rechteinhaber, die DMCA-Hinweise senden oder bestimmte öffentliche URLs sperren lassen möchten, erreichen uns über die [1]Kontaktseite[/].
+10. Änderungen der Bedingungen
+Wir können diese Bedingungen nach eigenem Ermessen anpassen. Nutzt du downsocial nach einer Änderung weiter, akzeptierst du die neuen Bedingungen.

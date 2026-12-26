@@ -1,0 +1,255 @@
+<script>
+// Menus, theme and accordions come from shared/script.js
+document.addEventListener('DOMContentLoaded', () => {
+    // --- 2. Private Downloader Workflow Logic ---
+    const helperUrlInput = document.getElementById('helperUrlInput');
+    const openTabBtn = document.getElementById('openTabBtn');
+    const copyViewSourceBtn = document.getElementById('copyViewSourceBtn');
+    const sourceHtmlInput = document.getElementById('sourceHtmlInput');
+    const charCountText = document.getElementById('charCountText');
+    const pasteClipboardBtn = document.getElementById('pasteClipboardBtn');
+    const clearSourceBtn = document.getElementById('clearSourceBtn');
+    const extractBtn = document.getElementById('extractBtn');
+    const resultSection = document.getElementById('privateResultSection');
+    const videoPlayer = document.getElementById('privateVideoPlayer');
+    const platformBadge = document.getElementById('platformBadge');
+    const qualityBadge = document.getElementById('qualityBadge');
+    const dlHdBtn = document.getElementById('dlHdBtn');
+    const dlSdBtn = document.getElementById('dlSdBtn');
+    const dlMp3Btn = document.getElementById('dlMp3Btn');
+    const copyDirectLinkBtn = document.getElementById('copyDirectLinkBtn');
+
+    let currentDirectUrl = null;
+
+    // Helper: Update character counter
+    function updateCounter() {
+        const len = sourceHtmlInput.value.length;
+        const kb = (len / 1024).toFixed(1);
+        charCountText.innerHTML = `<i class="fas fa-file-code"></i> ${len.toLocaleString()} ${t('characters')} (${kb} KB)`;
+    }
+    sourceHtmlInput.addEventListener('input', updateCounter);
+
+    // Helper Button: Open in New Tab
+    openTabBtn.addEventListener('click', () => {
+        const raw = helperUrlInput.value.trim();
+        if (!raw) {
+            alert(t('Please paste a private Facebook or Instagram video URL first.'));
+            helperUrlInput.focus();
+            return;
+        }
+        window.open(raw, '_blank');
+    });
+
+    // Helper Button: Copy view-source: URL
+    copyViewSourceBtn.addEventListener('click', () => {
+        const raw = helperUrlInput.value.trim();
+        if (!raw) {
+            alert(t('Please enter a video URL first.'));
+            helperUrlInput.focus();
+            return;
+        }
+        const viewSourceUrl = raw.startsWith('view-source:') ? raw : `view-source:${raw}`;
+        navigator.clipboard.writeText(viewSourceUrl).then(() => {
+            const oldText = copyViewSourceBtn.innerHTML;
+            copyViewSourceBtn.innerHTML = `<i class="fas fa-check"></i> ${t('Copied view-source: Link!')}`;
+            setTimeout(() => { copyViewSourceBtn.innerHTML = oldText; }, 2500);
+        }).catch(() => {
+            prompt(t('Copy this view-source URL:'), viewSourceUrl);
+        });
+    });
+
+    // Clipboard Paste Button
+    pasteClipboardBtn.addEventListener('click', async () => {
+        try {
+            const text = await navigator.clipboard.readText();
+            if (text) {
+                sourceHtmlInput.value = text;
+                updateCounter();
+            }
+        } catch (e) {
+            alert(t('Please press Ctrl + V inside the box to paste your HTML source code.'));
+            sourceHtmlInput.focus();
+        }
+    });
+
+    // Clear Button
+    clearSourceBtn.addEventListener('click', () => {
+        sourceHtmlInput.value = '';
+        updateCounter();
+        resultSection.style.display = 'none';
+        videoPlayer.pause();
+        videoPlayer.removeAttribute('src');
+    });
+
+    // --- 3. HTML Page Source Parsing Engine ---
+    function cleanUnescape(str) {
+        if (!str) return '';
+        try {
+            // First decode JSON escaped slashes and unicode
+            let cleaned = str.replace(/\\\//g, '/').replace(/\\u0026/g, '&').replace(/&amp;/g, '&');
+            if (cleaned.startsWith('"') && cleaned.endsWith('"')) {
+                cleaned = JSON.parse(cleaned);
+            }
+            return cleaned.replace(/\\\//g, '/').replace(/&amp;/g, '&');
+        } catch (e) {
+            return str.replace(/\\\//g, '/').replace(/\\u0026/g, '&').replace(/&amp;/g, '&');
+        }
+    }
+
+    function parsePrivateSource(html) {
+        if (!html || html.length < 50) return null;
+
+        let hdUrl = null;
+        let sdUrl = null;
+        let isInstagram = false;
+
+        // Detect platform
+        if (html.includes('instagram.com') || html.includes('cdninstagram.com') || html.includes('Instagram')) {
+            isInstagram = true;
+        }
+
+        // 1. Facebook HD URL patterns
+        const fbHdRegexes = [
+            /browser_native_hd_url["']?\s*:\s*["']([^"']+)["']/i,
+            /playable_url_quality_hd["']?\s*:\s*["']([^"']+)["']/i,
+            /hd_src["']?\s*:\s*["']([^"']+)["']/i,
+            /"hd_src_no_ratelimit"\s*:\s*["']([^"']+)["']/i,
+            /"browser_native_hd_url"\s*:\s*"([^"]+)"/i
+        ];
+        for (const rx of fbHdRegexes) {
+            const m = html.match(rx);
+            if (m && m[1] && m[1].includes('http')) {
+                hdUrl = cleanUnescape(m[1]);
+                break;
+            }
+        }
+
+        // 2. Facebook SD / Default video_url patterns
+        const fbSdRegexes = [
+            /browser_native_sd_url["']?\s*:\s*["']([^"']+)["']/i,
+            /playable_url["']?\s*:\s*["']([^"']+)["']/i,
+            /sd_src["']?\s*:\s*["']([^"']+)["']/i,
+            /"sd_src_no_ratelimit"\s*:\s*["']([^"']+)["']/i,
+            /"browser_native_sd_url"\s*:\s*"([^"]+)"/i
+        ];
+        for (const rx of fbSdRegexes) {
+            const m = html.match(rx);
+            if (m && m[1] && m[1].includes('http')) {
+                sdUrl = cleanUnescape(m[1]);
+                break;
+            }
+        }
+
+        // 3. Instagram Video URLs
+        const igRegexes = [
+            /"video_url"\s*:\s*"([^"]+)"/i,
+            /video_url["']?\s*:\s*["']([^"']+)["']/i,
+            /"url"\s*:\s*"(https:[^"\s]+\.mp4[^"\s]*)"/i,
+            /"contentUrl"\s*:\s*"([^"]+)"/i
+        ];
+        for (const rx of igRegexes) {
+            const m = html.match(rx);
+            if (m && m[1] && m[1].includes('http')) {
+                const found = cleanUnescape(m[1]);
+                if (!hdUrl) hdUrl = found;
+                else if (!sdUrl) sdUrl = found;
+            }
+        }
+
+        // 4. Fallback HTML tags: og:video or <video src>
+        if (!hdUrl && !sdUrl) {
+            const tagRegexes = [
+                /<meta\s+property=["']og:video["']\s+content=["']([^"']+)["']/i,
+                /<meta\s+property=["']og:video:url["']\s+content=["']([^"']+)["']/i,
+                /<meta\s+property=["']og:video:secure_url["']\s+content=["']([^"']+)["']/i,
+                /<video[^>]+src=["']([^"']+)["']/i
+            ];
+            for (const rx of tagRegexes) {
+                const m = html.match(rx);
+                if (m && m[1] && m[1].includes('http')) {
+                    hdUrl = cleanUnescape(m[1]);
+                    break;
+                }
+            }
+        }
+
+        const best = hdUrl || sdUrl;
+        if (!best) return null;
+
+        return {
+            platform: isInstagram ? 'Instagram' : 'Facebook',
+            hdUrl: hdUrl,
+            sdUrl: sdUrl || hdUrl,
+            bestUrl: best
+        };
+    }
+
+    // Extract Button Click Event
+    extractBtn.addEventListener('click', () => {
+        const rawHtml = sourceHtmlInput.value.trim();
+        if (!rawHtml || rawHtml.length < 50) {
+            alert(t('Please paste the complete HTML page source code into the box first.'));
+            sourceHtmlInput.focus();
+            return;
+        }
+
+        // Animated processing state
+        extractBtn.disabled = true;
+        extractBtn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> <span>${t('Parsing Source Code...')}</span>`;
+
+        setTimeout(() => {
+            const extracted = parsePrivateSource(rawHtml);
+            extractBtn.disabled = false;
+            extractBtn.innerHTML = `<i class="fas fa-bolt"></i> <span>${t('Extract Private Video')}</span>`;
+
+            if (!extracted) {
+                alert(t('No playable private video stream was found in this HTML source.\n\nPlease ensure:\n1. You are logged into Facebook/Instagram on the browser where you copied the source.\n2. You copied the entire page source (Ctrl + A then Ctrl + C).\n3. The video has finished loading before copying the source.'));
+                return;
+            }
+
+            // Populate UI with extracted streams
+            currentDirectUrl = extracted.bestUrl;
+            videoPlayer.src = extracted.bestUrl;
+
+            // Badges
+            if (extracted.platform === 'Instagram') {
+                platformBadge.className = 'platform-badge-tag instagram';
+                platformBadge.innerHTML = `<i class="fab fa-instagram"></i> ${t('Instagram Private Reel')}`;
+            } else {
+                platformBadge.className = 'platform-badge-tag facebook';
+                platformBadge.innerHTML = `<i class="fab fa-facebook-f"></i> ${t('Facebook Private Video')}`;
+            }
+
+            if (extracted.hdUrl) {
+                qualityBadge.innerHTML = `<i class="fas fa-check-circle"></i> ${t('HD Detected')}`;
+            } else {
+                qualityBadge.innerHTML = `<i class="fas fa-check-circle"></i> ${t('Standard Quality Detected')}`;
+            }
+
+            // Download buttons via proxy stream for automatic attachment save
+            const targetHd = extracted.hdUrl || extracted.bestUrl;
+            const targetSd = extracted.sdUrl || extracted.bestUrl;
+
+            dlHdBtn.href = `${window.downloadManager.baseUrl}/api/direct?url=${encodeURIComponent(targetHd)}&type=mp4&q=hd`;
+            dlSdBtn.href = `${window.downloadManager.baseUrl}/api/direct?url=${encodeURIComponent(targetSd)}&type=mp4&q=sd`;
+            dlMp3Btn.href = `${window.downloadManager.baseUrl}/api/direct?url=${encodeURIComponent(targetHd)}&type=mp3&q=hq`;
+
+            // Display result
+            resultSection.style.display = 'block';
+            resultSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 400);
+    });
+
+    // Copy Direct Media Link Button
+    copyDirectLinkBtn.addEventListener('click', () => {
+        if (!currentDirectUrl) return;
+        navigator.clipboard.writeText(currentDirectUrl).then(() => {
+            const old = copyDirectLinkBtn.innerHTML;
+            copyDirectLinkBtn.innerHTML = `<span class="choice-title"><i class="fas fa-check"></i> ${t('Link Copied!')}</span><span class="choice-sub">${t('Direct Origin CDN URL')}</span>`;
+            setTimeout(() => { copyDirectLinkBtn.innerHTML = old; }, 2500);
+        }).catch(() => {
+            prompt(t('Copy direct CDN video link:'), currentDirectUrl);
+        });
+    });
+});
+</script>

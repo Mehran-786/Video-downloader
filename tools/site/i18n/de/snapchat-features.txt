@@ -1,0 +1,16 @@
+Snapchat-Downloader: Spotlight und MP3 | downsocial
+Funktionen des Snapchat-Downloaders: öffentliche Spotlight-Videos als MP4 im Hochformat, Ton als MP3, kein Login und eine klare Liste, was nicht geht.
+Funktionen des Snapchat-Downloaders
+Das meiste auf Snapchat ist bewusst privat. Diese Funktionen betreffen den kleinen Teil, der offen im Web veröffentlicht wird.
+Allgemeine Download-Bibliotheken blockiert Snapchat oft. Dieses Tool schaut sich die öffentliche Seite selbst an und nimmt die Videoadresse, die auch die Seite nutzt. Das hat sich als zuverlässiger erwiesen.
+Hochformat, unverändert
+Spotlight-Clips sind für den Handybildschirm gemacht. Die Datei behält dieses Format. Am Computer siehst du seitlich schwarze Balken, die vom Player kommen und nicht von der Datei.
+MP3-Schaltflächen
+Beide Audio-Schaltflächen funktionieren bei jedem Clip mit Ton: 192 kbps bei HQ und 128 kbps bei Normal.
+Sicherheit deines Kontos
+Kein Snapchat-Nutzername und kein Passwort
+Keine Browser-Erweiterung
+Kein Zugriff auf Freundesliste oder Chats
+Nicht vorgesehen
+Chat-Snaps, private Storys, Memories, Bitmoji, Linsen und Inhalte der Snap Map werden nicht unterstützt und kommen auch nicht dazu.
+Snapchat-Downloader öffnen

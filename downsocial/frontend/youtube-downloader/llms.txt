@@ -1,19 +1,23 @@
-# downsocial YouTube Video Downloader
-> Free online tool to download YouTube Videos, Shorts, and 320kbps MP3 audio in up to 4K UHD resolution without watermarks, ads, or logins.
+# downsocial YouTube Downloader
 
-## Canonical URL
-- https://downsocial.net/youtube-downloader/
+> Take YouTube offline. Paste a video or Shorts link and save it as MP4, or turn it into an MP3 for the road. Free, no login and nothing to install.
 
-## Documentation & Full Information
-- Full specification: https://downsocial.net/youtube-downloader/llms-full.txt
-- Terms of Service: https://downsocial.net/youtube-downloader/terms.html
-- Privacy Policy: https://downsocial.net/youtube-downloader/privacy.html
-- About Service: https://downsocial.net/youtube-downloader/about.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- YouTube Video Downloader in 720p, 1080p Full HD, 2K, and 4K UHD
-- YouTube Shorts 1-Click Fast Downloader with original audio sync
-- High-fidelity YouTube to MP3 audio converter (192kbps - 320kbps)
-- Zero added watermarks, zero pop-up ads, zero subscription fees
-- No Google account login or software installation required
-- Ultra-fast cloud streaming proxy across iPhone, Android, and PC
+## Pages
+- [YouTube Video Downloader: Shorts, MP4 & MP3 | downsocial](https://downsocial.net/youtube-downloader/): Take YouTube offline. Paste a video or Shorts link and save it as MP4, or turn it into an MP3 for the road. Free, no login and nothing to install.
+- [Features](https://downsocial.net/youtube-downloader/features.html): What the YouTube downloader can and cannot do: watch links, Shorts, 192 kbps MP3, why many files are 360p and why some videos trigger a bot check.
+- [About](https://downsocial.net/youtube-downloader/about.html): What this YouTube tool is meant for, why it does not promise 4K and which official options YouTube offers for offline viewing.
+- [Contact](https://downsocial.net/youtube-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/youtube-downloader/privacy.html): How YouTube links are processed here, what Google can see when a preview plays, and which technical data our server keeps for troubleshooting.
+- [Terms of Service](https://downsocial.net/youtube-downloader/terms.html): When you may use the YouTube downloader: your own uploads, Creative Commons videos and content you have permission to save. Read the full terms.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

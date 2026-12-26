@@ -1,0 +1,14 @@
+À propos du téléchargeur Threads | downsocial
+L'histoire de l'outil Threads de downsocial : une plateforme jeune sans bouton pour enregistrer les médias, et un téléchargeur qui lit la bonne publication.
+À propos du Téléchargeur Threads
+Threads permet d'enregistrer facilement une publication dans l'app, mais c'est un favori et non un fichier.
+Le manque que nous voulions combler
+Des clips utiles paraissent chaque jour sur Threads : démos de produits, moments sportifs, conseils de design. Les favoris disparaissent quand une publication est supprimée. Un fichier, non.
+Ce qui était difficile
+Une page Threads contient beaucoup de publications à la fois, et même des effets sonores du site. Une ancienne version de l'outil a un jour renvoyé l'un de ces sons à la place de la vidéo. La version actuelle identifie la publication avant de chercher le média.
+À qui il s'adresse
+Celles et ceux qui réunissent des références pour le travail ou les études
+Les créateurs qui veulent une copie de leurs publications
+Toute personne qui lit Threads sans avoir de compte
+Notre position
+Nous ne faisons pas partie de Meta, Threads ou Instagram. L'outil lit uniquement les publications publiques et n'aura pas de connexion.

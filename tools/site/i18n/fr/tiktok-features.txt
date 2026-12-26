@@ -1,0 +1,25 @@
+TikTok sans filigrane et MP3 : fonctionnalités | downsocial
+Ce que gère le téléchargeur TikTok : vidéo sans le logo, liens courts vm et vt, son MP3 à 192 kbps, vraies résolutions et limites connues.
+Fonctionnalités du Téléchargeur TikTok
+Tout ici est propre à TikTok : ses liens courts, son filigrane, ses sons et ses particularités.
+Fichiers vidéo propres
+L'outil choisit parmi les versions que TikTok utilise pour la lecture web. Lors de notre test sur un clip public, il y en avait dix entre 540p et 720p, et aucune ne portait le filigrane.
+Deux tailles
+*HD* est la version la plus haute, idéale pour le montage ou un grand écran.
+*Normale* est la version la plus petite, pratique à envoyer dans une discussion.
+Certains fichiers HD utilisent le codec H.265. Si un ancien lecteur affiche une image noire, choisissez Normale ou ouvrez le fichier dans VLC.
+Sons
+Choisissez HQ pour 192 kbps ou Normal pour 128 kbps. TikTok compresse le son à l'envoi, un chiffre plus élevé ne ferait donc qu'alourdir le fichier.
+Non inclus
+Demande
+Statut
+Diaporamas photo
+Comptes privés
+Impossible
+Toutes les vidéos d'un profil
+Non proposé
+Directs LIVE
+Retirer des sous-titres ou des stickers
+Pas d'aperçu dans la page
+TikTok n'autorise pas d'autres sites à lire ses fichiers. Vous verrez donc un message indiquant que votre TikTok est prêt à la place d'un lecteur.
+Ouvrir le Téléchargeur TikTok

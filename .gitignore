@@ -22,3 +22,5 @@ cookies*.txt
 **/cookies*.txt
 cookies *.txt
 **/cookies *.txt
+
+dist/

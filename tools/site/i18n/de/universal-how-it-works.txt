@@ -1,0 +1,21 @@
+So funktioniert der Universal-Downloader, Schritt für Schritt
+Der Weg eines Links vom Einfügen bis zur Datei: Plattform erkennen, Weiterleitungen prüfen, Format wählen, übertragen und in MP3 umwandeln.
+So funktioniert der Universal-Downloader
+Diesen Weg nimmt ein Link zwischen dem Einfügen und dem Moment, in dem die Datei auf deinem Gerät landet.
+1. Du fügst einen Link ein
+Dein Browser schickt den Link an den Download-Server. Er merkt ihn sich auch lokal, damit du ihn später erneut auswählen kannst.
+2. Der Server erkennt die Plattform
+Zuerst werden Kurzlinks aufgelöst. Gehört die endgültige Adresse nicht zu einer der sechs unterstützten Plattformen, endet der Vorgang mit einem Fehler.
+3. Der öffentliche Beitrag wird gelesen
+Der Server sieht den Beitrag so, wie ihn ein Besucher ohne Konto sehen würde. Ist eine Anmeldung nötig, gibt es für ihn nichts zu lesen.
+4. Die Versionen werden sortiert
+Versionen mit Bild und Ton werden nach Höhe geordnet. Die höchste wird HD, die kleinste Normal. Versionen ohne Ton kommen nur zum Einsatz, wenn es nichts anderes gibt.
+5. Du wählst eine Schaltfläche
+Die Datei wird in Stücken über den Server an deinen Browser übertragen. Auf dem Server wird sie nicht gespeichert.
+6. MP3 wird unterwegs umgewandelt
+Wählst du Audio, wird der Ton während des Sendens in MP3 umgewandelt. Deshalb kann ein MP3 etwas langsamer starten als ein Video.
+Warum ein Schritt scheitern kann
+*Schritt 2:* Der Link gehört zu keiner unterstützten Plattform.
+*Schritt 3:* Der Beitrag ist privat, gelöscht, abgelaufen oder nach Region oder Alter beschränkt.
+*Schritt 5:* Die Adresse der Datei ist abgelaufen. Füge den Link erneut ein, um eine neue zu bekommen.
+*Schritt 6:* Das Video hat keine Tonspur.

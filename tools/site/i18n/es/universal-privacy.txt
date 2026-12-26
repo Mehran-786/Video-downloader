@@ -1,0 +1,18 @@
+Privacidad del descargador universal | downsocial
+Cómo trata el descargador universal los enlaces de cualquier plataforma, incluidos los enlaces cortos que se expanden en nuestro servidor, y los registros.
+Política de privacidad del Descargador Universal
+Por esta herramienta pasan enlaces de muchos orígenes, así que esta política se centra en el propio enlace.
+Expansión de enlaces cortos
+Cuando pegas un enlace corto, lo abre nuestro servidor, no tu dispositivo. En ese momento la plataforma ve una solicitud de nuestro servidor.
+Códigos de seguimiento en los enlaces
+Los enlaces compartidos pueden contener códigos que identifican a quien los compartió. No leemos ni usamos esos códigos. Si lo prefieres, borra todo lo que hay tras el signo de interrogación antes de pegar. Los enlaces de YouTube con la forma `watch?v=` son la excepción, porque el ID del vídeo va después.
+Cuánto tiempo se conserva un enlace
+El resultado de un enlace queda en memoria unos dos minutos. Los enlaces también pueden aparecer en registros de funcionamiento junto con la hora y cualquier error, y usamos esos registros para resolver problemas.
+Límites de solicitudes
+Tu dirección IP se cuenta durante un breve tiempo para aplicar un límite por minuto.
+En tu dispositivo
+Los tres últimos enlaces y tu tema se guardan en el almacenamiento local de tu navegador. No podemos leerlos desde el servidor.
+Archivos
+Los vídeos, fotos y MP3 pasan por el servidor y no se guardan en él.
+Preguntas
+Escribe a [1]downsocial.net@gmail.com[/].

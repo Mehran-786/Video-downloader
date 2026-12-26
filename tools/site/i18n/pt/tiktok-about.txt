@@ -1,0 +1,12 @@
+Sobre o baixador de vídeos do TikTok | downsocial
+Por que este baixador do TikTok existe, como ele salva clipes sem o logotipo em movimento e o que é respeitar os criadores ao reutilizar um vídeo.
+Sobre o Baixador do TikTok
+Esta ferramenta salva um TikTok público por vez, sem o logotipo que pula de um canto a outro.
+Feito para quem edita e arquiva
+Uma marca d'água que pula cobre rostos e legendas e estraga um clipe que você quer guardar no seu arquivo. Criadores que postam o mesmo vídeo em várias redes precisam de uma cópia limpa do próprio trabalho. Esse é o uso principal que tínhamos em mente.
+Sem truque por trás do arquivo limpo
+Algumas ferramentas borram ou cortam o logotipo. Esta não mexe na imagem. Ela baixa uma versão que nunca teve o carimbo.
+Uma cópia limpa ainda tem dono
+Sem o nome de usuário na tela, é fácil perder de vista quem fez o vídeo. Se compartilhar algo com permissão, dê crédito ao criador pelo nome.
+Quem administra
+O downsocial é um projeto independente e não tem ligação com o TikTok nem com a ByteDance. Há ferramentas irmãs para [1]outras redes[/].

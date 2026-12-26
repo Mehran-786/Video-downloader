@@ -1,0 +1,32 @@
+Funzioni: sei piattaforme, MP4 e MP3 | downsocial
+Cosa supporta downsocial su YouTube, TikTok, Instagram, Facebook, Snapchat e Threads: formati, limiti reali di qualità, bitrate MP3 e cosa non può fare.
+Funzioni e limiti di downsocial
+Un elenco chiaro di ciò che fa il downloader tutto in uno su ogni piattaforma, compresi i limiti che la maggior parte dei siti non dice.
+Supporto per piattaforma
+Video
+MP3
+Video, Shorts
+Sì
+No
+Video senza filigrana TikTok
+Non affidabile
+Reel, post video
+Sì, se la clip ha l'audio
+Video, Reel, Watch
+Spotlight, snap pubblici
+Post video
+Foto singole
+Formati di uscita
+*Video (HD):* l'MP4 con audio di altezza maggiore offerto dalla piattaforma.
+*Video (Normale):* la versione più piccola. Alcuni post hanno una sola versione, quindi i due pulsanti danno lo stesso file.
+*Audio (MP3 HQ):* 192 kbps.
+*Audio (MP3 Normale):* 128 kbps.
+Funzioni del sito
+Sei lingue: inglese, spagnolo, portoghese, tedesco, francese e italiano
+Temi premium, scuro e chiaro
+I tuoi ultimi tre link sono suggeriti dal tuo browser, non dal nostro server
+Funziona nelle versioni attuali di Chrome, Safari, Firefox ed Edge
+Limiti noti
+A volte YouTube chiede ai server di dimostrare di non essere un bot, e quei video non funzionano finché il controllo non passa. Inoltre le piattaforme cambiano senza preavviso, quindi un link che ieri funzionava può richiedere una correzione da parte nostra.
+Apri il downloader di video
+Percorso di navigazione

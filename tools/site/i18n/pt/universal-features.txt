@@ -1,0 +1,22 @@
+Recursos do baixador universal de vídeos | downsocial
+Como o baixador universal detecta plataformas, segue links curtos, bloqueia sites não compatíveis e oferece os mesmos quatro botões em todas as redes.
+Recursos do Baixador Universal
+Esta ferramenta cuida do link em si: reconhecer, expandir com segurança e achar a mídia por trás dele.
+Detecção de links
+O endereço decide o caminho. Posts do Threads e do Snapchat são lidos direto das páginas públicas. As outras plataformas passam por um extrator geral. Se a primeira tentativa falhar, um segundo método é testado automaticamente.
+Redirecionamentos seguros
+Links encurtados são expandidos no servidor. Cada salto é comparado com uma lista de plataformas compatíveis, então um link que leva a outro lugar é interrompido.
+Resultados
+Botão
+Arquivo
+Quando aparece
+MP4 mais alto com som
+Menor MP4
+192 kbps
+128 kbps
+JPG
+Posts de foto do Threads
+Velocidade
+Um pedido normal leva alguns segundos. O YouTube pode demorar bem mais, porque às vezes é preciso testar vários métodos até um funcionar.
+Abrir o Baixador Universal
+Baixador Universal

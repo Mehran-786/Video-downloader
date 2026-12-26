@@ -1,0 +1,14 @@
+Sobre o baixador do Snapchat Spotlight | downsocial
+Por que esta ferramenta do Snapchat se limita a vídeos públicos do Spotlight e como respeita a natureza privada de snaps, conversas e stories de amigos.
+Sobre o Baixador do Snapchat
+O Snapchat ficou popular porque as mensagens somem. Esta ferramenta respeita essa ideia em vez de ir contra ela.
+Só público, de propósito
+O Spotlight é diferente do resto do Snapchat. Criadores enviam vídeos para que todos vejam, e cada um tem uma página na web aberta. É a única área com que esta ferramenta trabalha.
+O que nos recusamos a criar
+Não vamos oferecer formas de abrir snaps privados, ver stories em segredo ou driblar alertas de captura de tela. Pedidos desses recursos são recusados.
+Usos comuns
+Criadores que salvam uma cópia dos próprios envios ao Spotlight
+Editores que receberam permissão para usar um clipe
+Espectadores que guardam um vídeo de tutorial para ver offline
+Sem ligação com a Snap Inc.
+O logotipo do fantasma e o nome Snapchat pertencem à Snap Inc. O downsocial é um projeto separado e independente.

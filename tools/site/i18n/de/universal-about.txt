@@ -1,0 +1,14 @@
+Über den universellen Video-Downloader | downsocial
+Warum downsocial einen universellen Downloader für Kurzlinks und geteilte Links gebaut hat, wem er hilft und wie er zu den einzelnen Tools passt.
+Über den Universal-Downloader
+Am Anfang stand ein kleines Ärgernis: Im Chat landet ein Link, und niemand weiß, zu welcher App er gehört.
+Das Problem, das er löst
+Teilen-Schaltflächen erzeugen kurze Adressen, die das Ziel verbergen. Ein Downloader für nur eine Plattform lehnt sie ab, und man muss den Link öffnen, nur um zu sehen, wohin er führt. Das universelle Tool übernimmt diesen Schritt.
+Wer ihn nutzt
+Menschen, die Clips aus Gruppenchats speichern
+Lehrkräfte und Social-Media-Manager, die Beispiele aus mehreren Netzwerken sammeln
+Alle, die lieber ein Lesezeichen statt sechs haben
+Wie er zu den anderen Tools passt
+Die Technik ist bei allen downsocial-Tools dieselbe. Die eigenen Seiten gehen bei einer Plattform ins Detail. Diese hier bleibt neutral.
+Unabhängiges Projekt
+Keine Plattform sponsert, empfiehlt oder betreibt dieses Tool.

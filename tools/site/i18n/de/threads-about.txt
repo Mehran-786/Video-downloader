@@ -1,0 +1,14 @@
+Über den Threads-Video-Downloader | downsocial
+Die Geschichte des Threads-Tools von downsocial: eine junge Plattform ohne Speichern-Knopf für Medien und ein Downloader, der den richtigen Beitrag liest.
+Über den Threads-Downloader
+In Threads lässt sich ein Beitrag leicht in der App speichern, aber das ist ein Lesezeichen und keine Datei.
+Die Lücke, die wir schließen wollten
+Auf Threads erscheinen täglich nützliche Clips: Produktdemos, Sportmomente, Designtipps. Lesezeichen verschwinden, wenn ein Beitrag gelöscht wird. Eine Datei nicht.
+Was schwierig war
+Eine Threads-Seite enthält viele Beiträge auf einmal und sogar Soundeffekte der Website selbst. Eine frühe Version unseres Tools lieferte einmal so einen Sound statt des Videos. Die aktuelle Version bestimmt zuerst den Beitrag und sucht dann die Medien.
+Für wen es ist
+Menschen, die Material für Arbeit oder Studium sammeln
+Ersteller, die eine Kopie ihrer Beiträge möchten
+Alle, die Threads ohne Konto lesen
+Unsere Haltung
+Wir gehören nicht zu Meta, Threads oder Instagram. Das Tool liest nur öffentliche Beiträge und bekommt kein Login.

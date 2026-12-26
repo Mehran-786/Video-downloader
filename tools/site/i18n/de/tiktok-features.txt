@@ -1,0 +1,25 @@
+TikTok ohne Wasserzeichen und MP3: Funktionen | downsocial
+Was der TikTok-Downloader unterstützt: Video ohne TikTok-Logo, Kurzlinks vm und vt, MP3-Ton mit 192 kbps, echte Auflösungen und bekannte Grenzen.
+Funktionen des TikTok-Downloaders
+Hier geht es nur um TikTok: seine Kurzlinks, sein Wasserzeichen, seine Sounds und seine Eigenheiten.
+Saubere Videodateien
+Das Tool wählt aus den Versionen, die TikTok für die Wiedergabe im Web nutzt. In unserem Test mit einem öffentlichen Clip gab es zehn Versionen zwischen 540p und 720p, und keine davon trug das Wasserzeichen.
+Zwei Größen
+*HD* ist die höchste Version, am besten zum Schneiden oder für große Bildschirme.
+*Normal* ist die kleinste Version, praktisch zum Verschicken im Chat.
+Manche HD-Dateien nutzen den Codec H.265. Zeigt ein alter Player ein schwarzes Bild, nimm Normal oder öffne die Datei in VLC.
+Sounds
+Wähle HQ für 192 kbps oder Normal für 128 kbps. TikTok komprimiert den Ton beim Hochladen, eine höhere Zahl würde die Datei also nur größer machen.
+Nicht enthalten
+Anfrage
+Status
+Foto-Diashows
+Private Konten
+Nicht möglich
+Alle Videos eines Profils
+Wird nicht angeboten
+LIVE-Streams
+Untertitel oder Sticker entfernen
+Keine Vorschau auf der Seite
+TikTok lässt andere Seiten seine Dateien nicht abspielen. Statt eines Players siehst du deshalb den Hinweis, dass dein TikTok bereit ist.
+TikTok-Downloader öffnen

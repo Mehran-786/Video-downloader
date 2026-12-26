@@ -1,0 +1,22 @@
+Privacy del downloader Facebook | downsocial
+Come il downloader Facebook tratta i tuoi dati: nessun accesso, nessun video salvato, link elaborati per poco tempo e impostazioni sul tuo dispositivo.
+Informativa sulla privacy: Downloader di Video Facebook di downsocial
+Questa informativa spiega cosa fa e cosa non fa con i tuoi dati il Downloader Facebook di downsocial.net. In breve: nessun account, nessun accesso a Facebook e nessun video salvato.
+downsocial è uno strumento indipendente di terze parti. Non è affiliato, sponsorizzato o approvato da Meta Platforms, Inc. Facebook è un marchio del rispettivo proprietario.
+Non richiediamo registrazione e non chiediamo mai e-mail, password, cookie o altri dati di accesso di Facebook. Non creiamo profili degli utenti.
+Il link di Facebook che incolli viene inviato al nostro server per leggere il video pubblico e preparare il download. Il risultato resta in memoria per circa due minuti, e il link può comparire in brevi log operativi che usiamo per correggere gli errori. Non ne ricaviamo una cronologia dei download.
+4. Indirizzi IP e log tecnici
+Per evitare abusi applichiamo limiti per indirizzo IP, il che richiede di trattarlo temporaneamente. Anche i nostri fornitori di hosting possono tenere log tecnici standard (per esempio indirizzo IP, ora e codici di errore) per sicurezza e affidabilità.
+5. Nessuna conservazione dei file
+I video e gli MP3 scaricati passano dal nostro server in tempo reale e non vengono salvati né archiviati.
+Il browser può salvare nella memoria locale il tema scelto e un breve elenco di link incollati di recente. Questi dati restano sul dispositivo e si possono cancellare nelle impostazioni del browser.
+7. Risorse di terze parti
+Le pagine caricano font e icone da reti di terzi (per esempio Google Fonts e Cloudflare cdnjs). Questi fornitori possono ricevere il tuo indirizzo IP, secondo le proprie informative.
+8. Sicurezza
+Il traffico tra il tuo browser e downsocial.net è cifrato con HTTPS.
+9. Minori
+Il servizio non è rivolto ai minori di 13 anni e non raccogliamo consapevolmente i loro dati personali.
+10. I tuoi diritti e contatti
+A seconda di dove vivi puoi avere il diritto di accedere ai dati personali o di eliminarli. Non essendoci account, di solito non c'è nulla da recuperare, ma puoi scriverci a [1]downsocial.net@gmail.com[/].
+11. Modifiche a questa informativa
+Possiamo aggiornare questa informativa e in tal caso cambieremo la data qui sopra.

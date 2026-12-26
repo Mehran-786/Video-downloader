@@ -1,0 +1,15 @@
+À propos du téléchargeur YouTube | downsocial
+À quoi sert cet outil YouTube, pourquoi il ne promet pas la 4K et quelles options officielles YouTube propose pour regarder hors ligne.
+À propos du Téléchargeur YouTube
+Un petit outil pour des besoins simples : une vidéo ou un Short, enregistré dans un fichier lisible sur tout appareil.
+Ce qu'il fait bien
+Il est surtout utile pour les cours, les tutoriels, les interviews et vos propres anciennes vidéos. Un fichier 360p est léger, démarre aussitôt et reste très lisible sur un téléphone. Pour écouter, le bouton MP3 suffit le plus souvent.
+Ce que nous avons choisi de ne pas promettre
+Beaucoup de pages annoncent la 4K pour toutes les vidéos. Nous avons testé ce que notre serveur reçoit vraiment et nous l'avons écrit. Si le résultat s'améliore, les chiffres de ce site suivront.
+Alternatives officielles
+*YouTube Premium* permet de regarder hors ligne dans l'app.
+*YouTube Studio* vous laisse télécharger vos propres vidéos.
+*Le créateur* peut fournir le fichier original si vous le demandez.
+Si l'une d'elles convient, utilisez-la d'abord.
+Sans lien avec Google
+downsocial est indépendant. Google et YouTube ne gèrent, ne sponsorisent et n'approuvent pas cet outil.

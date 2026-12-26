@@ -1,0 +1,21 @@
+Informazioni sul downloader Facebook | downsocial
+Perché downsocial ha creato un downloader solo per Facebook, come trasforma i link pubblici in MP4 o MP3 e cosa non ti chiederà mai.
+Informazioni sul Downloader di Video Facebook di downsocial
+Il Downloader di Video Facebook di downsocial è uno strumento web gratuito che trasforma un link pubblico di video, Reel o Watch in un file MP4 HD o MP3. Funziona nel browser, senza account né app, e salva in pochi secondi un video che hai il permesso di tenere.
+Perché un downloader solo per Facebook
+I link di Facebook hanno molte forme: Watch, Reel, link di condivisione, link brevi fb.watch e link da telefono. Uno strumento dedicato può gestirli tutti, spiegare con chiarezza i problemi tipici di Facebook (video privati, storie scadute, dirette) e mantenere corretti i consigli. Queste pagine servono solo a questo.
+Accetta link pubblici di Facebook a video, Reel, Watch e condivisioni.
+Mostra i formati disponibili e ti fa scegliere MP4 HD, MP4 Normale o audio MP3 a 192 o 128 kbps.
+Trasmette il file al tuo dispositivo senza salvarlo sui nostri server.
+Non può scaricare video privati, per soli amici o protetti da accesso.
+Non chiede mai la password o i cookie di Facebook.
+Non ingrandisce: la qualità dipende da ciò che è stato caricato.
+Quando incolli un link, il nostro server verifica che sia un URL pubblico valido, legge le informazioni del video e restituisce i formati disponibili. Quando ne scegli uno, il file passa dal nostro server al browser; gli MP3 vengono convertiti al volo. Nulla viene salvato in modo permanente e i limiti di richieste proteggono il servizio dagli abusi.
+I nostri principi
+*La privacy prima di tutto:* nessun account, nessun accesso a Facebook, nessun video conservato.
+*Affermazioni oneste:* diciamo cosa funziona e cosa no, compresi i video privati e i limiti di qualità.
+*Rispetto per i creatori:* lo strumento è per uso personale e offline. Vedi le nostre [1]Condizioni[/] sul copyright.
+Avviso di indipendenza
+downsocial è un progetto indipendente. Non è affiliato, approvato o sponsorizzato da Meta Platforms, Inc. Facebook è un marchio registrato di Meta Platforms, Inc.
+Contattaci
+Hai trovato un errore o un link che non funziona? Visita la [1]pagina dei contatti[/] o scrivi a [2]downsocial.net@gmail.com[/].

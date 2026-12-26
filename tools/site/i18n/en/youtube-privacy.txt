@@ -1,0 +1,18 @@
+YouTube Downloader Privacy Policy | downsocial
+How YouTube links are processed here, what Google can see when a preview plays, and which technical data our server keeps for troubleshooting.
+YouTube Downloader Privacy Policy
+This page works without a Google account. Your watch history and recommendations are not involved.
+The preview player
+When a result appears, your browser may load the preview directly from Google's video servers. Google can then see your IP address, as it would when you watch on YouTube. The download itself goes through our server.
+The server may use its own sign-in or proxy
+To pass YouTube's checks, our server may use its own session or a proxy provider for YouTube requests. Your identity is never part of that request.
+What we log
+Failed YouTube requests are common, so our logs record the link, the method tried and the error message. This is how we find out what broke.
+Temporary data
+The result of a link is kept in memory for roughly two minutes. IP addresses are counted for request limits.
+Local data
+Your three latest links and your display settings are saved in your own browser.
+Media files
+Neither videos nor MP3 files are kept after the transfer ends.
+Ask us
+Write to [1]downsocial.net@gmail.com[/].

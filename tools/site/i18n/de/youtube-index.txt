@@ -1,0 +1,87 @@
+YouTube-Videos herunterladen: Shorts, MP4, MP3 | downsocial
+Nimm YouTube mit offline. Füge den Link zu einem Video oder Short ein und speichere es als MP4 oder als MP3 für unterwegs. Kostenlos und ohne Login.
+YouTube-Videos und Shorts
+Füge einen Watch-, Shorts- oder youtu.be-Link ein und erhalte MP4 oder MP3.
+YouTube-Videos herunterladen
+Kein Netz? Kein Problem. Nimm YouTube-Videos und Shorts als MP4 oder MP3 mit.
+Für Momente ohne Empfang
+Flugzeug, U-Bahn, Autofahrt: Dein Video läuft trotzdem.
+Vor der Reise einpacken
+Speichere die Lektion, die Anleitung oder die Spielzusammenfassung, solange du WLAN hast.
+Eine leichte Datei mit Bild und Ton, die auf jedem Gerät läuft.
+Shorts mit einem Tipp
+Einmal blinzeln, schon ist es aus dem Feed verschwunden. Speichere es vorher.
+Short behalten, Scrollen sparen
+Füge den Shorts-Link ein und behalte den Clip im vollen Hochformat.
+Kein Wühlen mehr im Verlauf, um ihn wiederzufinden.
+Jedes Video wird zum Podcast
+Mach aus Vorträgen und Vorlesungen MP3s und höre sie unterwegs.
+Bildschirm aus, Ton an
+Lerne beim Gehen, Fahren oder Kochen, ohne ein Video offen zu halten.
+Nimm HQ für satten Klang oder Normal für eine kleinere Datei.
+YouTube-Videos und Shorts online herunterladen: so geht es
+Schritt 1: URL des YouTube-Videos kopieren
+Öffne YouTube oder die App, tippe unter einem Video oder Short auf „Teilen“ und wähle „Link kopieren“.
+Schritt 2: URL in unseren Downloader einfügen
+Füge die YouTube-URL oben in das Feld auf downsocial.net ein.
+Unser Server fragt YouTube ab und sucht die Versionen, die Bild und Ton enthalten.
+Schritt 4: Video oder MP3 wählen
+Wähle „Video (HD)“ für das MP4 oder „Audio (HQ-MP3)“, um nur den Ton zu speichern.
+Die Datei landet in der Galerie deines Handys oder im Download-Ordner deines Computers.
+Tipp für Musikfans: „Audio (HQ-MP3)“ liefert Ton mit 192 kbps zum Offline-Hören.
+YouTube-Downloader: Fragen und Antworten
+Kopiere den Link auf YouTube über Teilen und Link kopieren. Füge ihn auf dieser Seite in das Feld ein, tippe auf Video herunterladen und wähle eine Video- oder MP3-Schaltfläche.
+Oft 360p. YouTube speichert 1080p und 4K als getrennte Bild- und Tonspuren, und dieses Tool liefert die Version, die schon beides enthält.
+Meist nicht. Eigene Uploads kannst du in YouTube Studio herunterladen, und YouTube Premium bietet offizielle Offline-Wiedergabe.
+Ja. Füge einen youtube.com/shorts-Link oder den Teilen-Link aus der App ein.
+YouTube blockiert manchmal Anfragen von Servern und verlangt eine Anmeldung. Mit dem Video selbst ist alles in Ordnung. Warte etwas und versuche es erneut oder nimm ein anderes Video.
+Nein. Es wird nur das eine Video aus dem Link vorbereitet.
+HQ hat 192 kbps, Normal hat 128 kbps.
+YouTube prüft Server strenger, deshalb probiert das Tool eventuell mehrere Methoden. Bis zum Ergebnis kann es bis zu einer Minute dauern.
+Die Bedingungen von YouTube erlauben das Herunterladen in der Regel nicht, außer YouTube zeigt eine Download-Schaltfläche oder du hast eine Erlaubnis. Auch das Urheberrecht gilt. Nutze das Tool für eigene Videos oder für Inhalte, deren Lizenz oder Eigentümer es erlaubt.
+YouTube-Links, die funktionieren
+Link
+Beispiel
+Hinweise
+Videoseite
+Normale Videos
+Teilen-Link
+Eine Zeitmarke am Ende wird ignoriert
+Shorts
+Wird im Hochformat gespeichert
+Playlist-Eintrag
+Nur dieses eine Video
+Kanalseite
+Nicht unterstützt
+Warum andere Seiten 4K versprechen
+Oberhalb von 360p schickt YouTube Bild und Ton normalerweise getrennt. Eine Website muss beides laden und zusammenfügen, was einen starken Server braucht. Dieses Tool fügt sie nicht zusammen und wirbt deshalb nicht mit 1080p oder 4K. Für die höchste Qualität deines eigenen Videos nimm die Originaldatei oder YouTube Studio.
+Wofür die MP3-Schaltfläche gut ist
+Eine aufgezeichnete Vorlesung oder einen Vortrag auf dem Weg zur Arbeit hören
+Den Ton aus dem eigenen Upload holen, um einen Podcast zu schneiden
+Creative-Commons-Musik speichern und den Urheber nennen
+Wenn ein YouTube-Link scheitert
+*Bot-Prüfung:* YouTube weist unseren Server gerade ab. Versuche es später.
+*Mitglieder-, privates oder altersbeschränktes Video:* Es ist ein Konto nötig, deshalb kann es nicht abgerufen werden.
+*Livestream:* Warte, bis er beendet und die Aufzeichnung veröffentlicht ist.
+*Premiere:* Vor der Ausstrahlung lässt sie sich nicht speichern.
+Weitere Download-Tools
+Link zu YouTube-Video oder Short hier einfügen...
+Eingabefeld für die YouTube-Video-URL
+YouTube-Video herunterladen
+YouTube-Vorschau
+Unterstützt normale YouTube-Videos, Shorts und mobile youtu.be-Links.
+Liest die Video-ID automatisch und sucht die verfügbaren Dateien.
+Vorschau und Format-Schaltflächen erscheinen, sobald das Ergebnis da ist.
+Sauberes Video ohne zusätzliche Wasserzeichen.
+Android: Schau in die Galerie oder die App Downloads.
+iPhone/iPad: Öffne Dateien -> Downloads, tippe auf Teilen -> Video in Fotos sichern.
+Wie lade ich ein YouTube-Video herunter?
+Welche Qualität haben die YouTube-Downloads?
+Kann ich hier YouTube-Videos in 1080p oder 4K herunterladen?
+Kann ich YouTube Shorts herunterladen?
+Was bedeutet "Melde dich an, um zu bestätigen, dass du kein Bot bist"?
+Kann ich eine ganze Playlist herunterladen?
+Welche Qualität hat das MP3?
+Warum dauert YouTube länger als andere Seiten?
+Ist es erlaubt, YouTube-Videos herunterzuladen?
+&copy; 2026 downsocial.net. Alle Rechte vorbehalten. YouTube ist eine Marke von Google LLC. downsocial steht in keiner Verbindung zu Google LLC.

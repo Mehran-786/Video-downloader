@@ -1,0 +1,16 @@
+About downsocial: Who It Is For and How It Works
+downsocial is an independent, free web tool for saving public social media videos. Learn how it works, what it stores and what it will not do.
+About downsocial
+downsocial is an independent website with one job: turn a public social media link into a file you can keep.
+Why it exists
+People save videos for ordinary reasons: a recipe to follow offline, a lecture for a flight, a copy of their own post before an account is closed. Doing that across six networks usually means six different websites. downsocial puts them behind one box.
+How it works
+You paste a link. The server checks that it belongs to a supported platform, reads the public post and returns the available versions. When you tap a button, the file is streamed through the server to your browser. MP3 files are converted during that stream.
+The family of tools
+There is one main site and a dedicated tool for each network: [1]YouTube Downloader[/], [2]TikTok Downloader[/], [3]Instagram Downloader[/], [4]Facebook Downloader[/], [5]Snapchat Downloader[/] and [6]Threads Downloader[/]. All of them share the same engine and the same support desk.
+What we promise
+We publish real limits, such as MP3 at 192 kbps and no upscaling.
+We never ask for a social media password.
+We add nothing to your file.
+Independence
+downsocial is not affiliated with Google, ByteDance, Meta or Snap. Platform names are used only to say which links are supported.

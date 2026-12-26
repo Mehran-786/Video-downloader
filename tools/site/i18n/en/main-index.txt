@@ -1,0 +1,128 @@
+Video Downloader for 6 Apps: Free MP4 &amp; MP3 | downsocial
+Saw it? Save it. Paste a link from YouTube, TikTok, Instagram, Facebook, Snapchat or Threads and keep the video or MP3 in seconds. Free, no login, no app.
+Notifications
+Six platforms, one box
+Just now
+Paste a public link from YouTube, TikTok, Instagram, Facebook, Snapchat or Threads.
+Social Media Video Downloader
+Saw it? Save it. One box for YouTube, TikTok, Instagram, Facebook, Snapchat and Threads. Free, with no login.
+Ready to Download!
+One Box. Six Apps.
+Stop juggling six download sites. Paste any link and we work out the rest.
+Your Only Bookmark
+YouTube, TikTok, Instagram, Facebook, Snapchat and Threads all work from the same box.
+Prefer a page made for one app? Tap More Tools and pick it.
+Paste. Tap. Done.
+No sign-up, no app and no waiting room. Just your video.
+Three Moves and It Is Yours
+Copy the link, paste it above and tap the button you want.
+It works on the phone in your hand and the laptop on your desk.
+Turn Any Clip Into MP3
+Love the sound more than the video? Take only the sound.
+Your Playlist, Your Way
+One tap turns a clip into an MP3 you can play anywhere, even offline.
+Great for talks, recipes, lessons and that one sound stuck in your head.
+How to Download Social Media Videos Online Free
+Step 1: Copy the video link
+Open YouTube, TikTok, Instagram, Facebook, Snapchat, or Threads. Find the video, Reel, Short, or post, tap 'Share', and select 'Copy Link'.
+Step 2: Paste the URL into downsocial
+Paste the copied video link into the search box above at downsocial.net.
+Step 3: Click 'Download Video'
+Our cloud server contacts the origin CDN, strips TikTok watermarks, and parses media streams.
+Step 4: Choose your format (Video HD or Audio MP3)
+Select 'Video (HD)' for the MP4 or 'Audio (HQ MP3)' to download the audio track.
+Step 5: Save directly to your device
+The file downloads immediately to your phone's Gallery or your computer's browser downloads folder.
+Pro Tip: Use 'Audio (HQ MP3)' to extract songs, speeches, and viral sounds for ringtones and offline listening.
+Video Downloader: Questions and Answers
+downsocial is a free website that saves public videos from YouTube, TikTok, Instagram, Facebook, Snapchat and Threads as MP4 or MP3 files. It runs in the browser and needs no account or app.
+Copy the link from the app with Share, then Copy Link. Paste it into the box on this page, tap Download Video and choose a video or audio button.
+YouTube, TikTok, Instagram, Facebook, Snapchat and Threads. Each one also has its own page with platform-specific instructions.
+Yes. There is no subscription and no account. A short per-minute request limit protects the server from bots, and normal use does not reach it.
+The best version with sound that the platform makes available for that post. That is commonly 720p or 1080p on TikTok, Instagram and Facebook, and often 360p on YouTube. Files are never upscaled.
+HQ MP3 is 192 kbps and Normal MP3 is 128 kbps.
+No. This box only reads posts that anyone can open without logging in. For a video your own account is allowed to watch, the separate Private Downloader works from the page source you copy yourself.
+No. Files are streamed through the server to your device and are not kept. The link result is remembered in memory for about two minutes so a second tap is faster.
+It depends on the video, the platform rules and your country. Videos belong to their creators. Save only content you own or have permission to keep, and do not re-upload or sell it.
+Which downloader should you use?
+The box above accepts every supported link. The dedicated pages use the same engine and add instructions, limits and troubleshooting for one network.
+Platform
+What works
+Typical quality
+Dedicated page
+Videos and Shorts
+Often 360p with sound
+YouTube Downloader
+Videos without the TikTok watermark
+540p to 1080p
+TikTok Downloader
+Public Reels and video posts
+720p to 1080p
+Instagram Downloader
+Public videos, Reels and Watch
+Facebook Downloader
+Spotlight and public shared snaps
+As uploaded, vertical
+Snapchat Downloader
+Public video and single-photo posts
+As uploaded
+Threads Downloader
+What downsocial does not do
+It does not open private or friends-only posts from a link.
+It does not raise the resolution of a low-quality upload.
+It does not download whole channels, profiles or playlists in one go.
+It does not remove a logo that the creator edited into the video.
+Where the file is saved
+*iPhone and iPad:* Safari saves to Files, then Downloads. Open the file, tap Share and choose Save Video to move it to Photos.
+*Android:* the file goes to Downloads and normally appears in Gallery.
+*Windows, Mac and Chromebook:* look in the browser's Downloads folder.
+Last updated: [1]December 27, 2026[/]
+downsocial Logo
+Premium Mode
+Dark Mode
+Light Mode
+1 New
+Private Downloader
+Extension
+Soon
+Language
+Open Menu
+Close Menu
+Premium
+Dark
+Light
+Home
+Features
+About Us
+Contact
+Click to View All Tools
+Supported Platforms
+More Tools
+Paste any video link (YouTube, TikTok, Instagram, Facebook, Snapchat, Threads)...
+Video URL input
+Download Video
+Video Preview
+Choose your preferred quality below.
+Supports standard desktop URLs and mobile app short links.
+Intelligent auto-detection recognizes the platform instantly.
+Video preview and format buttons appear in under 3 seconds.
+100% clean video with zero added watermarks or logos.
+Android: Open your Gallery, Google Photos, or Downloads folder.
+iPhone/iPad: Open Safari Downloads, tap Share &rarr; Save Video to Photos.
+PC / Mac: Saves to your browser's default Downloads directory.
+What is downsocial?
+How do I download a video from a link?
+Which platforms are supported?
+Is it really free?
+What video quality will I get?
+What is the MP3 bitrate?
+Can I download private videos with this box?
+Do you store the videos?
+Is downloading videos legal?
+Explore Our Free Media Downloaders
+Universal
+Private
+About
+Privacy Policy
+Terms of Service
+&copy; 2026 downsocial.net. All rights reserved. All product names and logos belong to their respective owners.

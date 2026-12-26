@@ -62,8 +62,10 @@ app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1, x_port=1)
 # ==========================================
 # 🛡️ 1. STRICT CORS POLICY (SECURITY) 🛡️
 # ==========================================
+# Tool sites on their own domains: EXTRA_ORIGINS="https://a.com,https://www.a.com"
+EXTRA_ORIGINS = [o.strip().rstrip("/") for o in os.environ.get("EXTRA_ORIGINS", "").split(",") if o.strip()]
 CORS(app, resources={r"/api/*": {
-    "origins": [
+    "origins": EXTRA_ORIGINS + [
         "https://downsocial.net",
         "https://www.downsocial.net",
         "https://video-downloader-mehran7.vercel.app",

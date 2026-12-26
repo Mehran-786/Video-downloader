@@ -1,0 +1,17 @@
+Privacidad del descargador de TikTok | downsocial
+Qué pasa con el enlace de TikTok que pegas aquí, si TikTok puede verte, qué registra nuestro servidor y qué se queda en tu propio navegador.
+Política de privacidad del Descargador de TikTok
+En esta página nunca inicias sesión en TikTok y nunca te pedimos tu nombre de usuario.
+¿Puede ver TikTok que descargaste un vídeo?
+La solicitud del vídeo sale de nuestro servidor. Tu navegador sí carga un pequeño icono desde tiktok.com cuando aparece un resultado, así que TikTok puede ver tu dirección IP por ese icono, pero no qué vídeo guardaste con nosotros.
+Enlaces vm.tiktok.com
+Un enlace corto puede estar vinculado a la cuenta que lo creó. Lo seguimos para encontrar el vídeo y no hacemos nada más con él.
+Cookies de TikTok
+TikTok da a nuestro servidor cookies de sesión temporales, necesarias para obtener el archivo. Son del servidor, no tuyas.
+Nuestros registros
+El enlace de TikTok y cualquier error pueden aparecer en los registros de funcionamiento. El resultado queda en memoria unos dos minutos. Tu dirección IP se usa para los límites de solicitudes.
+Lo que guarda tu navegador
+Los enlaces recientes y tu tema se guardan localmente en tu dispositivo hasta que los borres.
+Sin biblioteca de vídeos
+No conservamos copias de vídeos ni sonidos de TikTok.
+Las solicitudes de privacidad van a [1]downsocial.net@gmail.com[/].

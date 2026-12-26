@@ -1,0 +1,16 @@
+Baixador do Snapchat: Spotlight e MP3 | downsocial
+Recursos do baixador do Snapchat: vídeos públicos do Spotlight em MP4 vertical, som em MP3, sem login e uma lista clara do que não pode ser salvo.
+Recursos do Baixador do Snapchat
+A maior parte do Snapchat é privada por natureza. Estes recursos cobrem a pequena parte publicada abertamente na web.
+O Snapchat costuma bloquear bibliotecas de download genéricas. Esta ferramenta olha a própria página pública e usa o endereço de vídeo que a página usa, o que se mostrou mais confiável.
+Vídeo vertical, intacto
+Os clipes do Spotlight são feitos para a tela do celular. O arquivo mantém essas proporções. No computador você verá barras pretas nas laterais, que são do player e não do arquivo.
+Botões de MP3
+Os dois botões de áudio funcionam em qualquer clipe com som: 192 kbps em HQ e 128 kbps em Normal.
+Segurança da conta
+Sem usuário ou senha do Snapchat
+Sem extensão de navegador
+Sem acesso à sua lista de amigos ou conversas
+Fora do escopo
+Snaps de conversas, stories privados, Memórias, Bitmoji, lentes e conteúdo do Snap Map não são aceitos e não serão adicionados.
+Abrir o Baixador do Snapchat

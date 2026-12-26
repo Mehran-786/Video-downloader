@@ -1,0 +1,19 @@
+Informativa sulla privacy | downsocial
+Cosa tratta downsocial quando incolli un link: risultati temporanei, log tecnici e impostazioni salvate nel tuo browser. Nessun account e nessun video conservato.
+Questa informativa riguarda il sito principale downsocial e il suo downloader tutto in uno. Ogni strumento dedicato ha una propria informativa con i dettagli della sua piattaforma.
+In breve
+Non ci sono account, accessi ai social né video conservati. Il link che incolli serve a preparare il download.
+Cosa arriva al nostro server
+*Il link che incolli.* Il risultato resta in memoria per circa due minuti, così le richieste ripetute sono più veloci.
+*Il tuo indirizzo IP.* Serve ad applicare limiti al minuto contro gli abusi.
+*Log tecnici.* Il nostro server e il fornitore di hosting tengono log operativi, che possono includere il link richiesto, l'ora e gli errori. Li usiamo per risolvere i problemi.
+Cosa resta nel tuo browser
+Il tema e gli ultimi tre link incollati sono salvati nella memoria locale. Cancellando i dati del sito nel browser vengono eliminati.
+Altre aziende coinvolte
+Google Fonts e Cloudflare forniscono font e icone e possono vedere il tuo indirizzo IP.
+Le anteprime dei video possono essere caricate direttamente dalla piattaforma di origine.
+Vercel ospita le pagine e Render ospita il server di download.
+Minori
+Il sito non è rivolto ai minori di 13 anni.
+Le tue scelte
+Puoi chiedere quali dati abbiamo su di te, o la loro rimozione, a [1]downsocial.net@gmail.com[/].

@@ -1,0 +1,27 @@
+Downloader YouTube: funzioni e qualità | downsocial
+Cosa fa e cosa non fa il downloader YouTube: link watch, Shorts, MP3 a 192 kbps, perché molti file sono a 360p e perché ci sono controlli anti-bot.
+Funzioni del Downloader YouTube
+YouTube è la piattaforma più difficile da supportare, quindi questa pagina dice con precisione cosa aspettarsi.
+Supportato
+Video e Shorts pubblici
+File MP4 con audio incluso
+MP3 a 192 o 128 kbps
+Link copiati da una playlist, solo per il video attuale
+La qualità spiegata
+Cosa vedi su YouTube
+Come lo conserva YouTube
+Cosa ottieni qui
+Immagine e audio in un file
+720p e 1080p
+Immagine e audio separati
+Di solito no
+1440p e 4K
+Solo audio
+File audio separato
+Come MP3
+File completi
+A volte YouTube fornisce link che si fermano dopo il primo megabyte. Lo strumento prova il link prima di proporlo, così non ti ritrovi con mezzo video.
+Controlli anti-bot
+Alcuni video falliscono con un messaggio di accesso anche se tu puoi vederli. YouTube lo decide in base alla provenienza della richiesta. Riprovare più tardi spesso aiuta.
+Sottotitoli, miniature, download di canali, commenti, dirette in corso e video riservati ai membri.
+Apri il Downloader YouTube

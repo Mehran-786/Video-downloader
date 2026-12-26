@@ -1,0 +1,16 @@
+Snapchat Downloader Features: Spotlight &amp; MP3 | downsocial
+Features of the Snapchat downloader: public Spotlight videos in vertical MP4, sound as MP3, no login, and a clear list of Snaps that cannot be saved.
+Snapchat Downloader Features
+Most of Snapchat is private by design. These features cover the small part that is published openly on the web.
+General download libraries often get blocked by Snapchat. This tool looks at the public page itself and takes the video address the page uses, which has proved more dependable.
+Vertical video, untouched
+Spotlight clips are made for a phone screen. The file keeps those proportions. On a computer you will see black bars at the sides, which come from the player and not the file.
+MP3 buttons
+Both audio buttons work on any clip with sound: 192 kbps for HQ and 128 kbps for Normal.
+Account safety
+No Snapchat username or password
+No browser extension
+No access to your friends list or chats
+Outside the scope
+Chat Snaps, private Stories, Memories, Bitmoji, lenses and Snap Map content are not supported and will not be added.
+Open the Snapchat Downloader

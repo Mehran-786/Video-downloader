@@ -1,0 +1,14 @@
+Sobre el descargador de vídeos de Threads | downsocial
+La historia de la herramienta de Threads de downsocial: una plataforma joven sin botón para guardar archivos y un descargador que lee la publicación correcta.
+Sobre el Descargador de Threads
+Threads permite guardar fácilmente una publicación dentro de la app, pero eso guarda un marcador, no un archivo.
+El hueco que queríamos llenar
+Cada día se publican clips útiles en Threads: demos de productos, momentos deportivos, ideas de diseño. Los marcadores desaparecen cuando se borra la publicación. Un archivo no.
+Lo que fue difícil
+Una página de Threads contiene muchas publicaciones a la vez, e incluso efectos de sonido del propio sitio. Una versión antigua de la herramienta devolvió una vez uno de esos sonidos en lugar del vídeo. La versión actual identifica la publicación antes de buscar el archivo.
+Para quién es
+Personas que reúnen referencias para el trabajo o los estudios
+Creadores que quieren una copia de lo que publicaron
+Cualquiera que lea Threads sin tener cuenta
+Nuestra posición
+No formamos parte de Meta, Threads ni Instagram. La herramienta solo lee publicaciones públicas y no añadirá un inicio de sesión.

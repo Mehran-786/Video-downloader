@@ -1,0 +1,23 @@
+Downloader Threads: video, foto e MP3 | downsocial
+Come il downloader Threads trova il post giusto in una conversazione, salva video o foto, accetta link threads.net e threads.com, e dove si ferma.
+Funzioni del Downloader Threads
+Threads mescola testo, foto, video e risposte in una pagina. Queste funzioni servono a estrarre proprio ciò che hai chiesto.
+Trovare il post esatto
+Il codice breve nel link viene confrontato con i post della pagina e si usa solo il file del post corrispondente. Senza questo passaggio un downloader può facilmente restituire il video di una risposta o di un suggerimento.
+Tre modi per leggere un post
+Lo strumento prova prima la pagina normale e poi l'incorporamento pubblico usato dai siti. Se non funzionano, controlla se lo stesso post esiste su Instagram.
+Tipi di file
+Contenuto multimediale
+Pulsanti
+MP4
+Audio di un video
+192 e 128 kbps
+Un pulsante immagine
+Anteprima
+Meta non permette sempre la riproduzione dei suoi file su altri siti. In quel caso l'anteprima passa dal nostro server e può richiedere un attimo in più.
+Limiti
+Un solo file per link
+Nessun download di profili
+Niente sondaggi, testi o commenti
+Nessun post da profili privati
+Apri il Downloader Threads

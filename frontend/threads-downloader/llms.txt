@@ -1,19 +1,23 @@
-# downsocial Threads Video Downloader
-> Free online tool to download Meta Threads Videos, Voice Notes, Carousel Photos, and Audio clips in HD MP4 and MP3 without watermarks or login.
+# downsocial Threads Downloader
 
-## Canonical URL
-- https://downsocial.net/threads-downloader/
+> Threads has no download button, so here is yours. Paste a post link and save its video, photo or sound. Free, with no Threads or Instagram login.
 
-## Documentation & Full Information
-- Full specification: https://downsocial.net/threads-downloader/llms-full.txt
-- Terms of Service: https://downsocial.net/threads-downloader/terms.html
-- Privacy Policy: https://downsocial.net/threads-downloader/privacy.html
-- About Service: https://downsocial.net/threads-downloader/about.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- Meta Threads Video Downloader in original 1080p Full HD
-- Threads Voice Note & Speech Clip extraction to 320kbps MP3
-- Threads Carousel Multi-Photo post downloader
-- Zero watermarks, zero branding overlays
-- No Threads or Instagram account login required
-- High-speed cloud streaming, safe and anonymous
+## Pages
+- [Threads Video Downloader: Save Video & Photo | downsocial](https://downsocial.net/threads-downloader/): Threads has no download button, so here is yours. Paste a post link and save its video, photo or sound. Free, with no Threads or Instagram login.
+- [Features](https://downsocial.net/threads-downloader/features.html): How the Threads downloader finds the right post in a conversation, saves video or photo, handles threads.net and threads.com links, and where it stops.
+- [About](https://downsocial.net/threads-downloader/about.html): The story behind the downsocial Threads tool: a young platform with no save button for media, and a downloader that reads the right post.
+- [Contact](https://downsocial.net/threads-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/threads-downloader/privacy.html): Your Threads and Instagram accounts stay out of this tool. See how public post links are read, what is logged and when previews go through our server.
+- [Terms of Service](https://downsocial.net/threads-downloader/terms.html): Terms for saving media from Threads: keep the context, credit the author, use public posts only and do not collect content automatically.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

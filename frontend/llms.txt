@@ -1,33 +1,23 @@
-# downsocial — All-in-One Multi-Platform Social Media Video Downloader Suite
-> Free online utility to download videos, Reels, Shorts, and MP3 audio from YouTube, TikTok (no watermark), Instagram, Facebook, Snapchat, and Threads in up to 4K UHD with zero ads or logins.
+# downsocial
 
-## Canonical URLs
-- Main Downloader Hub: https://downsocial.net/
-- Universal Alternative: https://downsocial.net/universal-downloader/
-- YouTube Downloader: https://downsocial.net/youtube-downloader/
-- TikTok Downloader: https://downsocial.net/tiktok-downloader/
-- Instagram Downloader: https://downsocial.net/instagram-downloader/
-- Facebook Downloader: https://downsocial.net/facebook-downloader/
-- Snapchat Downloader: https://downsocial.net/snapchat-downloader/
-- Threads Downloader: https://downsocial.net/threads-downloader/
-- Private Video Downloader: https://downsocial.net/private-downloader/
+> Saw it? Save it. Paste a link from YouTube, TikTok, Instagram, Facebook, Snapchat or Threads and keep the video or MP3 in seconds. Free, no login, no app.
 
-## Documentation & Legal
-- Full AI Specification: https://downsocial.net/llms-full.txt
-- Features & Specifications: https://downsocial.net/features.html
-- About Service: https://downsocial.net/about.html
-- Contact Support: https://downsocial.net/contact.html
-- Privacy Policy: https://downsocial.net/privacy.html
-- Terms of Service: https://downsocial.net/terms.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- All-in-One Multi-Platform Media Downloader (6 major social networks)
-- Automatic TikTok Watermark Removal (clean 1080p 60fps MP4)
-- YouTube Video & Shorts Downloader up to 4K Ultra HD
-- Instagram Reels, Feed Videos, Carousels & 24h Public Stories Downloader
-- Facebook Video, Reels & Watch Downloader in Full HD
-- Snapchat Spotlight & Public Story Downloader
-- Meta Threads Video & Photo Carousel Downloader
-- Real-Time FFmpeg MP3 Transcoder (192kbps - 320kbps High Fidelity)
-- 100% Free, Unlimited Downloads, Zero Pop-Up Ads, Zero Logins
-- Strict Zero-Log Transient Proxy Privacy Architecture
+## Pages
+- [Video Downloader for 6 Apps: Free MP4 & MP3 | downsocial](https://downsocial.net/): Saw it? Save it. Paste a link from YouTube, TikTok, Instagram, Facebook, Snapchat or Threads and keep the video or MP3 in seconds. Free, no login, no app.
+- [Features](https://downsocial.net/features.html): See what downsocial supports on YouTube, TikTok, Instagram, Facebook, Snapchat and Threads: formats, real quality limits, MP3 bitrates and what it cannot do.
+- [About](https://downsocial.net/about.html): downsocial is an independent, free web tool for saving public social media videos. Learn how it works, what it stores and what it will not do.
+- [Contact](https://downsocial.net/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/privacy.html): What downsocial processes when you paste a link: temporary link results, technical logs and settings kept in your own browser. No accounts and no stored videos.
+- [Terms of Service](https://downsocial.net/terms.html): The rules for using the downsocial all-in-one downloader: personal use, respect for copyright, public links only and no automated bulk downloading.
+
+## Dedicated tools
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

@@ -1,0 +1,25 @@
+TikTok senza filigrana e MP3: le funzioni | downsocial
+Cosa supporta il downloader TikTok: video senza logo, link brevi vm e vt, audio MP3 a 192 kbps, risoluzioni reali e limiti noti.
+Funzioni del Downloader TikTok
+Qui tutto riguarda TikTok: i suoi link brevi, la filigrana, i suoni e le sue stranezze.
+File video puliti
+Lo strumento sceglie tra le versioni che TikTok usa per la riproduzione sul web. Nella nostra prova con una clip pubblica c'erano dieci versioni tra 540p e 720p, e nessuna era quella con la filigrana.
+Due dimensioni
+*HD* è la versione più alta, la migliore per il montaggio o per schermi grandi.
+*Normale* è la versione più piccola, comoda da inviare in chat.
+Alcuni file HD usano il codec H.265. Se un vecchio lettore mostra un'immagine nera, scegli Normale o apri il file in VLC.
+Suoni
+Scegli HQ per 192 kbps o Normale per 128 kbps. TikTok comprime l'audio al caricamento, quindi un numero più alto renderebbe solo il file più pesante.
+Non incluso
+Richiesta
+Stato
+Presentazioni di foto
+Account privati
+Non possibile
+Tutti i video di un profilo
+Non offerto
+Dirette LIVE
+Rimuovere sottotitoli o sticker
+Nessuna anteprima nella pagina
+TikTok non permette ad altri siti di riprodurre i suoi file, quindi al posto di un lettore vedrai un avviso che il tuo TikTok è pronto.
+Apri il Downloader TikTok

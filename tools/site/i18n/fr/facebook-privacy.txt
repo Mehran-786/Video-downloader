@@ -1,0 +1,22 @@
+Confidentialité du téléchargeur Facebook | downsocial
+Comment le téléchargeur Facebook traite vos données : pas de connexion, pas de vidéo gardée, liens traités brièvement et réglages sur votre appareil.
+Politique de confidentialité : Téléchargeur de Vidéos Facebook de downsocial
+Cette politique explique ce que le Téléchargeur Facebook de downsocial.net fait ou non de vos informations. En bref : pas de compte, pas de connexion Facebook et pas de vidéo enregistrée.
+downsocial est un outil tiers indépendant. Il n'est ni affilié à Meta Platforms, Inc., ni parrainé ou approuvé par elle. Facebook est une marque de son propriétaire respectif.
+Nous n'exigeons pas d'inscription et ne demandons jamais votre e-mail, mot de passe, cookies ou autre donnée de connexion Facebook. Nous ne créons pas de profils d'utilisateurs.
+Le lien Facebook collé est envoyé à notre serveur pour lire la vidéo publique et préparer le téléchargement. Le résultat reste en mémoire environ deux minutes, et le lien peut figurer dans de courts journaux que nous utilisons pour corriger les erreurs. Nous n'en tirons pas d'historique de téléchargements.
+4. Adresses IP et journaux techniques
+Contre les abus, nous appliquons des limites par adresse IP, ce qui demande de la traiter temporairement. Nos hébergeurs peuvent aussi tenir des journaux techniques standards (par exemple adresse IP, heure et codes d'erreur) pour la sécurité et la fiabilité.
+5. Aucun stockage de fichiers
+Les vidéos et MP3 téléchargés passent par notre serveur en temps réel et n'y sont ni enregistrés ni archivés.
+Votre navigateur peut garder le thème choisi et une courte liste de liens collés récemment dans le stockage local. Ces données restent sur votre appareil et peuvent être effacées dans les réglages du navigateur.
+7. Ressources tierces
+Les pages chargent des polices et des icônes depuis des réseaux tiers (par exemple Google Fonts et Cloudflare cdnjs). Ces fournisseurs peuvent recevoir votre adresse IP, selon leurs propres politiques.
+8. Sécurité
+Le trafic entre votre navigateur et downsocial.net est chiffré en HTTPS.
+9. Enfants
+Le service ne s'adresse pas aux enfants de moins de 13 ans et nous ne collectons pas sciemment leurs données personnelles.
+10. Vos droits et contact
+Selon votre lieu de résidence, vous pouvez avoir le droit d'accéder à vos données ou de les supprimer. Sans comptes, il n'y a en général rien à récupérer, mais vous pouvez nous écrire à [1]downsocial.net@gmail.com[/].
+11. Modification de cette politique
+Nous pouvons mettre à jour cette politique et changerons alors la date ci-dessus.

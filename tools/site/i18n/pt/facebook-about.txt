@@ -1,0 +1,21 @@
+Sobre o baixador de vídeos do Facebook | downsocial
+Por que o downsocial criou um baixador só para o Facebook, como ele transforma links públicos em MP4 ou MP3 e o que nunca vai pedir a você.
+Sobre o Baixador de Vídeos do Facebook do downsocial
+O Baixador de Vídeos do Facebook do downsocial é uma ferramenta web gratuita que transforma um link público de vídeo, Reel ou Watch em um arquivo MP4 HD ou MP3. Funciona no navegador, não precisa de conta nem app e foi feito para salvar em segundos um vídeo que você tem permissão para guardar.
+Por que criamos um baixador só para o Facebook
+Os links do Facebook têm muitos formatos: Watch, Reel, links de compartilhamento, links curtos fb.watch e links de celular. Uma ferramenta focada no Facebook consegue tratar todos, explicar com clareza os problemas próprios dele (vídeos privados, stories expirados, transmissões ao vivo) e manter as orientações corretas. Estas páginas são dedicadas só a isso.
+Aceita links públicos de vídeo, Reel, Watch e compartilhamento do Facebook.
+Mostra os formatos disponíveis e deixa você escolher MP4 HD, MP4 Normal ou áudio MP3 a 192 ou 128 kbps.
+Envia o arquivo ao seu aparelho sem salvá-lo nos nossos servidores.
+Não baixa vídeos privados, só para amigos ou protegidos por login.
+Nunca pede sua senha nem seus cookies do Facebook.
+Não aumenta a resolução: a qualidade depende do que foi enviado pelo autor.
+Quando você cola um link, nosso servidor confere se é uma URL pública válida, lê as informações do vídeo e devolve os formatos disponíveis. Ao escolher um, a mídia passa pelo nosso servidor até o seu navegador; os MP3 são convertidos na hora. Nada é gravado de forma permanente, e limites de pedidos protegem o serviço contra abusos.
+Nossos princípios
+*Privacidade em primeiro lugar:* sem contas, sem login no Facebook e sem vídeos guardados.
+*Afirmações honestas:* dizemos o que funciona e o que não funciona, incluindo vídeos privados e limites de qualidade.
+*Respeito aos criadores:* a ferramenta é para uso pessoal e offline. Veja nossos [1]Termos[/] sobre direitos autorais.
+Aviso de independência
+O downsocial é um projeto independente. Não é afiliado, endossado nem patrocinado pela Meta Platforms, Inc. Facebook é uma marca registrada da Meta Platforms, Inc.
+Entre em contato
+Encontrou um erro ou um link que falha? Visite a [1]página de contato[/] ou escreva para [2]downsocial.net@gmail.com[/].

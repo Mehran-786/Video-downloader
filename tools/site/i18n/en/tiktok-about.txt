@@ -1,0 +1,12 @@
+About the TikTok Video Downloader | downsocial
+Why this TikTok downloader exists, how it saves clips without the moving logo and what respect for creators means when you reuse a video.
+About the TikTok Downloader
+This tool saves one public TikTok at a time, without the logo that jumps from corner to corner.
+Made for people who edit and archive
+A bouncing watermark covers faces and captions, and it ruins a clip you want to keep in your own archive. Creators who post the same video on several networks need a clean copy of their own work. That is the main use we had in mind.
+No trick behind the clean file
+Some tools blur or crop the logo out. This one does not touch the picture. It downloads a version that never had the stamp.
+A clean copy still has an owner
+Without the username on screen it is easy to lose track of who made a video. If you share something with permission, credit the creator by name.
+Who runs it
+downsocial is an independent project and is not connected to TikTok or ByteDance. There are sister tools for [1]other networks[/].

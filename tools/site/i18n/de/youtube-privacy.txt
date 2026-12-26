@@ -1,0 +1,18 @@
+YouTube-Downloader: Datenschutz | downsocial
+Wie YouTube-Links hier verarbeitet werden, was Google beim Abspielen einer Vorschau sehen kann und welche technischen Daten unser Server aufbewahrt.
+Datenschutzerklärung des YouTube-Downloaders
+Diese Seite funktioniert ohne Google-Konto. Dein Verlauf und deine Empfehlungen sind nicht betroffen.
+Der Vorschau-Player
+Erscheint ein Ergebnis, lädt dein Browser die Vorschau eventuell direkt von Googles Videoservern. Google kann dann deine IP-Adresse sehen, wie beim Ansehen auf YouTube. Der Download selbst läuft über unseren Server.
+Der Server nutzt eventuell eine eigene Anmeldung oder einen Proxy
+Um die Prüfungen von YouTube zu bestehen, kann unser Server bei YouTube-Anfragen eine eigene Sitzung oder einen Proxy-Anbieter nutzen. Deine Identität ist nie Teil dieser Anfrage.
+Was wir protokollieren
+Fehlgeschlagene YouTube-Anfragen sind häufig, deshalb halten unsere Protokolle den Link, die Methode und die Fehlermeldung fest. So finden wir heraus, was nicht mehr geht.
+Temporäre Daten
+Das Ergebnis eines Links bleibt etwa zwei Minuten im Arbeitsspeicher. IP-Adressen werden für die Anfragelimits gezählt.
+Lokale Daten
+Deine drei letzten Links und deine Anzeigeeinstellungen liegen in deinem eigenen Browser.
+Mediendateien
+Weder Videos noch MP3-Dateien werden nach der Übertragung aufbewahrt.
+Frag uns
+Schreib an [1]downsocial.net@gmail.com[/].

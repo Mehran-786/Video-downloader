@@ -1,0 +1,23 @@
+Baixador do Threads: vídeo, foto e MP3 | downsocial
+Como o baixador do Threads encontra o post certo em uma conversa, salva vídeo ou foto, aceita links threads.net e threads.com, e onde ele para.
+Recursos do Baixador do Threads
+O Threads mistura texto, fotos, vídeo e respostas em uma página. Estes recursos existem para tirar só o que você pediu.
+Encontrar o post exato
+O código curto do link é comparado com os posts da página, e só a mídia do post correspondente é usada. Sem essa etapa, um baixador pode facilmente devolver o vídeo de uma resposta ou sugestão.
+Três formas de ler um post
+A ferramenta tenta primeiro a página normal e depois a incorporação pública que os sites usam. Se nenhuma funcionar, ela confere se o mesmo post existe no Instagram.
+Tipos de arquivo
+Mídia
+Botões
+MP4
+Som de um vídeo
+192 e 128 kbps
+Um botão de imagem
+Prévia
+A Meta nem sempre permite que seus arquivos toquem em outros sites. Quando isso acontece, a prévia é carregada pelo nosso servidor e pode demorar um pouco mais.
+Limites
+Um item de mídia por link
+Sem download de perfis
+Sem enquetes, texto ou comentários
+Sem posts de perfis privados
+Abrir o Baixador do Threads

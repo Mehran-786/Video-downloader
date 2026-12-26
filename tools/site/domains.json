@@ -1,0 +1,16 @@
+{
+  "_help": "Give a tool its own website: set its domain (example: \"mytiktoktool.com\"), then run: node tools/site/build.mjs",
+  "main": "downsocial.net",
+  "googleVerification": "",
+  "bingVerification": "",
+  "tools": {
+    "universal": "",
+    "tiktok": "",
+    "youtube": "",
+    "instagram": "",
+    "facebook": "",
+    "snapchat": "",
+    "threads": "",
+    "private": ""
+  }
+}

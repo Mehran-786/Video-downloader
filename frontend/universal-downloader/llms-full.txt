@@ -1,0 +1,47 @@
+# downsocial Universal Downloader
+
+> Got a mystery link in a chat? Paste it. The universal downloader finds the app behind it and hands you the video or MP3. Free, no login, nothing to install.
+
+Last updated: 2026-12-27
+
+## Pages
+- [Universal Video Downloader: Paste Any Link | downsocial](https://downsocial.net/universal-downloader/): Got a mystery link in a chat? Paste it. The universal downloader finds the app behind it and hands you the video or MP3. Free, no login, nothing to install.
+- [Features](https://downsocial.net/universal-downloader/features.html): How the universal downloader detects platforms, follows short links, blocks unsupported sites and gives the same four download buttons for every network.
+- [How It Works](https://downsocial.net/universal-downloader/how-it-works.html): Follow one link from paste to saved file: platform detection, redirect checks, format selection, streaming and MP3 conversion explained in plain language.
+- [About](https://downsocial.net/universal-downloader/about.html): Why downsocial built a universal downloader for shortened and shared links, who it helps and how it relates to the dedicated platform tools.
+- [Contact](https://downsocial.net/universal-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/universal-downloader/privacy.html): How the universal downloader handles links from any platform, including short links that are expanded on our server, plus logs and browser storage.
+- [Terms of Service](https://downsocial.net/universal-downloader/terms.html): Terms for the universal video downloader: check where a link leads, follow the rules of the source platform and use the tool only for content you may save.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)
+
+## Questions and answers
+
+### What is a universal video downloader?
+It is a downloader with one box for several networks. This one accepts YouTube, TikTok, Instagram, Facebook, Snapchat and Threads links and detects the platform automatically.
+
+### How is this different from the main downsocial page?
+It uses the same engine. This page focuses on unknown, shortened and shared links. The main page explains all of the tools.
+
+### Does it accept shortened links?
+Yes. Links such as vm.tiktok.com, vt.tiktok.com, fb.watch and youtu.be are followed to the real post automatically.
+
+### What happens with an unsupported website?
+The request is refused with an error. Only the six supported platforms are allowed, which also protects the server from misuse.
+
+### Can I paste several links at once?
+No. Paste one link, wait for the buttons, then paste the next one.
+
+### Why do HD and Normal sometimes give the same file?
+Some posts exist in only one version. In that case both buttons point to it.
+
+### Do I need to remove tracking text from the link?
+No. Extra parts such as ?igsh= or ?si= can stay. The tool reads the post address itself.

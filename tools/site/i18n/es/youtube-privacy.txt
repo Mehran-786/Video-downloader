@@ -1,0 +1,18 @@
+Privacidad del descargador de YouTube | downsocial
+Cómo se procesan aquí los enlaces de YouTube, qué puede ver Google cuando se reproduce una vista previa y qué datos técnicos guarda nuestro servidor.
+Política de privacidad del Descargador de YouTube
+Esta página funciona sin cuenta de Google. Tu historial y tus recomendaciones no intervienen.
+El reproductor de vista previa
+Cuando aparece un resultado, tu navegador puede cargar la vista previa directamente desde los servidores de vídeo de Google. Google puede ver entonces tu dirección IP, igual que al ver YouTube. La descarga en sí pasa por nuestro servidor.
+El servidor puede usar su propia sesión o un proxy
+Para superar los controles de YouTube, nuestro servidor puede usar su propia sesión o un proveedor de proxy en las solicitudes a YouTube. Tu identidad nunca forma parte de esa solicitud.
+Qué registramos
+Las solicitudes fallidas a YouTube son frecuentes, así que nuestros registros anotan el enlace, el método probado y el mensaje de error. Así descubrimos qué se ha roto.
+Datos temporales
+El resultado de un enlace se mantiene en memoria unos dos minutos. Las direcciones IP se cuentan para los límites de solicitudes.
+Datos locales
+Tus tres últimos enlaces y tus ajustes de pantalla se guardan en tu propio navegador.
+Archivos multimedia
+Ni los vídeos ni los MP3 se conservan cuando termina la transferencia.
+Pregúntanos
+Escribe a [1]downsocial.net@gmail.com[/].

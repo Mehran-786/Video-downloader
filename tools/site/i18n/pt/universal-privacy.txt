@@ -1,0 +1,18 @@
+Privacidade do baixador universal | downsocial
+Como o baixador universal trata links de qualquer plataforma, incluindo links curtos expandidos no nosso servidor, além de registros e dados no navegador.
+Política de Privacidade do Baixador Universal
+Links de muitas origens passam por esta ferramenta, então esta política se concentra no link em si.
+Expansão de links curtos
+Quando você cola um link curto, quem o abre é o nosso servidor, não o seu aparelho. Nesse momento a plataforma vê um pedido do nosso servidor.
+Códigos de rastreamento nos links
+Links compartilhados podem conter códigos que identificam quem os compartilhou. Não lemos nem usamos esses códigos. Se preferir, apague tudo depois do ponto de interrogação antes de colar. Links do YouTube no formato `watch?v=` são a exceção, porque o ID do vídeo vem depois dele.
+Por quanto tempo um link é guardado
+O resultado de um link fica na memória por cerca de dois minutos. Os links também podem aparecer em registros de operação com o horário e qualquer erro, e usamos esses registros para resolver problemas.
+Limites de pedidos
+Seu endereço IP é contado por pouco tempo para aplicar um limite por minuto.
+No seu aparelho
+Os três últimos links e o seu tema ficam no armazenamento local do navegador. Não conseguimos lê-los pelo servidor.
+Arquivos
+Vídeos, fotos e MP3 passam pelo servidor e não são salvos nele.
+Dúvidas
+Escreva para [1]downsocial.net@gmail.com[/].

@@ -1,0 +1,14 @@
+About the Universal Video Downloader | downsocial
+Why downsocial built a universal downloader for shortened and shared links, who it helps and how it relates to the dedicated platform tools.
+About the Universal Downloader
+It began with a simple annoyance: a link arrives in a chat and nobody knows which app it belongs to.
+The problem it solves
+Share buttons create short addresses that hide the destination. A single-platform downloader rejects them, and the user has to open the link just to find out where it goes. The universal tool does that step itself.
+Who uses it
+People who save clips sent to them in group chats
+Teachers and social media managers who collect examples from several networks
+Anyone who wants one bookmark instead of six
+How it fits with the other tools
+The engine is shared with every downsocial tool. The dedicated pages go deeper into one platform. This one stays neutral.
+Independent project
+No platform sponsors, endorses or runs this tool.

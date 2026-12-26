@@ -1,0 +1,18 @@
+Threads Downloader Privacy Policy | downsocial
+Your Threads and Instagram accounts stay out of this tool. See how public post links are read, what is logged and when previews go through our server.
+Threads Downloader Privacy Policy
+Threads profiles are linked to Instagram, so people rightly worry about logins. This tool uses neither.
+Your Meta accounts
+We do not ask for them, detect them or connect to them. Do not send us login details by email either.
+Reading a post
+Our server requests the public page of the post. It may use a session of its own to do so. Meta sees our server at this point and not you.
+Previews
+Your browser first tries to show the preview from Meta's servers, which reveals your IP address to Meta. If Meta refuses, the preview comes through our server.
+Usernames in links
+A Threads link contains the author's username. The link can therefore appear in our operational logs with that name. We do not build lists of authors or readers.
+Retention
+Results are held in memory for about two minutes. Media files are not stored at all.
+In your browser
+You can delete saved links and preferences at any time by clearing the data for this site.
+Requests
+Send privacy requests to [1]downsocial.net@gmail.com[/].

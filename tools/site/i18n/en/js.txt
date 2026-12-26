@@ -1,0 +1,45 @@
+Please paste a link first!
+Processing...
+✅ Ready!
+Show Less
+Read Less
+Photo
+Downloaded!
+Downloading
+Download started!
+Look in your Downloads folder.
+Almost done...
+Your TikTok is ready!
+TikTok does not allow a preview here. Use the buttons below to download it.
+The server had a problem. Please try again in a minute.
+Could not reach the server. Check your connection and try again.
+Extraction failed.
+characters
+Please paste a private Facebook or Instagram video URL first.
+Please enter a video URL first.
+Copied view-source: Link!
+Copy this view-source URL:
+Please press Ctrl + V inside the box to paste your HTML source code.
+Please paste the complete HTML page source code into the box first.
+Parsing Source Code...
+No playable private video stream was found in this HTML source.\n\nPlease ensure:\n1. You are logged into Facebook/Instagram on the browser where you copied the source.\n2. You copied the entire page source (Ctrl + A then Ctrl + C).\n3. The video has finished loading before copying the source.
+Instagram Private Reel
+Facebook Private Video
+HD Detected
+Standard Quality Detected
+Link Copied!
+Direct Origin CDN URL
+Copy direct CDN video link:
+More Details
+Read More
+Download Image
+Video (HD)
+Video (Normal)
+Audio (HQ MP3)
+Audio (Normal MP3)
+Extract Private Video
+URL is required!
+Invalid or prohibited URL.
+Invalid or prohibited redirect destination.
+Could not extract video. It might be private, deleted, or require login.
+Could not process this video link. Please verify the URL and try again.

@@ -1,0 +1,25 @@
+Téléchargeur Instagram : Reels et MP3 | downsocial
+Ce que le téléchargeur Instagram gère bien (Reels et vidéos publics avec son, MP3) et ce qu'il ne gère pas (comptes privés, la plupart des Stories).
+Fonctionnalités du Téléchargeur Instagram
+L'outil se concentre sur ce qu'Instagram montre aux visiteurs sans compte : les Reels et vidéos publics.
+Reels et publications vidéo
+Les vidéos verticales, carrées et horizontales sont acceptées et gardent leur forme. Un Reel de test de 39 secondes est sorti en 720 sur 1280 pixels, environ 7 Mo, avec le son.
+Audio
+MP3 HQ à 192 kbps
+MP3 Normal à 128 kbps
+Un message clair quand un Reel n'a pas de son
+Fonctionne sans votre compte
+Si une façon de lire la publication échoue, le serveur en essaie une autre. Aucune n'utilise votre connexion Instagram.
+Prise en charge par type de contenu
+Contenu
+Prise en charge
+Reels publics
+Vidéos publiques
+Carrousels
+Partielle
+Photos
+Stories et À la une
+Vidéos en direct
+Un aperçu qui tient bon
+Instagram empêche souvent la lecture de ses vidéos sur d'autres sites. L'aperçu passe alors automatiquement par notre serveur.
+Ouvrir le Téléchargeur Instagram

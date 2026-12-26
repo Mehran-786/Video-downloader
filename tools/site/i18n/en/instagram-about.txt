@@ -1,0 +1,26 @@
+About the Instagram Video Downloader | downsocial
+Meet the downsocial Instagram downloader: what it saves from public Reels and posts, how it works behind the scenes and where its limits are.
+About the downsocial Instagram Video Downloader
+Last updated: December 27, 2026
+The downsocial Instagram Video Downloader is a free web tool that saves public Instagram Reels and video posts as MP4, or their sound as MP3. It runs in your browser, it requires no software installation, no browser extensions, and zero login credentials.
+Why We Built a Dedicated Instagram Downloader
+Instagram behaves differently for visitors than for logged-in users. Reels and video posts from public accounts are open to everyone, while most Stories and all private profiles are not. A tool made only for Instagram can say clearly which is which.
+What the Tool Does
+Accepts links to public Reels and video posts, including share links.
+Offers the best version Instagram serves, a lighter version when one exists, and MP3 at 192 or 128 kbps.
+Shows a preview so you can check the video before saving it.
+Streams files directly to your device without storing or caching them permanently on our servers.
+What It Does Not Do
+It cannot download content from private Instagram accounts. If a user sets their profile to private, only approved followers can view their media.
+It never asks for your Instagram username, password, two-factor code, or session cookies.
+It does not alter or artificially upscale videos; output quality matches the original creator's upload.
+How the Technology Works
+When you input an Instagram URL, our backend extraction service resolves redirects and validates that the post is publicly accessible. It queries direct media CDN links and parses available video and audio streams. When you click download, our server acts as a transient proxy, piping the stream directly to your browser's download manager. For MP3 requests, our server-side FFmpeg pipeline extracts and transcodes the sound in real time.
+Our Core Privacy Principles
+*No profiles:* We do not store downloaded videos or build a profile of what you save. The Privacy Policy explains the short technical logs we keep.
+*Transparent Expectations:* We communicate clearly regarding public versus private account limitations and truthful video quality.
+*Respect for Creators:* downsocial is created for personal, offline archival use. Please review our [1]Terms of Service[/] for copyright guidelines.
+Independence &amp; Trademark Notice
+downsocial is an independent software tool and is not affiliated with, endorsed by, or sponsored by Instagram, Meta Platforms, Inc., or any of their subsidiaries. Instagram is a registered trademark of Meta Platforms, Inc.
+Contact &amp; Feedback
+Encountered an issue or have a suggestion? Visit our [1]Contact Page[/] or email us directly at [2]downsocial.net@gmail.com[/].

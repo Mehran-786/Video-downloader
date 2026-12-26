@@ -1,0 +1,19 @@
+Politique de confidentialité | downsocial
+Ce que downsocial traite quand vous collez un lien : résultats temporaires, journaux techniques et réglages dans votre navigateur. Ni compte, ni vidéo stockée.
+Cette politique couvre le site principal downsocial et son téléchargeur tout-en-un. Chaque outil dédié a sa propre politique avec les détails de sa plateforme.
+En bref
+Pas de compte, pas de connexion à un réseau social, pas de vidéo stockée. Le lien que vous collez sert à préparer votre téléchargement.
+Ce qui arrive à notre serveur
+*Le lien que vous collez.* Le résultat reste en mémoire environ deux minutes pour accélérer les demandes répétées.
+*Votre adresse IP.* Elle sert à appliquer des limites par minute contre les abus.
+*Journaux techniques.* Notre serveur et l'hébergeur tiennent des journaux de fonctionnement, qui peuvent contenir le lien demandé, l'heure et les erreurs. Nous les utilisons pour corriger les problèmes.
+Ce qui reste dans votre navigateur
+Votre thème et vos trois derniers liens collés sont gardés dans le stockage local. Effacer les données du site dans votre navigateur les supprime.
+Autres sociétés concernées
+Google Fonts et Cloudflare fournissent les polices et les icônes et peuvent voir votre adresse IP.
+Les aperçus vidéo peuvent se charger directement depuis la plateforme d'origine.
+Vercel héberge les pages et Render le serveur de téléchargement.
+Enfants
+Le site ne s'adresse pas aux enfants de moins de 13 ans.
+Vos choix
+Vous pouvez demander ce que nous détenons sur vous, ou sa suppression, à [1]downsocial.net@gmail.com[/].

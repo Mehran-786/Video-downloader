@@ -1,0 +1,15 @@
+Sobre el descargador de vídeos de YouTube | downsocial
+Para qué sirve esta herramienta de YouTube, por qué no promete 4K y qué opciones oficiales ofrece YouTube para ver vídeos sin conexión.
+Sobre el Descargador de YouTube
+Una herramienta pequeña para necesidades sencillas: un vídeo o un Short, guardado como un archivo que se abre en cualquier dispositivo.
+Para qué va bien
+Donde más ayuda es con clases, tutoriales, entrevistas y tus propios vídeos antiguos. Un archivo de 360p ocupa poco, arranca al instante y se ve perfectamente en un móvil. Para escuchar, el botón MP3 suele bastar.
+Lo que decidimos no prometer
+Muchas páginas anuncian 4K para todos los vídeos. Nosotros probamos lo que nuestro servidor recibe de verdad y escribimos eso. Si el resultado mejora, las cifras de esta web cambiarán con él.
+Alternativas oficiales
+*YouTube Premium* permite ver vídeos sin conexión dentro de la app.
+*YouTube Studio* te deja descargar tus propios vídeos.
+*El creador* puede darte el archivo original si se lo pides.
+Si alguna te sirve, úsala primero.
+No forma parte de Google
+downsocial es independiente. Google y YouTube no gestionan, patrocinan ni aprueban esta herramienta.

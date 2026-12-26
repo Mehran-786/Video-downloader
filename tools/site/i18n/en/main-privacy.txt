@@ -1,0 +1,19 @@
+Privacy Policy | downsocial
+What downsocial processes when you paste a link: temporary link results, technical logs and settings kept in your own browser. No accounts and no stored videos.
+This policy covers the main downsocial site and its all-in-one downloader. Each dedicated tool has its own policy with details for that platform.
+In short
+There are no accounts, no social media logins and no stored videos. A link you paste is used to prepare your download.
+What reaches our server
+*The link you paste.* The result is held in memory for about two minutes so repeated requests are faster.
+*Your IP address.* It is used to apply per-minute limits that stop abuse.
+*Technical logs.* Our server and hosting provider keep operational logs, which can include the requested link, time and errors. We use them to fix problems.
+What stays in your browser
+Your theme and your last three pasted links are saved in local storage. Clearing site data in your browser removes them.
+Other companies involved
+Google Fonts and Cloudflare deliver fonts and icons and can see your IP address.
+Video previews may load straight from the platform the post came from.
+Vercel hosts the pages and Render hosts the download server.
+Children
+The site is not directed at children under 13.
+Your choices
+You can ask what we hold about you, or ask for its removal, at [1]downsocial.net@gmail.com[/].

@@ -1,0 +1,15 @@
+Informazioni sul downloader YouTube | downsocial
+A cosa serve questo strumento per YouTube, perché non promette il 4K e quali opzioni ufficiali offre YouTube per la visione offline.
+Informazioni sul Downloader YouTube
+Un piccolo strumento per esigenze semplici: un video o uno Short, salvato in un file che si apre su qualsiasi dispositivo.
+In cosa è utile
+Aiuta soprattutto con lezioni, tutorial, interviste e i tuoi vecchi video. Un file a 360p è piccolo, parte subito e si legge benissimo sul telefono. Per ascoltare, di solito basta il pulsante MP3.
+Cosa abbiamo scelto di non promettere
+Molte pagine pubblicizzano il 4K per ogni video. Noi abbiamo provato cosa riceve davvero il nostro server e abbiamo scritto quello. Se il risultato migliora, cambieranno anche i numeri di questo sito.
+Alternative ufficiali
+*YouTube Premium* offre la visione offline nell'app.
+*YouTube Studio* ti permette di scaricare i tuoi video.
+*Il creatore* può darti il file originale se glielo chiedi.
+Se una di queste va bene, usala per prima.
+Non fa parte di Google
+downsocial è indipendente. Google e YouTube non gestiscono, sponsorizzano né approvano questo strumento.

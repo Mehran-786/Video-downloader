@@ -1,0 +1,16 @@
+Téléchargeur Snapchat : Spotlight et MP3 | downsocial
+Fonctions du téléchargeur Snapchat : vidéos Spotlight publiques en MP4 vertical, son en MP3, sans connexion, et une liste claire de ce qui est impossible.
+Fonctionnalités du Téléchargeur Snapchat
+L'essentiel de Snapchat est privé par conception. Ces fonctions couvrent la petite partie publiée ouvertement sur le web.
+Snapchat bloque souvent les bibliothèques de téléchargement générales. Cet outil regarde la page publique elle-même et prend l'adresse vidéo que la page utilise, ce qui s'est révélé plus fiable.
+Vidéo verticale, intacte
+Les clips Spotlight sont faits pour un écran de téléphone. Le fichier garde ces proportions. Sur ordinateur, vous verrez des bandes noires sur les côtés : elles viennent du lecteur, pas du fichier.
+Boutons MP3
+Les deux boutons audio marchent avec tout clip sonore : 192 kbps en HQ et 128 kbps en Normal.
+Sécurité du compte
+Aucun identifiant ni mot de passe Snapchat
+Aucune extension de navigateur
+Aucun accès à votre liste d'amis ni à vos chats
+Hors du périmètre
+Les Snaps de chat, Stories privées, Memories, Bitmoji, lenses et contenus de la Snap Map ne sont pas pris en charge et ne le seront pas.
+Ouvrir le Téléchargeur Snapchat

@@ -1,19 +1,23 @@
-# downsocial TikTok Video Downloader
-> Free online tool to download TikTok Videos without watermark in 1080p Full HD MP4 and 320kbps MP3 audio without ads, logos, or logins.
+# downsocial TikTok Downloader
 
-## Canonical URL
-- https://downsocial.net/tiktok-downloader/
+> Save TikTok videos clean, with no bouncing logo. Paste the link, tap once and keep the MP4 or the sound as MP3. Free, no login, no app to install.
 
-## Documentation & Full Information
-- Full specification: https://downsocial.net/tiktok-downloader/llms-full.txt
-- Terms of Service: https://downsocial.net/tiktok-downloader/terms.html
-- Privacy Policy: https://downsocial.net/tiktok-downloader/privacy.html
-- About Service: https://downsocial.net/tiktok-downloader/about.html
+Last updated: 2026-12-27
 
-## Key Capabilities
-- TikTok Video Downloader Without Watermark in original 1080p Full HD
-- TikTok Photo Slideshow & Multi-Image Album Downloader in high resolution
-- High-fidelity TikTok Sound & Music to MP3 audio converter (320kbps)
-- Zero added watermarks, zero pop-up ads, zero subscription fees
-- No TikTok account login or software installation required
-- Ultra-fast cloud streaming proxy across iPhone, Android, and PC
+## Pages
+- [TikTok Downloader Without Watermark: Free | downsocial](https://downsocial.net/tiktok-downloader/): Save TikTok videos clean, with no bouncing logo. Paste the link, tap once and keep the MP4 or the sound as MP3. Free, no login, no app to install.
+- [Features](https://downsocial.net/tiktok-downloader/features.html): What the TikTok downloader supports: clean video without the TikTok logo, vm and vt short links, MP3 sound at 192 kbps, real resolutions and known limits.
+- [About](https://downsocial.net/tiktok-downloader/about.html): Why this TikTok downloader exists, how it saves clips without the moving logo and what respect for creators means when you reuse a video.
+- [Contact](https://downsocial.net/tiktok-downloader/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/tiktok-downloader/privacy.html): What happens to a TikTok link you paste here, whether TikTok can see you, what our server logs and what stays in your own browser.
+- [Terms of Service](https://downsocial.net/tiktok-downloader/terms.html): Rules for saving TikTok videos with this tool: public clips only, creator permission before reposting, and care with licensed music.
+
+## Related sites
+- [downsocial main site](https://downsocial.net/)
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)

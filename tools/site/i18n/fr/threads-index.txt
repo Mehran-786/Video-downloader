@@ -1,0 +1,82 @@
+Télécharger des vidéos et photos Threads | downsocial
+Threads n'a pas de bouton de téléchargement, voici le vôtre. Collez le lien et gardez la vidéo, la photo ou le son. Gratuit, sans compte Threads ni Instagram.
+Vidéos et photos Threads
+Collez le lien d'une publication Threads publique pour garder sa vidéo ou sa photo.
+Télécharger des vidéos Threads
+Threads a oublié le bouton de téléchargement. Pas nous. Gardez gratuitement les vidéos et photos des publications publiques.
+La publication que vous vouliez
+Des réponses partout ? Nous prenons la bonne vidéo, pas une au hasard.
+Droit au but
+Votre lien mène à une publication, et c'est celle que vous obtenez.
+Vous voulez la vidéo d'une réponse ? Copiez le lien de cette réponse.
+Vidéos et photos
+Collez un lien et le bon bouton apparaît pour la publication.
+Rien à régler
+Les publications vidéo donnent MP4 et MP3. Les publications photo donnent l'image.
+Vous collez, on s'occupe du reste.
+Les simples curieux sont bienvenus
+Pas de compte Threads ? Pas d'Instagram ? Aucun problème.
+On regarde ? On garde
+Les publications publiques s'enregistrent sans se connecter nulle part.
+Vos comptes restent totalement en dehors de tout ça.
+Comment télécharger des vidéos et du son de Threads en ligne
+Étape 1 : Copiez l'URL de la publication Threads
+Ouvrez l'app Threads ou threads.net, trouvez la publication avec la vidéo ou le son, touchez l'icône de partage puis « Copier le lien ».
+Étape 2 : Collez le lien dans notre téléchargeur
+Étape 3 : Cliquez sur « Télécharger la vidéo »
+Notre serveur lit la publication publique et cherche le bon fichier.
+Étape 4 : Choisissez le format (MP4 HD ou MP3 HQ)
+Cliquez sur « Vidéo (HD) » pour le MP4 ou sur « Audio (MP3 HQ) » pour n'extraire que le son.
+La vidéo arrive dans la Galerie ou les Téléchargements du téléphone, ou dans le dossier de téléchargements du PC.
+Astuce : vous ne voulez que le son ? Choisissez « Audio (MP3 HQ) ».
+Téléchargeur Threads : questions et réponses
+Touchez l'icône de partage sous la publication et choisissez Copier le lien. Collez-le dans le champ de cette page, touchez Télécharger la vidéo et choisissez Vidéo (HD).
+Oui, pour les publications avec une photo. La page affiche un bouton Télécharger l'image et enregistre un JPG.
+Oui. Threads a utilisé les deux adresses et l'outil accepte l'une comme l'autre.
+Pas en une fois. L'outil vous donne un seul élément de la publication.
+Non. Aucun compte Instagram ou Threads n'est nécessaire pour enregistrer un média d'une publication publique.
+Non. Si une publication n'est visible que des abonnés approuvés, l'outil ne peut pas la lire.
+Touchez la réponse pour l'ouvrir sur sa propre page, puis copiez ce lien.
+Oui, si la vidéo a du son. HQ est à 192 kbps et Normal à 128 kbps. Un clip muet affiche un message signalant l'absence de piste audio.
+Non. Seul le média est enregistré. Copiez le texte à part si vous en avez besoin.
+Liens Threads et ce que vous obtenez
+Type de publication
+Texte seul
+Rien à télécharger
+Une vidéo
+Boutons MP4 et MP3
+Une photo
+Bouton image JPG
+Plusieurs photos ou vidéos
+Un élément de la publication
+GIF d'une bibliothèque
+En général non disponible
+Réponse avec vidéo
+Fonctionne avec le lien propre à la réponse
+Copier le bon lien
+Threads est construit autour de conversations, on copie donc facilement la mauvaise adresse. Touchez d'abord la publication pour l'ouvrir seule. Utilisez ensuite l'icône de partage et choisissez Copier le lien. L'adresse doit contenir `/post/` suivi d'un code court.
+Threads et Instagram sont séparés ici
+Une vidéo partagée dans les deux apps existe deux fois. Si la version Threads échoue, trouvez celle d'Instagram et utilisez le [1]Téléchargeur Instagram[/].
+Si une publication ne charge pas
+Ouvrez le lien dans une fenêtre privée. Un écran de connexion signifie qu'elle n'est pas publique.
+Vérifiez que le lien mène à une publication et non à un profil comme `threads.net/@name`.
+Réessayez après quelques minutes. Meta limite la fréquence à laquelle les serveurs peuvent ouvrir des pages.
+Collez ici le lien de la publication Threads (threads.net/@user/post/...)...
+Champ pour l'URL de la vidéo Threads
+Télécharger la vidéo Threads
+Aperçu Threads
+Fonctionne avec les URL threads.net/@user/post et les liens de partage de l'app.
+Lit le code de la publication automatiquement et cherche son média.
+Aucun filigrane ajouté à la vidéo.
+Android : enregistré dans la Galerie ou l'app Fichiers.
+iPhone/iPad : enregistré dans Téléchargements de Safari / Fichiers ; touchez Partager -> Enregistrer la vidéo.
+Comment télécharger une vidéo de Threads ?
+Puis-je enregistrer des photos de Threads ?
+Les liens threads.com et threads.net marchent-ils ?
+Puis-je télécharger toutes les photos d'un carrousel ?
+Ai-je besoin d'un compte Instagram ?
+Puis-je télécharger depuis un profil Threads privé ?
+Comment enregistrer une vidéo qui est dans une réponse ?
+Puis-je convertir une vidéo Threads en MP3 ?
+Le texte de la publication est-il enregistré ?
+&copy; 2026 downsocial.net. Tous droits réservés. Threads est une marque de Meta Platforms, Inc. downsocial n'est pas affilié à Meta.

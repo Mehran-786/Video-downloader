@@ -1,0 +1,45 @@
+Bitte zuerst einen Link einfügen!
+Wird verarbeitet...
+✅ Fertig!
+Weniger anzeigen
+Weniger lesen
+Foto
+Heruntergeladen!
+Wird heruntergeladen:
+Download gestartet!
+Schau in deinen Download-Ordner.
+Gleich fertig...
+Dein TikTok ist bereit!
+TikTok erlaubt hier keine Vorschau. Lade das Video über die Schaltflächen unten herunter.
+Der Server hatte ein Problem. Bitte versuche es in einer Minute erneut.
+Der Server ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.
+Das Video konnte nicht ausgelesen werden.
+Zeichen
+Bitte füge zuerst die URL eines privaten Facebook- oder Instagram-Videos ein.
+Bitte gib zuerst eine Video-URL ein.
+view-source:-Link kopiert!
+Kopiere diese view-source:-URL:
+Drücke im Feld Strg + V, um den HTML-Quellcode einzufügen.
+Bitte füge zuerst den vollständigen HTML-Quellcode der Seite in das Feld ein.
+Quellcode wird analysiert...
+In diesem HTML-Quellcode wurde kein abspielbares privates Video gefunden.\n\nBitte prüfe:\n1. Du bist in dem Browser, in dem du den Quellcode kopiert hast, bei Facebook/Instagram angemeldet.\n2. Du hast den gesamten Quellcode kopiert (Strg + A, dann Strg + C).\n3. Das Video war vor dem Kopieren vollständig geladen.
+Privates Instagram-Reel
+Privates Facebook-Video
+HD erkannt
+Standardqualität erkannt
+Link kopiert!
+Direkte CDN-URL der Quelle
+Direkten Videolink kopieren:
+Mehr Details
+Mehr lesen
+Bild herunterladen
+Video (HD)
+Video (Normal)
+Audio (HQ-MP3)
+Audio (Normales MP3)
+Privates Video auslesen
+Es fehlt ein Link.
+Dieser Link ist ungültig oder nicht erlaubt.
+Dieser Link führt zu einer nicht erlaubten Adresse.
+Das Video konnte nicht ausgelesen werden. Vielleicht ist es privat, gelöscht oder nur mit Login sichtbar.
+Dieser Link konnte nicht verarbeitet werden. Prüfe die URL und versuche es erneut.

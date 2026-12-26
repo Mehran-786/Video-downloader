@@ -1,0 +1,18 @@
+Universal-Downloader: Datenschutz | downsocial
+Wie der universelle Downloader mit Links jeder Plattform umgeht, auch mit Kurzlinks, die auf unserem Server aufgelöst werden, plus Protokolle und Browserdaten.
+Datenschutzerklärung des Universal-Downloaders
+Durch dieses Tool laufen Links aus vielen Quellen, deshalb geht es hier vor allem um den Link selbst.
+Kurzlinks auflösen
+Fügst du einen Kurzlink ein, öffnet ihn unser Server und nicht dein Gerät. Die Plattform sieht dabei eine Anfrage von unserem Server.
+Tracking-Codes in Links
+Geteilte Links können Codes enthalten, die zeigen, wer sie geteilt hat. Wir lesen und nutzen diese Codes nicht. Wenn du magst, lösche vor dem Einfügen alles nach dem Fragezeichen. Ausnahme sind YouTube-Links der Form `watch?v=`, weil dort die Video-ID folgt.
+Wie lange ein Link aufbewahrt wird
+Das Ergebnis eines Links bleibt etwa zwei Minuten im Arbeitsspeicher. Links können außerdem mit Uhrzeit und Fehlern in Betriebsprotokollen stehen, die wir zur Fehlersuche nutzen.
+Anfragelimits
+Deine IP-Adresse wird kurze Zeit gezählt, um ein Limit pro Minute durchzusetzen.
+Auf deinem Gerät
+Die letzten drei Links und dein Design liegen im lokalen Speicher deines Browsers. Vom Server aus können wir sie nicht lesen.
+Dateien
+Videos, Fotos und MP3-Dateien laufen durch den Server und werden dort nicht gespeichert.
+Fragen
+Schreib an [1]downsocial.net@gmail.com[/].

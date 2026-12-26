@@ -1,0 +1,22 @@
+Universal Downloader Features: Link Detection | downsocial
+How the universal downloader detects platforms, follows short links, blocks unsupported sites and gives the same four download buttons for every network.
+Universal Downloader Features
+This tool is about the link itself: recognising it, expanding it safely and finding the media behind it.
+Link detection
+The address decides the route. Threads and Snapchat posts are read directly from their public pages. The other platforms go through a general extractor. If the first attempt fails, a second method is tried automatically.
+Safe redirects
+Shortened links are expanded on the server. Every hop is checked against a list of supported platforms, so a link that leads somewhere else is stopped.
+Results
+Button
+File
+When it appears
+Tallest MP4 with sound
+Smallest MP4
+192 kbps
+128 kbps
+JPG
+Threads photo posts
+Speed
+A normal request takes a few seconds. YouTube can take much longer because several methods may be tried before one works.
+Open the Universal Downloader
+Universal Downloader

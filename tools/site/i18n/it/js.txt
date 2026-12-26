@@ -1,0 +1,45 @@
+Incolla prima un link!
+Elaborazione in corso...
+✅ Pronto!
+Mostra meno
+Leggi meno
+Foto
+Scaricato!
+Download di
+Download avviato!
+Guarda nella cartella Download.
+Quasi fatto...
+Il tuo TikTok è pronto!
+TikTok non consente l'anteprima qui. Usa i pulsanti qui sotto per scaricarlo.
+Il server ha avuto un problema. Riprova tra un minuto.
+Impossibile raggiungere il server. Controlla la connessione e riprova.
+Impossibile estrarre il video.
+caratteri
+Incolla prima l'URL di un video privato di Facebook o Instagram.
+Inserisci prima l'URL di un video.
+Link view-source: copiato!
+Copia questo URL view-source:
+Premi Ctrl + V nel riquadro per incollare il codice HTML.
+Incolla prima nel riquadro il codice sorgente HTML completo della pagina.
+Analisi del codice...
+Nessun video privato riproducibile trovato in questo codice.\n\nVerifica che:\n1. Hai effettuato l'accesso a Facebook/Instagram nel browser in cui hai copiato il codice.\n2. Hai copiato tutto il codice della pagina (Ctrl + A e poi Ctrl + C).\n3. Il video era completamente caricato prima della copia.
+Reel privato di Instagram
+Video privato di Facebook
+HD rilevato
+Qualità standard rilevata
+Link copiato!
+URL diretto del CDN di origine
+Copia il link diretto del video:
+Più dettagli
+Leggi di più
+Scarica immagine
+Video (HD)
+Video (Normale)
+Audio (MP3 HQ)
+Audio (MP3 Normale)
+Estrai video privato
+Manca il link.
+Questo link non è valido o non è consentito.
+Questo link porta a un indirizzo non consentito.
+Impossibile estrarre il video. Potrebbe essere privato, eliminato o richiedere l'accesso.
+Impossibile elaborare questo link. Controlla l'URL e riprova.

@@ -1,0 +1,26 @@
+Sobre o baixador de vídeos do Instagram | downsocial
+Conheça o baixador do Instagram do downsocial: o que ele salva de Reels e posts públicos, como funciona por dentro e quais são os limites.
+Sobre o Baixador de Vídeos do Instagram do downsocial
+Última atualização: 27 de dezembro de 2026
+O Baixador de Vídeos do Instagram do downsocial é uma ferramenta web gratuita que salva Reels e vídeos públicos do Instagram em MP4, ou o som deles em MP3. Funciona no navegador e não exige programas, extensões nem dados de login.
+Por que criamos um baixador só para o Instagram
+O Instagram trata visitantes de um jeito diferente de usuários conectados. Reels e vídeos de contas públicas são abertos a todos, enquanto a maioria dos stories e todos os perfis privados não são. Uma ferramenta feita só para o Instagram pode dizer com clareza qual é qual.
+O que a ferramenta faz
+Aceita links de Reels e vídeos públicos, incluindo links de compartilhamento.
+Oferece a melhor versão que o Instagram entrega, uma mais leve quando existe e MP3 a 192 ou 128 kbps.
+Mostra uma prévia para você conferir o vídeo antes de salvar.
+Envia os arquivos direto ao seu aparelho sem guardá-los de forma permanente nos nossos servidores.
+O que ela não faz
+Não baixa conteúdo de contas privadas do Instagram. Se um perfil é privado, só os seguidores aprovados podem ver a mídia.
+Nunca pede seu usuário, senha, código de dois fatores ou cookies de sessão do Instagram.
+Não altera nem aumenta artificialmente os vídeos; a qualidade depende do que o criador enviou.
+Como a tecnologia funciona
+Quando você informa uma URL do Instagram, nosso servidor resolve os redirecionamentos e confere se o post é público. Depois consulta os links do CDN e lê as faixas de vídeo e áudio disponíveis. Ao clicar em baixar, o servidor atua como intermediário temporário e envia o arquivo ao seu navegador. Para MP3, o FFmpeg extrai e converte o som em tempo real.
+Nossos princípios de privacidade
+*Sem perfis:* não guardamos os vídeos baixados nem criamos um perfil do que você salva. A Política de Privacidade explica os registros técnicos curtos que mantemos.
+*Expectativas claras:* explicamos com clareza os limites entre contas públicas e privadas e a qualidade real dos vídeos.
+*Respeito aos criadores:* o downsocial foi feito para uso pessoal e offline. Veja nossos [1]Termos de Serviço[/] sobre direitos autorais.
+Independência e aviso de marca
+O downsocial é uma ferramenta independente e não é afiliado, endossado nem patrocinado pelo Instagram, pela Meta Platforms, Inc. ou por suas subsidiárias. Instagram é uma marca registrada da Meta Platforms, Inc.
+Contato e sugestões
+Encontrou um problema ou tem uma sugestão? Visite nossa [1]página de contato[/] ou escreva para [2]downsocial.net@gmail.com[/].

@@ -1,0 +1,26 @@
+Instagram Downloader Privacy Policy | downsocial
+The Instagram downloader never asks for your username or password. Read how pasted links, IP addresses, logs and browser storage are handled.
+Privacy Policy: downsocial Instagram Video Downloader
+This policy explains what the Instagram Video Downloader at downsocial.net does and does not do with your information. In short: no account, no Instagram login or password, and zero server-stored videos.
+1. Independent Tool Disclaimer
+downsocial is an independent third-party tool. It is not affiliated with, sponsored by, or endorsed by Meta Platforms, Inc. or Instagram. Instagram is a registered trademark of Meta Platforms, Inc.
+2. What We Do Not Collect
+We do not require user account registration, and we never ask for your Instagram username, password, session cookies, or any other login detail. We do not construct user behavioral profiles or track users across the internet.
+3. Links You Submit
+The Instagram URL you paste into our downloader is sent to our backend engine to resolve the public media stream and prepare the download options. The link is used only for that request. Its result is held in memory for about two minutes, and the link can appear in operational logs that we use to fix errors. We do not build a history of what you download.
+4. IP Addresses and Security Logs
+To protect our infrastructure from DDoS attacks and abusive automated scraping, we enforce transient rate limits based on IP addresses. Standard web hosting server logs (IP address, timestamp, HTTP status codes) may be collected for diagnostic and security purposes by our cloud hosting providers.
+5. No Permanent Video Storage
+Downloaded MP4 videos, JPEG photos, and MP3 audio files are streamed directly through our server in real time. We do not save, mirror, host, or archive downloaded user content on permanent origin servers.
+6. Data Stored on Your Device
+Your web browser may store your selected visual theme (Premium, Dark, Light) and a short list of recently pasted URLs in local browser storage (`localStorage`). This data remains on your physical device and can be cleared at any time via your browser settings.
+7. Third-Party CDNs
+Our website utilizes secure content delivery networks (Google Fonts, Cloudflare CDN) to serve typography and stylesheet assets. These networks operate under their respective global privacy policies.
+8. HTTPS Security
+All data exchanged between your web browser and downsocial.net is protected by robust end-to-end TLS/HTTPS encryption.
+9. Children's Privacy
+downsocial is not targeted toward children under 13 years of age, and we do not knowingly solicit or collect personal information from minors.
+10. Your Rights &amp; Inquiries
+If you have any questions regarding our privacy practices or wish to submit a data inquiry, please contact our team at [1]downsocial.net@gmail.com[/].
+11. Policy Updates
+We may periodically update this policy to reflect infrastructural or regulatory updates. Any changes will be indicated with an updated date above.

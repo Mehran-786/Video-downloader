@@ -1,0 +1,26 @@
+À propos du téléchargeur Instagram | downsocial
+Le téléchargeur Instagram de downsocial : ce qu'il enregistre des Reels et publications publics, comment il fonctionne et quelles sont ses limites.
+À propos du Téléchargeur de Vidéos Instagram de downsocial
+Dernière mise à jour : 27 décembre 2026
+Le Téléchargeur de Vidéos Instagram de downsocial est un outil web gratuit qui enregistre les Reels et vidéos publics d'Instagram en MP4, ou leur son en MP3. Il fonctionne dans le navigateur, sans logiciel, sans extension et sans identifiants.
+Pourquoi un téléchargeur dédié à Instagram
+Instagram ne se comporte pas de la même façon avec un visiteur et avec un utilisateur connecté. Les Reels et vidéos des comptes publics sont ouverts à tous, mais pas la plupart des Stories ni les profils privés. Un outil fait uniquement pour Instagram peut l'expliquer clairement.
+Ce que fait l'outil
+Accepte les liens de Reels et vidéos publics, y compris les liens de partage.
+Propose la meilleure version fournie par Instagram, une version plus légère si elle existe, et le MP3 à 192 ou 128 kbps.
+Affiche un aperçu pour vérifier la vidéo avant de l'enregistrer.
+Transmet les fichiers directement à votre appareil sans les conserver durablement sur nos serveurs.
+Ce qu'il ne fait pas
+Il ne peut pas télécharger les contenus de comptes Instagram privés. Si un profil est privé, seuls les abonnés approuvés voient ses médias.
+Il ne demande jamais votre nom d'utilisateur, mot de passe, code à deux facteurs ou cookies de session Instagram.
+Il ne modifie pas les vidéos et ne les agrandit pas ; la qualité dépend de ce que le créateur a envoyé.
+Comment fonctionne la technologie
+Quand vous saisissez une URL Instagram, notre serveur suit les redirections et vérifie que la publication est publique. Il interroge ensuite les liens du CDN et lit les pistes vidéo et audio disponibles. Au clic sur télécharger, le serveur sert d'intermédiaire temporaire et transmet le fichier à votre navigateur. Pour le MP3, FFmpeg extrait et convertit le son en temps réel.
+Nos principes de confidentialité
+*Aucun profil :* nous ne conservons pas les vidéos téléchargées et ne créons pas de profil de ce que vous enregistrez. La Politique de confidentialité décrit les courts journaux techniques que nous gardons.
+*Des attentes claires :* nous expliquons franchement les limites entre comptes publics et privés et la qualité réelle des vidéos.
+*Respect des créateurs :* downsocial est conçu pour un usage personnel et hors ligne. Consultez nos [1]Conditions d'utilisation[/] sur le droit d'auteur.
+Indépendance et mention de marque
+downsocial est un outil indépendant, sans affiliation, approbation ni parrainage d'Instagram, de Meta Platforms, Inc. ou de leurs filiales. Instagram est une marque déposée de Meta Platforms, Inc.
+Contact et suggestions
+Un problème ou une suggestion ? Consultez notre [1]page de contact[/] ou écrivez à [2]downsocial.net@gmail.com[/].

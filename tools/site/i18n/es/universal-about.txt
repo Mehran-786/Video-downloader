@@ -1,0 +1,14 @@
+Sobre el descargador de vídeos universal | downsocial
+Por qué downsocial creó un descargador universal para enlaces cortos y compartidos, a quién ayuda y cómo encaja con las herramientas de cada plataforma.
+Sobre el Descargador Universal
+Empezó con una pequeña molestia: llega un enlace a un chat y nadie sabe de qué app es.
+El problema que resuelve
+Los botones de compartir crean direcciones cortas que ocultan el destino. Un descargador de una sola plataforma las rechaza y hay que abrir el enlace solo para saber adónde va. La herramienta universal da ese paso por ti.
+Quién la usa
+Personas que guardan clips que les envían en chats de grupo
+Profesores y gestores de redes que reúnen ejemplos de varias plataformas
+Cualquiera que prefiera un marcador en lugar de seis
+Cómo encaja con las demás herramientas
+Comparte el motor con todas las herramientas de downsocial. Las páginas dedicadas profundizan en una plataforma. Esta se mantiene neutral.
+Proyecto independiente
+Ninguna plataforma patrocina, respalda ni gestiona esta herramienta.

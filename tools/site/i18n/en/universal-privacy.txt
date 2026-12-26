@@ -1,0 +1,18 @@
+Universal Downloader Privacy Policy | downsocial
+How the universal downloader handles links from any platform, including short links that are expanded on our server, plus logs and browser storage.
+Universal Downloader Privacy Policy
+Links from many sources pass through this tool, so this policy concentrates on the link itself.
+Expanding short links
+When you paste a short link, our server opens it, not your device. The platform sees a request from our server at that stage.
+Tracking codes inside links
+Share links can contain codes that identify who shared them. We do not read or use those codes. If you prefer, delete everything after the question mark before you paste. YouTube links in the `watch?v=` form are the exception, because the video ID comes after it.
+How long a link is kept
+The result for a link stays in memory for about two minutes. Links can also appear in operational logs together with the time and any error, and we use those logs for troubleshooting.
+Request limits
+Your IP address is counted for a short time to enforce a per-minute limit.
+On your device
+The last three links and your theme are kept in your browser's local storage. We cannot read them from the server.
+Files
+Videos, photos and MP3 files pass through the server and are not saved there.
+Questions
+Email [1]downsocial.net@gmail.com[/].

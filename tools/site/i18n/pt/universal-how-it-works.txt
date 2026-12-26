@@ -1,0 +1,21 @@
+Como funciona o baixador universal, passo a passo
+Siga um link desde a colagem até o arquivo salvo: detecção da plataforma, controle de redirecionamentos, escolha do formato, transmissão e conversão em MP3.
+Como funciona o Baixador Universal
+Este é o caminho de um link desde o momento em que você cola até o arquivo chegar ao seu aparelho.
+1. Você cola um link
+Seu navegador envia o link ao servidor de downloads. Ele também guarda o link localmente, para você escolher de novo mais tarde.
+2. O servidor identifica a plataforma
+Links curtos são expandidos primeiro. Se o endereço final não for de uma das seis plataformas compatíveis, o processo termina com um erro.
+3. O post público é lido
+O servidor vê o post como um visitante sem conta veria. Se for preciso fazer login, não há nada para ele ler.
+4. As versões são ordenadas
+As versões com imagem e som são ordenadas pela altura. A maior vira HD e a menor vira Normal. Versões sem som só são usadas quando não existe outra.
+5. Você escolhe um botão
+O arquivo passa pelo servidor até o seu navegador em partes. Ele não é salvo no servidor.
+6. O MP3 é convertido no caminho
+Se você escolher áudio, o som é convertido em MP3 enquanto é enviado. Por isso um MP3 pode começar um pouco mais devagar que um vídeo.
+Por que uma etapa pode falhar
+*Passo 2:* o link não é de uma plataforma compatível.
+*Passo 3:* o post é privado, foi apagado, expirou ou tem limite de região ou idade.
+*Passo 5:* o endereço da mídia expirou. Cole o link de novo para receber um novo.
+*Passo 6:* o vídeo não tem faixa de áudio.

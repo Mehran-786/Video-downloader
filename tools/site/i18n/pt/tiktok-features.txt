@@ -1,0 +1,25 @@
+Recursos: TikTok sem marca d'água e MP3 | downsocial
+O que o baixador do TikTok aceita: vídeo sem o logotipo, links curtos vm e vt, som em MP3 a 192 kbps, resoluções reais e limites conhecidos.
+Recursos do Baixador do TikTok
+Tudo aqui é específico do TikTok: links curtos, marca d'água, sons e manias.
+Arquivos de vídeo limpos
+A ferramenta escolhe entre as versões que o TikTok usa na reprodução web. No nosso teste com um clipe público havia dez versões entre 540p e 720p, e nenhuma era a que tem marca d'água.
+Dois tamanhos
+*HD* é a versão mais alta, melhor para editar ou ver em tela grande.
+*Normal* é a menor versão, prática para enviar no chat.
+Alguns arquivos HD usam o codec H.265. Se um player antigo mostrar a imagem preta, escolha Normal ou abra o arquivo no VLC.
+Sons
+Escolha HQ para 192 kbps ou Normal para 128 kbps. O TikTok comprime o áudio no envio, então um número maior só deixaria o arquivo mais pesado.
+Não incluído
+Pedido
+Situação
+Apresentações de fotos
+Contas privadas
+Não é possível
+Todos os vídeos de um perfil
+Não oferecido
+Transmissões LIVE
+Remover legendas ou figurinhas
+Sem prévia na página
+O TikTok não deixa outros sites reproduzirem seus arquivos, então você verá um aviso de que seu TikTok está pronto em vez de um player.
+Abrir o Baixador do TikTok

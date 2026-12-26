@@ -1,0 +1,45 @@
+¡Primero pega un enlace!
+Procesando...
+✅ ¡Listo!
+Ver menos
+Leer menos
+Foto
+¡Descargado!
+Descargando
+¡Descarga iniciada!
+Mira en tu carpeta Descargas.
+Casi listo...
+¡Tu TikTok está listo!
+TikTok no permite la vista previa aquí. Usa los botones de abajo para descargarlo.
+El servidor ha tenido un problema. Inténtalo de nuevo en un minuto.
+No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.
+No se pudo extraer el vídeo.
+caracteres
+Primero pega la URL de un vídeo privado de Facebook o Instagram.
+Primero introduce la URL de un vídeo.
+¡Enlace view-source: copiado!
+Copia esta URL view-source:
+Pulsa Ctrl + V dentro del cuadro para pegar el código HTML.
+Primero pega en el cuadro el código fuente completo de la página.
+Analizando el código...
+No se encontró ningún vídeo privado reproducible en este código.\n\nComprueba que:\n1. Has iniciado sesión en Facebook/Instagram en el navegador donde copiaste el código.\n2. Copiaste el código completo de la página (Ctrl + A y luego Ctrl + C).\n3. El vídeo había terminado de cargarse antes de copiar el código.
+Reel privado de Instagram
+Vídeo privado de Facebook
+HD detectado
+Calidad estándar detectada
+¡Enlace copiado!
+URL directa del CDN de origen
+Copia el enlace directo del vídeo:
+Más detalles
+Leer más
+Descargar imagen
+Vídeo (HD)
+Vídeo (Normal)
+Audio (MP3 HQ)
+Audio (MP3 Normal)
+Extraer vídeo privado
+Falta el enlace.
+Este enlace no es válido o no está permitido.
+Este enlace lleva a una dirección no permitida.
+No se pudo extraer el vídeo. Puede ser privado, estar borrado o necesitar inicio de sesión.
+No se pudo procesar este enlace. Revisa la URL e inténtalo de nuevo.

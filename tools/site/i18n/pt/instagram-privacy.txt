@@ -1,0 +1,26 @@
+Privacidade do baixador do Instagram | downsocial
+O baixador do Instagram nunca pede seu usuário ou senha. Veja como são tratados os links colados, os endereços IP, os registros e os dados do navegador.
+Política de Privacidade: Baixador de Vídeos do Instagram do downsocial
+Esta política explica o que o Baixador do Instagram em downsocial.net faz e não faz com suas informações. Em resumo: sem conta, sem usuário ou senha do Instagram e sem vídeos guardados no servidor.
+1. Aviso de ferramenta independente
+O downsocial é uma ferramenta independente de terceiros. Não é afiliado, patrocinado nem endossado pela Meta Platforms, Inc. ou pelo Instagram. Instagram é uma marca registrada da Meta Platforms, Inc.
+2. O que não coletamos
+Não exigimos cadastro e nunca pedimos seu usuário, senha, cookies de sessão ou qualquer outro dado de login do Instagram. Não criamos perfis de comportamento nem rastreamos usuários pela internet.
+3. Links que você envia
+A URL do Instagram que você cola é enviada ao nosso servidor para encontrar o vídeo público e preparar as opções de download. O link só é usado para esse pedido. O resultado fica na memória por cerca de dois minutos, e o link pode aparecer em registros de operação que usamos para corrigir erros. Não criamos um histórico do que você baixa.
+4. Endereços IP e registros de segurança
+Para proteger o serviço contra ataques e coleta automatizada, aplicamos limites temporários por endereço IP. Nossos provedores de hospedagem podem coletar registros padrão (endereço IP, horário e códigos HTTP) para diagnóstico e segurança.
+5. Sem armazenamento permanente de vídeos
+Vídeos MP4, fotos JPEG e arquivos MP3 passam pelo nosso servidor em tempo real. Não salvamos, espelhamos, hospedamos nem arquivamos o conteúdo baixado.
+6. Dados guardados no seu aparelho
+Seu navegador pode guardar o tema escolhido (Premium, Escuro, Claro) e uma lista curta de URLs coladas recentemente no armazenamento local (`localStorage`). Esses dados ficam no seu aparelho e podem ser apagados a qualquer momento nas configurações do navegador.
+7. CDNs de terceiros
+Nosso site usa redes de distribuição de conteúdo (Google Fonts, Cloudflare CDN) para fontes e estilos. Essas redes seguem suas próprias políticas de privacidade.
+8. Segurança HTTPS
+Os dados entre seu navegador e downsocial.net são criptografados com TLS/HTTPS.
+9. Privacidade das crianças
+O downsocial não é dirigido a menores de 13 anos, e não coletamos conscientemente dados pessoais de menores.
+10. Seus direitos e dúvidas
+Se tiver perguntas sobre privacidade ou quiser consultar seus dados, escreva para [1]downsocial.net@gmail.com[/].
+11. Atualizações da política
+Podemos atualizar esta política por mudanças técnicas ou legais. Qualquer alteração será indicada com uma nova data acima.

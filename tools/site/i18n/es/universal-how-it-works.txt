@@ -1,0 +1,21 @@
+Cómo funciona el descargador universal, paso a paso
+Sigue un enlace desde que lo pegas hasta el archivo guardado: detección, control de redirecciones, elección de formato, transmisión y conversión a MP3.
+Cómo funciona el Descargador Universal
+Este es el camino que recorre un enlace desde que lo pegas hasta que el archivo llega a tu dispositivo.
+1. Pegas un enlace
+Tu navegador envía el enlace al servidor de descargas. También lo recuerda localmente para que puedas elegirlo de nuevo más tarde.
+2. El servidor identifica la plataforma
+Primero se expanden los enlaces cortos. Si la dirección final no es de una de las seis plataformas compatibles, el proceso termina con un error.
+3. Se lee la publicación pública
+El servidor ve la publicación igual que un visitante sin cuenta. Si hace falta iniciar sesión, no hay nada que pueda leer.
+4. Se ordenan las versiones
+Las versiones con imagen y sonido se ordenan por altura. La más alta pasa a ser HD y la más pequeña, Normal. Las versiones sin sonido solo se usan si no existe otra.
+5. Eliges un botón
+El archivo pasa por el servidor hasta tu navegador en partes. No se guarda en el servidor.
+6. El MP3 se convierte por el camino
+Si eliges audio, el sonido se convierte a MP3 mientras se envía. Por eso un MP3 puede empezar un poco más lento que un vídeo.
+Por qué puede fallar un paso
+*Paso 2:* el enlace no es de una plataforma compatible.
+*Paso 3:* la publicación es privada, se eliminó, caducó o está limitada por región o edad.
+*Paso 5:* la dirección del archivo caducó. Pega el enlace otra vez para obtener una nueva.
+*Paso 6:* el vídeo no tiene pista de audio.

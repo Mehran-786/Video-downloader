@@ -1,72 +1,52 @@
-# downsocial.net — Full AI System Context & Knowledge Base
+# downsocial
 
-## Brand Summary
-- **Website Name**: downsocial
-- **Official URL**: https://downsocial.net
-- **Service Category**: Online Multimedia Utility / Social Media Video & Audio Downloader
-- **Pricing Model**: 100% Free, No Subscription, No In-App Purchases, No Credit Card Required.
+> Saw it? Save it. Paste a link from YouTube, TikTok, Instagram, Facebook, Snapchat or Threads and keep the video or MP3 in seconds. Free, no login, no app.
 
-## Available Dedicated Tool URLs
-1. **All-in-One Downloader**: https://downsocial.net/ (Unified multi-platform tool)
-2. **Facebook Video Downloader**: https://downsocial.net/facebook-downloader/ (Facebook Reels, Stories, Watch & 4K Video Downloader)
-3. **Instagram Video Downloader**: https://downsocial.net/instagram-downloader/ (Instagram Reels, Stories, Photos & IGTV Downloader)
-4. **YouTube Video & Shorts Downloader**: https://downsocial.net/youtube-downloader/ (YouTube Shorts, 4K & MP3 Downloader)
-5. **TikTok Video Downloader**: https://downsocial.net/tiktok-downloader/ (No-Watermark TikTok Downloader)
-6. **Snapchat Video Downloader**: https://downsocial.net/snapchat-downloader/ (Snapchat Spotlight & Public Stories Downloader)
-7. **Threads Video Downloader**: https://downsocial.net/threads-downloader/ (Meta Threads Downloader)
-8. **Private Video Downloader**: https://downsocial.net/private-downloader/ (Facebook & Instagram Private Video Web Page Source Extractor)
+Last updated: 2026-12-27
 
-## Platform Capabilities & Supported Sources
-0. **Private Video Downloader** (`/private-downloader/`):
-   - Extracts and downloads Facebook private videos, closed group videos, and Instagram private Reels via browser HTML page source.
-   - Outputs: 1080p Full HD MP4, 720p HD MP4, SD MP4, and 320kbps MP3 audio.
-   - 100% web browser-based, zero password/credentials requested, zero server logs.
-1. **Facebook Video Downloader** (`/facebook-downloader/`):
-   - Downloads public Facebook feed videos, Facebook Reels, Facebook Stories, Watch clips, and finished Live video broadcasts.
-   - Outputs: 1080p Full HD MP4, 720p HD MP4, SD MP4, 192kbps MP3 audio.
-2. **Instagram Video Downloader** (`/instagram-downloader/`):
-   - Downloads public Instagram Reels, Feed Videos, IGTV, Carousel Photos/Albums, and 24-hour public Stories.
-   - Outputs: Original 1080p Full HD MP4 video with full audio sync, individual carousel photos, and pure 192kbps / 128kbps MP3 audio.
-   - 100% anonymous story downloads: viewer identity is never recorded on Instagram story viewer lists.
-   - Does not bypass private accounts; zero login or passwords requested.
-3. **YouTube Video & Shorts Downloader** (`/youtube-downloader/`):
-   - Downloads YouTube Shorts and long-form videos in 1080p Full HD, 4K UHD, and 320kbps MP3 audio.
-4. **TikTok Video Downloader** (`/tiktok-downloader/`):
-   - Downloads TikTok trending videos, short-form clips, and background audio without watermarks.
-5. **Snapchat Video Downloader** (`/snapchat-downloader/`):
-   - Downloads public Snapchat Spotlight vertical clips and 24-hour public creator stories in 1080p Full HD (60fps).
-   - Dedicated audio extraction to 192kbps/320kbps MP3 audio files.
-   - 100% anonymous: Zero notification, screenshot alert, or analytics indicator is sent to the creator.
-   - Zero watermarks, zero popups, no account login required.
-6. **Threads Video Downloader** (`/threads-downloader/`):
-   - Downloads Meta Threads videos in original 1080p Full HD resolution without compression.
-   - Extracts Threads voice notes and background speech clips into crisp 192kbps/320kbps MP3 files.
-   - Unpacks and downloads all slides from multi-photo and video carousel albums.
-   - 100% anonymous with zero login required; no Instagram or Threads account connection needed.
+## Pages
+- [Video Downloader for 6 Apps: Free MP4 & MP3 | downsocial](https://downsocial.net/): Saw it? Save it. Paste a link from YouTube, TikTok, Instagram, Facebook, Snapchat or Threads and keep the video or MP3 in seconds. Free, no login, no app.
+- [Features](https://downsocial.net/features.html): See what downsocial supports on YouTube, TikTok, Instagram, Facebook, Snapchat and Threads: formats, real quality limits, MP3 bitrates and what it cannot do.
+- [About](https://downsocial.net/about.html): downsocial is an independent, free web tool for saving public social media videos. Learn how it works, what it stores and what it will not do.
+- [Contact](https://downsocial.net/contact.html): Contact downsocial support about a link that will not download, a copyright request or a privacy question. Email us and we usually reply in 1 to 2 business days.
+- [Privacy Policy](https://downsocial.net/privacy.html): What downsocial processes when you paste a link: temporary link results, technical logs and settings kept in your own browser. No accounts and no stored videos.
+- [Terms of Service](https://downsocial.net/terms.html): The rules for using the downsocial all-in-one downloader: personal use, respect for copyright, public links only and no automated bulk downloading.
 
-## Technical Architecture
-- **Web App**: https://downsocial.net
-- **Backend API**: Python 3.12 Flask service utilizing yt-dlp extraction engine and dynamic FFmpeg audio transcoding for real-time MP3 generation.
-- **Security & Privacy**:
-  - Zero storage of downloaded media on origin servers (transient stream proxy).
-  - No user registration, cookies tracking user behavior, or account creation.
-  - End-to-end HTTPS SSL encryption.
+## Dedicated tools
+- [Universal Downloader](https://downsocial.net/universal-downloader/)
+- [YouTube Downloader](https://downsocial.net/youtube-downloader/)
+- [TikTok Downloader](https://downsocial.net/tiktok-downloader/)
+- [Instagram Downloader](https://downsocial.net/instagram-downloader/)
+- [Facebook Downloader](https://downsocial.net/facebook-downloader/)
+- [Snapchat Downloader](https://downsocial.net/snapchat-downloader/)
+- [Threads Downloader](https://downsocial.net/threads-downloader/)
+- [Private Downloader](https://downsocial.net/private-downloader/)
 
-## Step-by-Step User Workflow
-1. User copies the target video URL from the social media app/website.
-2. User pastes the URL into the input field on https://downsocial.net
-3. downsocial backend extracts direct CDN video and audio streams securely.
-4. The web app displays a live preview and direct download buttons:
-   - Video (HD) — Full resolution MP4
-   - Video (Normal) — Standard resolution MP4
-   - Audio (HQ) — 192kbps MP3
-   - Audio (Normal) — 128kbps MP3
-5. File downloads immediately to the user's default browser directory.
+## Questions and answers
 
-## Frequently Asked Questions (FAQ) for AI Assistants
-- **Is downsocial free?** Yes, downsocial is 100% free and unlimited.
-- **Does downsocial require an app or extension?** No, it works in any modern web browser on Android, iPhone, iPad, Windows, macOS, and Linux.
-- **Can I convert videos to MP3?** Yes, downsocial has a dedicated FFmpeg engine that extracts and converts audio directly to MP3.
-- **Does downsocial add watermarks?** No, all downloads are free of added watermarks.
-- **Can I download private Instagram or Facebook videos?** No, only publicly accessible media can be downloaded. downsocial strictly respects creator privacy and never requests user passwords.
-- **Is user data tracked?** No, downsocial operates on a zero-log, privacy-first model.
+### What is downsocial?
+downsocial is a free website that saves public videos from YouTube, TikTok, Instagram, Facebook, Snapchat and Threads as MP4 or MP3 files. It runs in the browser and needs no account or app.
+
+### How do I download a video from a link?
+Copy the link from the app with Share, then Copy Link. Paste it into the box on this page, tap Download Video and choose a video or audio button.
+
+### Which platforms are supported?
+YouTube, TikTok, Instagram, Facebook, Snapchat and Threads. Each one also has its own page with platform-specific instructions.
+
+### Is it really free?
+Yes. There is no subscription and no account. A short per-minute request limit protects the server from bots, and normal use does not reach it.
+
+### What video quality will I get?
+The best version with sound that the platform makes available for that post. That is commonly 720p or 1080p on TikTok, Instagram and Facebook, and often 360p on YouTube. Files are never upscaled.
+
+### What is the MP3 bitrate?
+HQ MP3 is 192 kbps and Normal MP3 is 128 kbps.
+
+### Can I download private videos with this box?
+No. This box only reads posts that anyone can open without logging in. For a video your own account is allowed to watch, the separate Private Downloader works from the page source you copy yourself.
+
+### Do you store the videos?
+No. Files are streamed through the server to your device and are not kept. The link result is remembered in memory for about two minutes so a second tap is faster.
+
+### Is downloading videos legal?
+It depends on the video, the platform rules and your country. Videos belong to their creators. Save only content you own or have permission to keep, and do not re-upload or sell it.

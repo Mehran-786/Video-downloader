@@ -1,0 +1,17 @@
+TikTok Downloader Privacy Policy | downsocial
+What happens to a TikTok link you paste here, whether TikTok can see you, what our server logs and what stays in your own browser.
+TikTok Downloader Privacy Policy
+You never sign in to TikTok on this page, and we never ask for your TikTok username.
+Can TikTok see that you downloaded a video?
+The request for the video comes from our server. Your browser does load a small TikTok icon from tiktok.com when a result appears, so TikTok can see your IP address for that icon, but not which video you saved from us.
+vm.tiktok.com links
+A short share link can be tied to the account that created it. We follow it to find the video and do nothing else with it.
+Cookies from TikTok
+TikTok gives our server temporary session cookies that are needed to fetch the file. They belong to the server, not to you.
+Our records
+The TikTok link and any error can appear in operational logs. The result stays in memory for around two minutes. Your IP address is used for request limits.
+Your browser's records
+Recent links and your theme are stored locally on your device until you clear them.
+No library of videos
+We keep no copies of TikTok videos or sounds.
+Privacy requests go to [1]downsocial.net@gmail.com[/].

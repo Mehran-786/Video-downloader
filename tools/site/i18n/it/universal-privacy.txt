@@ -1,0 +1,18 @@
+Privacy del downloader universale | downsocial
+Come il downloader universale gestisce i link di ogni piattaforma, compresi i link brevi espansi sul nostro server, oltre a log e dati nel browser.
+Informativa sulla privacy del Downloader Universale
+Da questo strumento passano link di molte origini, quindi l'informativa si concentra sul link stesso.
+Espansione dei link brevi
+Quando incolli un link breve, lo apre il nostro server, non il tuo dispositivo. In quel momento la piattaforma vede una richiesta del nostro server.
+Codici di tracciamento nei link
+I link condivisi possono contenere codici che identificano chi li ha condivisi. Non leggiamo né usiamo quei codici. Se preferisci, elimina tutto ciò che segue il punto interrogativo prima di incollare. I link YouTube nella forma `watch?v=` sono l'eccezione, perché l'ID del video viene dopo.
+Per quanto tempo si conserva un link
+Il risultato di un link resta in memoria per circa due minuti. I link possono comparire anche nei log operativi con l'ora ed eventuali errori, e usiamo quei log per risolvere i problemi.
+Limiti di richieste
+Il tuo indirizzo IP viene contato per breve tempo per applicare un limite al minuto.
+Sul tuo dispositivo
+Gli ultimi tre link e il tema sono salvati nella memoria locale del browser. Non possiamo leggerli dal server.
+File multimediali
+Video, foto e MP3 passano dal server e non vi vengono salvati.
+Domande
+Scrivi a [1]downsocial.net@gmail.com[/].

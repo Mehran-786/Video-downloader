@@ -1,0 +1,18 @@
+Threads-Downloader: Datenschutz | downsocial
+Deine Threads- und Instagram-Konten bleiben außen vor. Wie öffentliche Links gelesen werden, was protokolliert wird und wann Vorschauen über uns laufen.
+Datenschutzerklärung des Threads-Downloaders
+Threads-Profile sind mit Instagram verknüpft, da ist die Sorge um Logins berechtigt. Dieses Tool nutzt keines von beiden.
+Deine Meta-Konten
+Wir fragen nicht danach, erkennen sie nicht und verbinden uns nicht mit ihnen. Schick uns auch per E-Mail keine Zugangsdaten.
+Einen Beitrag lesen
+Unser Server ruft die öffentliche Seite des Beitrags ab. Dafür kann er eine eigene Sitzung nutzen. Meta sieht dabei unseren Server und nicht dich.
+Vorschauen
+Dein Browser versucht zuerst, die Vorschau von Metas Servern zu zeigen, wodurch Meta deine IP-Adresse sieht. Lehnt Meta ab, kommt die Vorschau über unseren Server.
+Nutzernamen in Links
+Ein Threads-Link enthält den Nutzernamen des Autors. Der Link kann daher mit diesem Namen in unseren Betriebsprotokollen stehen. Listen von Autoren oder Lesern führen wir nicht.
+Aufbewahrung
+Ergebnisse bleiben etwa zwei Minuten im Arbeitsspeicher. Mediendateien werden gar nicht gespeichert.
+In deinem Browser
+Gespeicherte Links und Einstellungen kannst du jederzeit löschen, indem du die Daten dieser Website entfernst.
+Anfragen
+Datenschutzanfragen gehen an [1]downsocial.net@gmail.com[/].
