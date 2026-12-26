@@ -7,6 +7,8 @@ monkey.patch_all()
 
 import os
 import re
+import html
+import json
 import time
 import socket
 import logging
@@ -14,6 +16,7 @@ import shutil
 import subprocess
 import threading
 import ipaddress
+from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse, urljoin
 from flask import Flask, request, jsonify, Response, stream_with_context
 from flask_cors import CORS
@@ -397,7 +400,14 @@ def get_youtube_cookie_file():
                 pass
     return None
 
-def get_ydl_options(url=None):
+def get_youtube_proxy():
+    """Returns the optional YouTube proxy URL from the environment, or None."""
+    proxy = (os.environ.get("PROXY_URL") or os.environ.get("HTTP_PROXY") or os.environ.get("HTTPS_PROXY") or '').strip()
+    if proxy and not proxy.startswith(("http://", "https://", "socks5://", "socks4://")):
+        proxy = "http://" + proxy
+    return proxy or None
+
+def get_ydl_options(url=None, use_cookies=True, use_proxy=True):
     is_youtube = bool(url) and ('youtube.com' in url.lower() or 'youtu.be' in url.lower())
     is_instagram = bool(url) and ('instagram.com' in url.lower() or 'instagr.am' in url.lower())
     is_threads = bool(url) and ('threads.com' in url.lower() or 'threads.net' in url.lower())
@@ -409,7 +419,11 @@ def get_ydl_options(url=None):
         'nocheckcertificate': False,
         'extract_flat': False,
         'geo_bypass': True,
-        'format': 'best',
+        'format': 'best/bestvideo*+bestaudio/best*',
+        # Fail fast so fallbacks can run before the visitor gives up
+        'socket_timeout': 12,
+        'retries': 1,
+        'extractor_retries': 1,
         'extractor_args': {
             'tiktok': {
                 'app_version': ['34.1.2'],
@@ -426,28 +440,21 @@ def get_ydl_options(url=None):
 
     # YouTube: check cookies & apply anti-bot client configurations
     if is_youtube:
-        yt_cookie_file = get_youtube_cookie_file()
+        # 'android' must come before 'android_vr': both offer the MP4 with sound (itag 18),
+        # but android_vr links usually stop with a 403 after the first 1 MB.
+        yt_cookie_file = get_youtube_cookie_file() if use_cookies else None
         if yt_cookie_file:
             opts['cookiefile'] = yt_cookie_file
-            opts['extractor_args']['youtube'] = {
-                'player_client': ['web', 'mweb', 'android_vr', 'android']
-            }
+            opts['extractor_args']['youtube'] = {'player_client': ['web', 'mweb', 'android', 'android_vr']}
             logging.info(f"[COOKIES] Auto-loaded YouTube cookies from: {yt_cookie_file}")
         else:
-            opts['extractor_args']['youtube'] = {
-                'player_client': ['android_vr', 'android']
-            }
-            logging.info("[YOUTUBE CONFIG] Applied anti-bot player clients: android_vr, android")
+            opts['extractor_args']['youtube'] = {'player_client': ['android', 'android_vr']}
 
         # Optional proxy support specifically for YouTube (bypasses datacenter IP bot detection)
-        # Keeps Instagram, TikTok, Threads, Facebook on direct connection so they never fail.
-        proxy_env = os.environ.get("PROXY_URL") or os.environ.get("HTTP_PROXY") or os.environ.get("HTTPS_PROXY")
-        if proxy_env:
-            clean_proxy = proxy_env.strip()
-            if not any(clean_proxy.startswith(pfx) for pfx in ("http://", "https://", "socks5://", "socks4://")):
-                clean_proxy = "http://" + clean_proxy
-            opts['proxy'] = clean_proxy
-            logging.info(f"[PROXY] Outbound proxy configured specifically for YouTube extraction: {clean_proxy}")
+        proxy = get_youtube_proxy() if use_proxy else None
+        if proxy:
+            opts['proxy'] = proxy
+            logging.info("[PROXY] Using the configured proxy for YouTube extraction")
 
     # Enable JS runtimes for YouTube signature / n-challenge solving (Deno on Render, Node locally)
     js_runtimes = {}
@@ -467,7 +474,7 @@ def get_ydl_options(url=None):
     # --- Instagram / Threads cookies ---
     # Instagram and Threads require a logged-in session on datacenter IPs to avoid 429.
     # Add a secret file named 'insta_cookies' on Render Environment → Secret Files.
-    if is_instagram or is_threads:
+    if use_cookies and (is_instagram or is_threads):
         insta_cookie_paths = [
             '/etc/secrets/insta_cookies.txt',
             '/etc/secrets/insta_cookies',
@@ -492,66 +499,194 @@ def get_ydl_options(url=None):
 
     return opts
 
+PAGE_HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+    'Accept-Language': 'en-US,en;q=0.9',
+    'Sec-Fetch-Site': 'none',
+    'Sec-Fetch-Mode': 'navigate',
+}
+
+def host_matches(url, *domains):
+    host = (urlparse(url or '').hostname or '').lower()
+    return any(host == d or host.endswith('.' + d) for d in domains)
+
+def load_cookie_file(cookie_file):
+    cookies = {}
+    with open(cookie_file, 'r', encoding='utf-8', errors='ignore') as f:
+        for line in f.read().splitlines():
+            parts = line.split('\t')
+            if len(parts) >= 7:
+                cookies[parts[5]] = parts[6]
+    return cookies
+
+def direct_result(platform, media_type, title, high, normal=None, thumbnail=''):
+    normal = normal or high
+    return {
+        "success": True, "type": media_type, "platform": platform, "title": title,
+        "thumbnail": thumbnail, "duration": 0,
+        "video_high": high, "video_normal": normal, "audio_high": high, "audio_normal": normal
+    }
+
+def find_threads_post(node, code):
+    """Finds the requested post in the page JSON (the page also embeds replies and other posts)."""
+    if isinstance(node, dict):
+        if node.get('code') == code and ('video_versions' in node or 'image_versions2' in node):
+            return node
+        node = list(node.values())
+    if isinstance(node, list):
+        for child in node:
+            found = find_threads_post(child, code)
+            if found:
+                return found
+    return None
+
+def parse_threads_page(page, code):
+    for script in re.findall(r'<script type="application/json"[^>]*>(.*?)</script>', page, re.S):
+        if code not in script or 'video_versions' not in script:
+            continue
+        try:
+            post = find_threads_post(json.loads(script), code)
+        except ValueError:
+            continue
+        if not post:
+            continue
+        title = ((post.get('caption') or {}).get('text') or 'Threads Post').strip()
+        items = [post] + (post.get('carousel_media') or [])
+        images = [c['url'] for i in items for c in ((i.get('image_versions2') or {}).get('candidates') or [])[:1] if c.get('url')]
+        thumbnail = images[0] if images else ''
+        for item in items:
+            videos = [v['url'] for v in (item.get('video_versions') or []) if v.get('url')]
+            if videos:
+                return direct_result('threads', 'video', title, videos[0], videos[-1], thumbnail)
+        if images:
+            return direct_result('threads', 'image', title, images[0], thumbnail=thumbnail)
+    return None
+
 def extract_threads_direct(url, cookie_file=None):
     """
-    Direct extraction for Threads posts (supports both threads.net and threads.com).
-    Uses session cookies from insta_cookies to bypass rate limits and extract direct MP4 CDN URLs.
+    Direct extraction for Threads posts. Tries the post page with session cookies, then
+    without them (expired cookies redirect to the home page), then the public embed page.
     """
-    try:
-        headers = {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
-            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
-            'Sec-Fetch-Site': 'none',
-        }
-        s = requests.Session()
-        if cookie_file and os.path.exists(cookie_file):
-            cookies = {}
-            for line in open(cookie_file, 'r', encoding='utf-8', errors='ignore').read().splitlines():
-                if line.startswith('.') or line.startswith('http'):
-                    parts = line.split('\t')
-                    if len(parts) >= 7:
-                        cookies[parts[5]] = parts[6]
-            s.cookies.update(cookies)
+    code_m = re.search(r'/(?:post|t)/([A-Za-z0-9_\-]+)', url)
+    if not code_m:
+        return None
+    code = code_m.group(1)
 
-        r = s.get(url, headers=headers, allow_redirects=True, timeout=12)
+    cookie_sets = [{}]
+    if cookie_file and os.path.exists(cookie_file):
+        cookie_sets.insert(0, load_cookie_file(cookie_file))
+    for cookies in cookie_sets:
+        try:
+            r = requests.get(url, headers=PAGE_HEADERS, cookies=cookies, timeout=12)
+            result = parse_threads_page(r.text, code) if r.status_code == 200 else None
+            if result:
+                return result
+        except Exception as e:
+            logging.warning(f"[THREADS DIRECT ERROR] {e}")
+
+    try:
+        embed_url = url.split('?')[0].split('#')[0].rstrip('/') + '/embed'
+        r = requests.get(embed_url, headers=PAGE_HEADERS, timeout=12)
+        video_m = re.search(r'<video.*?src="([^"]+)"', r.text, re.S)
+        if r.status_code == 200 and video_m:
+            return direct_result('threads', 'video', 'Threads Video', html.unescape(video_m.group(1)))
+    except Exception as e:
+        logging.warning(f"[THREADS EMBED ERROR] {e}")
+    return None
+
+def extract_snapchat_direct(url):
+    """Reads the public video URL from a Snapchat page (yt-dlp gets 403 on these)."""
+    try:
+        r = requests.get(url, headers=PAGE_HEADERS, timeout=12)
         if r.status_code != 200:
             return None
-
-        clean_text = r.text.replace(r'\/', '/').replace(r'\u0026', '&').replace('&amp;', '&')
-        mp4s = re.findall(r'https://[^\s"\'<>\\]+?\.mp4[^\s"\'<>\\]*', clean_text)
-        if not mp4s:
+        meta = {}
+        for tag in re.findall(r'<meta[^>]+>', r.text):
+            key = re.search(r'(?:property|name)="([^"]+)"', tag)
+            value = re.search(r'content="([^"]*)"', tag)
+            if key and value:
+                meta.setdefault(key.group(1), html.unescape(value.group(1)))
+        video = meta.get('og:video:secure_url') or meta.get('og:video:url') or meta.get('og:video')
+        if not video:
+            content_m = re.search(r'"contentUrl":("(?:[^"\\]|\\.)+")', r.text)
+            video = json.loads(content_m.group(1)) if content_m else None
+        if not video or not is_safe_media_url(video):
             return None
-
-        unique_mp4s = list(dict.fromkeys(mp4s))
-        title_m = re.findall(r'<meta property="og:title" content="([^"]+)"', r.text)
-        desc_m = re.findall(r'<meta property="og:description" content="([^"]+)"', r.text)
-
-        import html
-        title = ""
-        if desc_m:
-            title = html.unescape(desc_m[0])
-        elif title_m:
-            title = html.unescape(title_m[0])
-        else:
-            title = "Threads Video"
-
-        video_high = unique_mp4s[0]
-        video_normal = unique_mp4s[-1] if len(unique_mp4s) > 1 else video_high
-
-        return {
-            "success": True,
-            "title": title,
-            "video_high": video_high,
-            "video_normal": video_normal,
-            "audio_high": video_high,
-            "audio_normal": video_normal,
-            "duration": 0,
-            "type": "video",
-            "platform": "threads"
-        }
+        return direct_result('snapchat', 'video', meta.get('og:title') or 'Snapchat Video', video,
+                             thumbnail=meta.get('og:image', ''))
     except Exception as e:
-        logging.warning(f"[THREADS DIRECT ERROR] {e}")
+        logging.warning(f"[SNAPCHAT DIRECT ERROR] {e}")
         return None
+
+EXTRACTION_BUDGET_SECONDS = 50
+YT_CHUNK_SIZE = 10 * 1024 * 1024
+
+def youtube_link_is_complete(fmt, proxy=None):
+    """
+    Some YouTube links serve only the first 1 MB and answer 403 to anything larger.
+    Sends the same first request as open_media, so a passing link will really download.
+    """
+    proxies = {'http': proxy, 'https': proxy} if proxy else None
+    headers = get_platform_request_headers(fmt['url'], {'Range': f'bytes=0-{YT_CHUNK_SIZE - 1}'})
+    try:
+        with http_session.get(fmt['url'], stream=True, headers=headers, timeout=(5, 8), proxies=proxies) as r:
+            return r.status_code == 206
+    except requests.exceptions.RequestException:
+        return False
+
+def keep_complete_youtube_formats(info, proxy=None):
+    """Keeps only the YouTube files with sound that can be downloaded to the end."""
+    candidates = [
+        f for f in info.get('formats', [])
+        if f.get('url') and f.get('protocol') in ('http', 'https') and f.get('acodec') not in (None, 'none')
+    ]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        complete = list(pool.map(lambda f: youtube_link_is_complete(f, proxy), candidates))
+    info['formats'] = [f for f, ok in zip(candidates, complete) if ok]
+    if not any(f.get('vcodec') != 'none' for f in info['formats']):
+        raise Exception("YouTube returned no downloadable video file with sound")
+
+def extraction_attempts(url):
+    """yt-dlp option sets to try in order, from the fastest route to the slowest."""
+    if host_matches(url, 'youtube.com', 'youtu.be'):
+        has_cookies, has_proxy = bool(get_youtube_cookie_file()), bool(get_youtube_proxy())
+        attempts = [get_ydl_options(url, use_cookies=False, use_proxy=False)]
+        if has_cookies:
+            attempts.append(get_ydl_options(url, use_proxy=False))
+        if has_proxy:
+            attempts.append(get_ydl_options(url, use_cookies=False))
+        return attempts
+    attempts = [get_ydl_options(url)]
+    if attempts[0].get('cookiefile'):
+        # Expired Instagram cookies break extraction that works fine without a login
+        attempts.append(get_ydl_options(url, use_cookies=False))
+    return attempts
+
+def extract_with_fallbacks(url):
+    started = time.time()
+    first_error = None
+    for number, opts in enumerate(extraction_attempts(url), 1):
+        if first_error and time.time() - started > EXTRACTION_BUDGET_SECONDS:
+            break
+        try:
+            with yt_dlp.YoutubeDL(opts) as ydl:
+                logging.info(f"[EXTRACTION START] Attempt {number} for: {url}")
+                info = ydl.extract_info(url, download=False)
+                if not info:
+                    raise Exception("Empty metadata received from yt-dlp")
+                if host_matches(url, 'youtube.com', 'youtu.be'):
+                    keep_complete_youtube_formats(info, opts.get('proxy'))
+                # Sync TikTok session cookies into http_session for CDN streaming.
+                if 'tiktok.com' in url.lower():
+                    for c in ydl.cookiejar:
+                        http_session.cookies.set(c.name, c.value, domain='.tiktok.com', path='/')
+                        http_session.cookies.set_cookie(c)
+                return info
+        except Exception as e:
+            logging.warning(f"[EXTRACTION] Attempt {number} failed: {e}")
+            first_error = first_error or e
+    raise first_error
 
 # ==========================================
 # 🎯 ROUTE 1: UNIVERSAL EXTRACTION ENGINE 🎯
@@ -575,106 +710,26 @@ def download_video():
     if cached_data:
         return jsonify(cached_data)
 
-    ydl_opts = get_ydl_options(resolved_url)
-
-    # Fast direct extraction for Threads (bypasses yt-dlp's lack of threads.com support)
-    is_threads = bool(resolved_url) and ('threads.net' in resolved_url.lower() or 'threads.com' in resolved_url.lower())
-    if is_threads:
-        cookie_file = ydl_opts.get('cookiefile')
-        threads_res = extract_threads_direct(resolved_url, cookie_file)
-        if threads_res:
-            logging.info(f"[THREADS SUCCESS] Extracted directly: {threads_res.get('title')[:30]}")
-            video_cache.set(resolved_url, threads_res)
-            return jsonify(threads_res)
+    # Direct page extraction for platforms yt-dlp cannot handle
+    direct_res = None
+    if host_matches(resolved_url, 'threads.net', 'threads.com'):
+        direct_res = extract_threads_direct(resolved_url, get_ydl_options(resolved_url).get('cookiefile'))
+    elif host_matches(resolved_url, 'snapchat.com'):
+        direct_res = extract_snapchat_direct(resolved_url)
+    if direct_res:
+        logging.info(f"[DIRECT SUCCESS] {direct_res['platform']}: {direct_res['title'][:30]}")
+        video_cache.set(resolved_url, direct_res)
+        return jsonify(direct_res)
 
     try:
-        info = None
         try:
-            with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-                logging.info(f"[EXTRACTION START] Fetching metadata for: {resolved_url}")
-                info = ydl.extract_info(resolved_url, download=False)
-                if not info:
-                    raise Exception("Empty metadata received from yt-dlp")
-
-                # Sync TikTok session cookies into http_session for CDN streaming.
-                is_tiktok_url = 'tiktok.com' in resolved_url.lower() or 'tiktok.com' in url.lower()
-                if is_tiktok_url and hasattr(ydl, 'cookiejar') and ydl.cookiejar:
-                    for c in ydl.cookiejar:
-                        try:
-                            http_session.cookies.set(c.name, c.value, domain='.tiktok.com', path='/')
-                            http_session.cookies.set_cookie(c)
-                        except Exception:
-                            pass
-        except Exception as first_extract_err:
-            err_str = str(first_extract_err).lower()
-            is_youtube = 'youtube.com' in resolved_url.lower() or 'youtu.be' in resolved_url.lower()
-            is_threads = 'threads.net' in resolved_url.lower() or 'threads.com' in resolved_url.lower()
+            info = extract_with_fallbacks(resolved_url)
+        except Exception:
+            # Threads posts often exist on Instagram under the same ID
             post_m = re.search(r'/(?:post|share|t)/([A-Za-z0-9_\-]+)', resolved_url)
-
-            # Fallback 1: YouTube intelligent tiered retry logic
-            if is_youtube:
-                logging.warning(f"[YOUTUBE FALLBACK] Primary extraction failed ({first_extract_err}). Entering intelligent fallback...")
-                yt_cookie_file = get_youtube_cookie_file()
-                had_proxy = bool(os.environ.get("PROXY_URL") or os.environ.get("HTTP_PROXY") or os.environ.get("HTTPS_PROXY"))
-                info = None
-
-                # Fallback Step 1: If proxy was configured and threw bot check / 429 / connection error, retry WITHOUT proxy!
-                if had_proxy:
-                    logging.info("[YOUTUBE FALLBACK 1] Retrying on direct connection without proxy...")
-                    try:
-                        fb_opts = get_ydl_options(resolved_url)
-                        fb_opts.pop('proxy', None)
-                        if yt_cookie_file:
-                            fb_opts['cookiefile'] = yt_cookie_file
-                            fb_opts['extractor_args']['youtube'] = {'player_client': ['web', 'android_vr', 'android']}
-                        else:
-                            fb_opts['extractor_args']['youtube'] = {'player_client': ['android_vr', 'android']}
-                        with yt_dlp.YoutubeDL(fb_opts) as fallback_ydl:
-                            info = fallback_ydl.extract_info(resolved_url, download=False)
-                    except Exception as fb1_err:
-                        logging.warning(f"[YOUTUBE FALLBACK 1 FAILED] {fb1_err}")
-
-                # Fallback Step 2: If still not extracted and cookies exist, retry with cookies + web/mweb clients
-                if not info and yt_cookie_file:
-                    logging.info(f"[YOUTUBE FALLBACK 2] Retrying with cookies: {yt_cookie_file}")
-                    try:
-                        fb_opts = get_ydl_options(resolved_url)
-                        fb_opts['cookiefile'] = yt_cookie_file
-                        fb_opts['extractor_args']['youtube'] = {'player_client': ['web', 'mweb', 'android']}
-                        with yt_dlp.YoutubeDL(fb_opts) as fallback_ydl:
-                            info = fallback_ydl.extract_info(resolved_url, download=False)
-                    except Exception as fb2_err:
-                        logging.warning(f"[YOUTUBE FALLBACK 2 FAILED] {fb2_err}")
-
-                # Fallback Step 3: Try mobile client fallback (android, ios) without proxy
-                if not info:
-                    logging.info("[YOUTUBE FALLBACK 3] Retrying with secondary mobile clients...")
-                    try:
-                        fb_opts = get_ydl_options(resolved_url)
-                        fb_opts.pop('proxy', None)
-                        fb_opts['extractor_args']['youtube'] = {'player_client': ['android', 'ios']}
-                        with yt_dlp.YoutubeDL(fb_opts) as fallback_ydl:
-                            info = fallback_ydl.extract_info(resolved_url, download=False)
-                    except Exception as fb3_err:
-                        logging.warning(f"[YOUTUBE FALLBACK 3 FAILED] {fb3_err}")
-                        raise first_extract_err
-            # Fallback 2: Threads mapping to Instagram
-            elif is_threads and post_m:
-                post_id = post_m.group(1)
-                ig_fallback_url = f"https://www.instagram.com/p/{post_id}/"
-                logging.info(f"[THREADS FALLBACK] Trying Instagram mapping for Threads: {ig_fallback_url}")
-                try:
-                    ig_opts = get_ydl_options(ig_fallback_url)
-                    with yt_dlp.YoutubeDL(ig_opts) as fallback_ydl:
-                        info = fallback_ydl.extract_info(ig_fallback_url, download=False)
-                except Exception as fb_err:
-                    logging.warning(f"[THREADS FALLBACK FAILED] {fb_err}")
-                    raise first_extract_err
-            else:
-                raise first_extract_err
-        
-        if not info:
-            raise Exception("Empty metadata received from yt-dlp")
+            if not (post_m and host_matches(resolved_url, 'threads.net', 'threads.com')):
+                raise
+            info = extract_with_fallbacks(f"https://www.instagram.com/p/{post_m.group(1)}/")
 
         media_type = "image" if info.get('_type') == 'url_transparent' and not info.get('formats') else "video"
         
@@ -684,6 +739,8 @@ def download_video():
         audio_normal = None
 
         formats = info.get('formats', [])
+        # /api/direct streams plain files, so ignore HLS/DASH playlists when a file is available
+        formats = [f for f in formats if f.get('protocol') in (None, 'http', 'https')] or formats
 
         if formats:
             # 1. Complete progressive video formats (contain BOTH video and audio)
@@ -819,6 +876,75 @@ def download_video():
 # ==========================================
 # ⚡ ROUTE 2: ADVANCED STREAMING PROXY & MP3 CONVERTER ⚡
 # ==========================================
+class MediaUpstreamError(Exception):
+    def __init__(self, status_code):
+        super().__init__(f"Upstream status {status_code}")
+        self.status_code = status_code
+
+def open_media(file_url, range_header=None):
+    """
+    Opens a CDN media file and returns (status, headers, chunk iterator).
+    YouTube's CDN rejects unbounded requests, so its files are fetched in bounded ranges.
+    YouTube links are also tied to the IP that extracted them, so a 403 is retried via the proxy.
+    """
+    is_yt = host_matches(file_url, 'googlevideo.com')
+    range_m = re.fullmatch(r'bytes=(\d+)-(\d*)', range_header or 'bytes=0-') if is_yt else None
+
+    def fetch(byte_range, proxies):
+        headers = get_platform_request_headers(file_url, {'Range': byte_range} if byte_range else None)
+        return http_session.get(file_url, stream=True, headers=headers, timeout=(5, 30), proxies=proxies)
+
+    first_range = range_header
+    if range_m:
+        start = int(range_m.group(1))
+        last_wanted = int(range_m.group(2)) if range_m.group(2) else None
+        first_end = start + YT_CHUNK_SIZE - 1
+        if last_wanted is not None:
+            first_end = min(first_end, last_wanted)
+        first_range = f'bytes={start}-{first_end}'
+
+    proxy = get_youtube_proxy() if is_yt else None
+    routes = [None] + ([{'http': proxy, 'https': proxy}] if proxy else [])
+    for proxies in routes:
+        res = fetch(first_range, proxies)
+        if res.status_code in (200, 206):
+            break
+        res.close()
+    else:
+        raise MediaUpstreamError(res.status_code)
+
+    headers = {k: res.headers[k] for k in ('Content-Type', 'Content-Length', 'Content-Range') if k in res.headers}
+    total_m = re.search(r'/(\d+)$', res.headers.get('Content-Range', ''))
+    chunked = bool(range_m and res.status_code == 206 and total_m)
+    status = res.status_code
+    if chunked:
+        total = int(total_m.group(1))
+        end = total - 1 if last_wanted is None else min(last_wanted, total - 1)
+        headers['Content-Length'] = str(end - start + 1)
+        headers['Content-Range'] = f'bytes {start}-{end}/{total}'
+        if not range_header:
+            status = 200
+            del headers['Content-Range']
+
+    def chunks():
+        current = res
+        try:
+            yield from current.iter_content(chunk_size=256 * 1024)
+            if chunked:
+                position = first_end + 1
+                while position <= end:
+                    current.close()
+                    chunk_end = min(position + YT_CHUNK_SIZE - 1, end)
+                    current = fetch(f'bytes={position}-{chunk_end}', proxies)
+                    if current.status_code != 206:
+                        raise MediaUpstreamError(current.status_code)
+                    yield from current.iter_content(chunk_size=256 * 1024)
+                    position = chunk_end + 1
+        finally:
+            current.close()
+
+    return status, headers, chunks()
+
 ALLOWED_FILE_TYPES = {'mp4', 'mp3', 'audio', 'jpg', 'jpeg', 'png', 'webp'}
 
 @app.route('/api/direct', methods=['GET'])
@@ -847,7 +973,7 @@ def direct_download():
             ffmpeg_bin = get_ffmpeg_path()
             bitrate = '192k' if quality == 'hq' else '128k'
             
-            headers = get_platform_request_headers(file_url)
+            _, _, media_chunks = open_media(file_url)
 
             cmd = [
                 ffmpeg_bin,
@@ -871,18 +997,16 @@ def direct_download():
 
             def feed_ffmpeg():
                 try:
-                    upstream_req = http_session.get(file_url, stream=True, headers=headers, timeout=(5, 30))
-                    for chunk in upstream_req.iter_content(chunk_size=64 * 1024):
-                        if chunk:
-                            try:
-                                proc.stdin.write(chunk)
-                                proc.stdin.flush()
-                            except (BrokenPipeError, OSError):
-                                break
-                    upstream_req.close()
+                    for chunk in media_chunks:
+                        try:
+                            proc.stdin.write(chunk)
+                            proc.stdin.flush()
+                        except (BrokenPipeError, OSError):
+                            break
                 except Exception as feed_err:
                     logging.error(f"[FFMPEG FEED ERROR] {str(feed_err)}")
                 finally:
+                    media_chunks.close()
                     try:
                         proc.stdin.close()
                     except Exception:
@@ -891,13 +1015,20 @@ def direct_download():
             feeder_thread = threading.Thread(target=feed_ffmpeg, daemon=True)
             feeder_thread.start()
 
+            # Wait for the first MP3 bytes so silent videos give an error, not an empty file
+            first_chunk = proc.stdout.read(64 * 1024)
+            if not first_chunk:
+                proc.kill()
+                proc.stdout.close()
+                proc.stderr.close()
+                return jsonify({"error": "This video has no audio track."}), 422
+
             def generate_mp3_chunks():
                 try:
-                    while True:
-                        chunk = proc.stdout.read(64 * 1024)
-                        if not chunk:
-                            break
+                    chunk = first_chunk
+                    while chunk:
                         yield chunk
+                        chunk = proc.stdout.read(64 * 1024)
                 except Exception as stream_err:
                     logging.error(f"[MP3 STREAM ERROR] {str(stream_err)}")
                 finally:
@@ -926,6 +1057,9 @@ def direct_download():
                 headers=resp_headers
             )
 
+        except MediaUpstreamError as e:
+            logging.error(f"[MP3 UPSTREAM ERROR] Status {e.status_code}")
+            return jsonify({"error": "Media source rejected the request (upstream error)."}), 502
         except Exception as e:
             logging.error(f"[MP3 CONVERSION ERROR] {str(e)}")
             return jsonify({"error": "Failed to convert audio to MP3."}), 500
@@ -933,28 +1067,19 @@ def direct_download():
     # --- STANDARD VIDEO/IMAGE STREAMING PROXY ---
     try:
         range_header = request.headers.get('Range', None)
-        extra_h = {'Range': range_header} if range_header else None
-        headers = get_platform_request_headers(file_url, extra_headers=extra_h)
-
-        req = http_session.get(file_url, stream=True, headers=headers, timeout=(5, 30))
-        
-        # 1. Upstream Error Handling (reject upstream 403, 404, etc.)
-        if req.status_code not in (200, 206):
-            req.close()
-            logging.error(f"[PROXY UPSTREAM ERROR] Status {req.status_code} for {file_url}")
-            return jsonify({"error": "Media source rejected the request (upstream error)."}), 502
+        status_code, media_headers, media_chunks = open_media(file_url, range_header)
 
         # 2. Content-Length & Content-Type Validation (prevent streaming 510-byte corrupt error pages)
-        content_type = req.headers.get('content-type', '').lower()
-        content_length_str = req.headers.get('Content-Length', '0')
+        content_type = media_headers.get('Content-Type', '').lower()
+        content_length_str = media_headers.get('Content-Length', '0')
         try:
             content_length = int(content_length_str)
         except ValueError:
             content_length = 0
 
         if file_type in ['mp4', 'webm', 'mov', 'video']:
-            if 'text/html' in content_type or (0 < content_length < 50000):
-                req.close()
+            if 'text/html' in content_type or (status_code == 200 and 0 < content_length < 50000):
+                media_chunks.close()
                 logging.error(f"[PROXY CORRUPT STREAM] Rejected small/HTML response (len: {content_length}, type: {content_type}) for {file_url}")
                 return jsonify({"error": "Media source returned invalid or blocked stream from CDN."}), 502
 
@@ -964,33 +1089,30 @@ def direct_download():
             'Accept-Ranges': 'bytes'
         }
 
-        if 'Content-Length' in req.headers:
-            resp_headers['Content-Length'] = req.headers['Content-Length']
-            
-        if 'Content-Range' in req.headers:
-            resp_headers['Content-Range'] = req.headers['Content-Range']
-
-        status_code = req.status_code
+        for name in ('Content-Length', 'Content-Range'):
+            if name in media_headers:
+                resp_headers[name] = media_headers[name]
 
         def generate_chunks():
             try:
-                for chunk in req.iter_content(chunk_size=1024 * 1024):
-                    if chunk:
-                        yield chunk
+                yield from media_chunks
             except Exception as stream_err:
                 logging.error(f"[STREAM ERROR] Connection dropped: {str(stream_err)}")
             finally:
-                req.close()
+                media_chunks.close()
                 logging.info("[PROXY STREAM] Closed downstream connection")
 
         fallback_mime = 'image/jpeg' if file_type in ['jpg', 'jpeg'] else f'video/{file_type}'
         return Response(
             stream_with_context(generate_chunks()), 
             status=status_code,
-            content_type=req.headers.get('content-type', fallback_mime),
+            content_type=media_headers.get('Content-Type', fallback_mime),
             headers=resp_headers
         )
         
+    except MediaUpstreamError as e:
+        logging.error(f"[PROXY UPSTREAM ERROR] Status {e.status_code} for host {urlparse(file_url).hostname}")
+        return jsonify({"error": "Media source rejected the request (upstream error)."}), 502
     except requests.exceptions.Timeout:
         logging.warning("[PROXY TIMEOUT] Target server took too long.")
         return jsonify({"error": "Request timed out. Target server is too slow."}), 504

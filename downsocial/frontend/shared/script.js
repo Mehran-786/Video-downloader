@@ -847,6 +847,7 @@ class DownloadManager {
         if (this.card) this.card.style.display = "none";
         if (this.status) this.status.style.display = "none";
         if (this.videoPreview) {
+            this.videoPreview.onerror = null;
             this.videoPreview.pause();
             this.videoPreview.removeAttribute('src');
         }
@@ -908,7 +909,13 @@ class DownloadManager {
             // Normal preview for YouTube, Facebook, Instagram, etc.
             if (this.videoPreview) {
                 this.videoPreview.style.display = "block";
-                this.videoPreview.src = data.video_normal || data.video_high;
+                const previewUrl = data.video_normal || data.video_high;
+                // Some CDNs (Threads, Instagram) block playback on other sites: retry through our API
+                this.videoPreview.onerror = () => {
+                    this.videoPreview.onerror = null;
+                    this.videoPreview.src = `${this.baseUrl}/api/direct?url=${encodeURIComponent(previewUrl)}&type=mp4`;
+                };
+                this.videoPreview.src = previewUrl;
             }
         }
 
